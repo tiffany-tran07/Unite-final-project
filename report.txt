@@ -1,0 +1,92 @@
+investigation
+  Pre-cleaning count (wc -l, including header): 15936
+  Parsed CSV data records: 5694; fields: 23
+  Record numbers exclude the header and are not physical line numbers.
+  Blank physical lines outside records: 0
+  Structurally broken records: 0
+  Missing values in structurally readable records (blank / literal null):
+    id: 0 / 0
+    title: 0 / 0
+    summary: 0 / 0
+    dateOccurred: 0 / 0
+    datePublished: 79 / 0
+    dateIngested: 0 / 0
+    sourceUrl: 0 / 0
+    sourceName: 0 / 0
+    category: 0 / 0
+    severity: 0 / 0
+    developers: 3908 / 0
+    deployers: 3831 / 0
+    harmedParties: 3909 / 0
+    location: 5693 / 0
+    sector: 5694 / 0
+    tags: 3770 / 0
+    imageUrl: 4870 / 0
+    categoryConfidence: 0 / 0
+    severityConfidence: 0 / 0
+    classifierModel: 0 / 0
+    classifierReason: 125 / 0
+    sourceLicense: 1 / 0
+    recordType: 1 / 0
+  Duplicate checks (counts are extra records; candidates require review):
+    exact duplicate: 0
+    duplicate ID: 0
+    same content excluding ID: 0
+    repeated title candidate: 9
+      records 764 and 869: Science notes: “Perhaps this is the moral test of humanity.”
+      records 763 and 872: Multidisciplinary teams seek ways to mitigate existential threats
+  Enum inconsistency checks (category, severity, recordType only):
+    Case/spacing/punctuation variants are grouped; unknown spellings or abbreviations are flagged, not guessed.
+    category: 0 variant groups
+    severity: 0 variant groups
+    recordType: 0 variant groups
+  Suspicious values (review flags, not automatic exclusions):
+    Text thresholds: title <10 or >300 characters; summary <30 or >5000.
+    Future dates compared with UTC: 2026-11-23T01:07:21.000Z
+    published after ingested: 3
+      record 1324, datePublished: 2026-09-21T13:00:00.000Z > 2026-09-15T06:00:08.222Z
+      record 3129, datePublished: 2026-05-19T13:00:00.000Z > 2026-05-06T12:00:11.277Z
+    occurred after published: 45
+      record 1694, dateOccurred: 2025-09-29T00:00:00.000Z > 2025-07-30T00:00:00.000Z
+      record 4320, dateOccurred: 2016-07-12T00:00:00.000Z > 2016-07-07T00:00:00.000Z
+    unusual text length: 127
+      record 48, summary: The “two kids in a trenchcoat” trope, in case you haven’t heard of it. Image sources: 1, 2\n\ntl;dr\nI go through 
+      record 49, summary: Context: I created this to share before the start of courses I facilitate to provide a bunch of additional context and f
+  Invalid or missing-required values: 7
+cleaning
+  Example: summary: Authors: Oscar Balcells Obeso, Richard Qi, Monte MacDiarmid, Evan Hubinger\nAbstract\n\nRed-teaming  -> Authors: Oscar Balcells Obeso, Richard Qi, Monte MacDiarmid, Evan Hubinger Abstract  Red-teaming by 
+  Example: summary: At the People's AI Assembly, the crowd, spilling onto the balconies, laughed at Mayor Zohran Mamdani -> At the People's AI Assembly, the crowd, spilling onto the balconies, laughed at Mayor Zohran Mamdani
+  Example: summary: The “two kids in a trenchcoat” trope, in case you haven’t heard of it. Image sources: 1, 2\n\n -> The “two kids in a trenchcoat” trope, in case you haven’t heard of it. Image sources: 1, 2  tl
+  Records before / after: 15936 / 5694
+    Before = wc -l including header and continuation lines; after = CSV data records excluding header.
+  Structurally broken records before / after: 0 / 0
+  Fields needing normalization before / after: 640 / 0
+  Invalid or missing-required values before / after: 7 / 7
+  Field corrections logged: 640
+  Per-column checks before / after (blank, null, invalid/missing-required):
+    id: 0,0,0 / 0,0,0
+    title: 0,0,0 / 0,0,0
+    summary: 0,0,0 / 0,0,0
+    dateOccurred: 0,0,0 / 0,0,0
+    datePublished: 79,0,1 / 79,0,1
+    dateIngested: 0,0,0 / 0,0,0
+    sourceUrl: 0,0,0 / 0,0,0
+    sourceName: 0,0,0 / 0,0,0
+    category: 0,0,0 / 0,0,0
+    severity: 0,0,1 / 0,0,1
+    developers: 3908,0,0 / 3908,0,0
+    deployers: 3831,0,0 / 3831,0,0
+    harmedParties: 3909,0,0 / 3909,0,0
+    location: 5693,0,0 / 5693,0,0
+    sector: 5694,0,0 / 5694,0,0
+    tags: 3770,0,0 / 3770,0,0
+    imageUrl: 4870,0,1 / 4870,0,1
+    categoryConfidence: 0,0,1 / 0,0,1
+    severityConfidence: 0,0,1 / 0,0,1
+    classifierModel: 0,0,0 / 0,0,0
+    classifierReason: 125,0,0 / 125,0,0
+    sourceLicense: 1,0,1 / 1,0,1
+    recordType: 1,0,1 / 1,0,1
+  Broken records quarantined in rejected.csv; questionable values retained in cleaned.csv.
+  Corrections and review flags: issues.csv (control characters escaped as \n, \r, \t).
+  CSV quoting is reserialized; factual accuracy and encoding corruption are not verified.
