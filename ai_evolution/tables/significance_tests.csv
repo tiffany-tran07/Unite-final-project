@@ -1,0 +1,3 @@
+from_year,to_year,share_from_pct,share_to_pct,n_from,n_to,z,p_value,significant_at_0.05
+2022,2025,27.0,54.4,111,471,5.18,2.2e-07,True
+2025,2026,54.4,39.1,471,391,-4.46,8.4e-06,True
