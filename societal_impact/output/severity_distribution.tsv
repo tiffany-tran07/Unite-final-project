@@ -1,0 +1,3830 @@
+Total	Low	Medium	High	Critical	Affected Party
+355	2	192	152	9	General public
+107	1	52	50	4	Educational communities
+99	0	26	61	12	Minors
+97	0	39	56	2	Women and girls
+94	1	45	44	4	Students
+80	0	34	45	1	Women
+71	0	40	30	1	National security and intelligence stakeholders
+70	0	46	23	1	Social media users
+69	0	53	15	1	Facebook users
+52	0	20	32	0	Biometric data subjects
+41	0	4	33	4	Victims of deepfake abuse
+30	0	12	15	3	ChatGPT users
+29	0	10	19	0	Public figures
+27	0	12	11	4	Chatbot users
+27	0	17	7	3	Road users
+27	0	24	3	0	X (Twitter) users
+26	0	3	23	0	Investors
+25	1	16	8	0	General public of the United States
+25	0	0	25	0	Victims of non-consensual deepfakes
+24	0	5	18	1	Girls
+24	0	20	4	0	Minority groups
+23	0	20	3	0	Donald Trump
+23	0	12	11	0	Instagram users
+23	0	16	6	1	People seeking medical advice
+23	1	13	8	1	Teachers
+23	0	17	3	3	Tesla drivers
+23	0	18	5	0	TikTok users
+22	0	11	11	0	Patients
+21	0	16	4	1	YouTube users
+20	0	15	5	0	University students
+18	0	7	10	1	High school students
+18	0	8	10	0	Meta users
+18	0	10	8	0	Voters
+17	0	8	9	0	Consumers
+17	0	4	11	2	Emotionally vulnerable individuals
+17	0	2	15	0	Financial scam victims
+17	0	6	10	1	General public of India
+16	0	5	10	1	Adolescent girls
+16	0	3	13	0	Elderly individuals
+16	0	7	9	0	Elon Musk
+16	0	4	12	0	General public of Australia
+15	0	7	8	0	Black people
+15	0	13	2	0	General public of Kosovo
+15	0	7	8	0	Journalists
+14	0	7	7	0	Microsoft
+14	0	8	4	2	Motorists
+14	0	6	4	4	Pedestrians
+14	0	0	11	3	Victims of deepfake child abuse
+14	0	3	11	0	Victims of impersonation scams
+13	0	5	6	2	Adolescents
+13	0	6	7	0	Companies
+13	0	9	2	2	Drivers
+13	0	6	6	1	Educators
+12	0	1	11	0	Celebrities
+12	0	0	12	0	Elderly investors
+11	0	8	3	0	Google users
+11	1	9	1	0	OpenAI
+11	0	4	7	0	Politicians
+11	0	3	8	0	Targets of fraudulent professional opportunities
+11	0	1	10	0	Victims of deepfake-enabled fraud
+11	0	8	3	0	Voters in Kosovo
+10	0	5	5	0	Joe Biden
+10	0	7	3	0	Law enforcement
+10	0	1	7	2	People depicted in non-consensual intimate imagery
+9	0	5	4	0	AI agent system users
+9	0	1	8	0	Cryptocurrency investors
+9	0	4	5	0	General public of Canada
+9	0	6	3	0	General public of South Korea
+9	0	3	5	1	OpenAI users
+8	0	1	5	2	ChatGPT users experiencing suicidal ideation
+8	0	4	4	0	Government agencies
+8	0	5	3	0	Jewish people
+8	0	4	4	0	Kamala Harris
+8	0	3	5	0	Organizations
+8	0	4	4	0	publishers
+8	0	5	2	1	Software developers
+8	0	5	2	1	Targets of autonomous AI-enabled intrusion operations
+8	0	3	5	0	Victims of stalking
+8	0	0	7	1	Vulnerable chatbot users
+7	0	1	5	1	Chatbot users experiencing suicidal ideation
+7	2	4	1	0	Courts
+7	0	6	1	0	Emergency responders
+7	0	6	1	0	General public of Kenya
+7	0	3	4	0	General public of Singapore
+7	0	5	2	0	General public of the United Kingdom
+7	0	6	1	0	General public of Ukraine
+7	0	3	4	0	Individuals whose license plate data were accessed for non-law-enforcement purposes
+7	0	3	3	1	Meta AI users
+7	0	4	3	0	People with disabilities
+7	0	2	5	0	Targets of scams
+7	0	5	2	0	Ukraine
+6	0	1	5	0	BBC
+6	0	2	4	0	Character.ai users
+6	0	3	3	0	CNN
+6	0	3	3	0	Economically vulnerable people
+6	0	4	2	0	Facebook users in Kosovo
+6	0	6	0	0	General public of Bulgaria
+6	0	4	2	0	General public of Burkina Faso
+6	0	0	6	0	General public of Malta
+6	0	6	0	0	General public of Nigeria
+6	0	5	1	0	General public of South Africa
+6	0	3	3	0	General public of the European Union
+6	0	5	1	0	Government of Ukraine
+6	0	4	2	0	Governments
+6	0	2	4	0	Impersonated public figures
+6	0	5	1	0	Musicians
+6	0	2	4	0	Parents
+6	0	0	6	0	People misidentified by facial recognition systems
+6	0	2	4	0	Politicians in the United States
+6	1	5	0	0	Researchers
+6	0	0	4	2	Victims of child sexual abuse material
+6	0	4	2	0	Waymo passengers
+5	0	4	1	0	Albin Kurti
+5	1	4	0	0	Amazon customers
+5	0	3	2	0	Asian people
+5	1	1	3	0	Barack Obama
+5	0	3	2	0	Claude users
+5	0	2	3	0	Copilot users
+5	0	5	0	0	Copyright holders
+5	0	3	2	0	Customers
+5	0	1	4	0	General public of China
+5	0	3	2	0	General public of Ireland
+5	0	2	3	0	General public of New Zealand
+5	0	1	4	0	General public of Turkey
+5	0	2	3	0	Google
+5	0	1	4	0	Grok users
+5	0	2	3	0	internet users
+5	0	2	3	0	Men and boys
+5	0	2	3	0	Middle school students
+5	2	3	0	0	Parties to legal proceedings
+5	0	4	1	0	Police departments
+5	0	2	3	0	Taylor Swift
+5	0	5	0	0	tourists
+5	0	1	4	0	Victims of voice cloning impersonation scams
+5	0	3	2	0	WhatsApp users
+5	0	0	5	0	Writers
+4	0	2	2	0	Academic researchers
+4	1	3	0	0	Amazon
+4	0	2	2	0	Amazon delivery drivers
+4	0	1	3	0	Amazon Web Services (AWS) customers
+4	0	3	1	0	Anthropic
+4	0	3	1	0	artists
+4	0	0	4	0	Australian investors
+4	0	1	3	0	Authors
+4	0	0	4	0	Bank customers
+4	0	3	1	0	Email account holders
+4	0	1	3	0	Enterprise IT systems
+4	0	1	3	0	Financial institutions
+4	0	3	1	0	Gemini users
+4	0	0	4	0	General public of Brazil
+4	0	3	0	1	General public of California
+4	0	1	3	0	General public of France
+4	0	0	3	1	General public of Spain
+4	0	3	1	0	General public of Sudan
+4	0	3	1	0	General public of Tennessee
+4	0	2	2	0	General public of Thailand
+4	0	0	4	0	General public of the Philippines
+4	0	3	1	0	Government of Australia
+4	0	1	3	0	Imran Khan
+4	0	4	0	0	Intellectual Property rights holders
+4	0	3	1	0	Keir Starmer
+4	0	3	1	0	Legal system
+4	0	3	1	0	News organizations
+4	0	1	3	0	People recorded without consent
+4	0	0	4	0	People targeted by financial scams
+4	0	2	2	0	political candidates
+4	0	1	3	0	Political candidates targeted by deepfakes
+4	0	4	0	0	Relations between the United States and Ukraine
+4	0	4	0	0	Replika users
+4	0	3	1	0	Schools
+4	0	3	1	0	Songwriters
+4	0	2	2	0	The New York Times
+4	0	4	0	0	traffic participants
+4	0	3	1	0	Uber drivers
+4	0	4	0	0	Universal Music Group
+4	0	4	0	0	Universities
+4	0	2	2	0	Unknown
+4	0	1	3	0	Victims of automated cybercrime
+4	0	2	2	0	Victims of investment scams
+4	0	1	3	0	Victims of romance scams
+4	0	0	4	0	Victims of sextortion
+4	0	3	1	0	Volodymyr Zelenskyy
+4	0	2	2	0	Voters in the United States
+4	0	2	2	0	Website operators
+3	0	2	1	0	Academics
+3	0	2	1	0	AI coding assistant users
+3	0	2	1	0	Alexandria Ocasio-Cortez
+3	0	1	2	0	American voters
+3	1	1	1	0	Animal life
+3	0	2	1	0	Apple
+3	0	0	3	0	Banks
+3	0	2	1	0	Benjamin Netanyahu
+3	0	1	2	0	Boys
+3	0	2	1	0	ChatGPT
+3	0	3	0	0	Clients of lawyers
+3	0	0	3	0	Cryptocurrency investors defrauded by AI-generated profiles
+3	0	0	3	0	Cryptocurrency scam victims
+3	0	1	2	0	Diabetes patients
+3	0	2	1	0	digital artists
+3	0	2	1	0	Economically vulnerable patients
+3	0	2	1	0	Educational communities targeted by threats
+3	0	2	1	0	Elected officials
+3	0	2	1	0	Employees
+3	0	2	1	0	Employers
+3	0	3	0	0	Environmental quality
+3	0	3	0	0	Fact-checkers
+3	0	0	3	0	General public of Argentina
+3	0	3	0	0	General public of Bangladesh
+3	0	2	1	0	General public of Croatia
+3	0	0	3	0	General public of Cyprus
+3	0	1	2	0	General public of Hong Kong
+3	0	0	3	0	General public of Italy
+3	0	1	2	0	General public of Malaysia
+3	0	1	2	0	General public of Pakistan
+3	0	3	0	0	General public of San Francisco
+3	0	1	2	0	General public of Taiwan
+3	0	2	1	0	General public of Texas
+3	0	1	2	0	General public of the Netherlands
+3	0	2	1	0	General public of West Africa
+3	0	3	0	0	GitHub users
+3	0	2	1	0	Gmail users
+3	0	3	0	0	Google Images users
+3	0	2	1	0	Government of Moldova
+3	0	2	1	0	Government of the United States
+3	0	2	1	0	Healthcare organizations
+3	0	2	1	0	High schools
+3	0	0	3	0	Human trafficking victims
+3	0	1	2	0	Indian voters
+3	0	1	2	0	Lee Hsien Loong
+3	0	3	0	0	LinkedIn users
+3	0	1	2	0	Maia Sandu
+3	0	0	3	0	Mark Carney
+3	0	2	1	0	Mark Zuckerberg
+3	0	1	2	0	McDonald's customers
+3	0	3	0	0	Media consumers
+3	0	1	2	0	Media organizations
+3	0	2	1	0	Men
+3	0	2	1	0	Meta
+3	0	2	1	0	Muslims
+3	0	1	2	0	News consumers
+3	0	3	0	0	Open-source maintainers
+3	0	2	1	0	OpenClaw users
+3	0	3	0	0	Oprah Winfrey
+3	0	0	3	0	Palestinians
+3	0	1	1	1	Passengers
+3	0	1	2	0	People of color
+3	0	1	2	0	Perplexity users
+3	0	3	0	0	Public health
+3	0	0	3	0	Quantum AI victims
+3	0	3	0	0	Readers
+3	0	1	2	0	Religious communities
+3	0	1	2	0	Renters
+3	0	0	3	0	Robert Abela
+3	0	3	0	0	San Francisco Fire Department
+3	0	3	0	0	San Francisco firefighters
+3	0	3	0	0	San Francisco residents
+3	0	1	2	0	Scarlett Johansson
+3	0	1	2	0	Small business owners
+3	0	1	2	0	Taiwanese voters
+3	0	0	3	0	Targets of online impersonation
+3	0	2	1	0	Tesla
+3	0	0	3	0	Trafficking victims coerced into scam operations
+3	0	3	0	0	Travelers
+3	0	1	2	0	Unidentified companies compromised during Anthropic cybersecurity evaluations disclosed July 2026
+3	0	2	1	0	University applicants
+3	0	2	1	0	Vjosa Osmani
+3	0	0	3	0	Voice actors
+3	0	0	3	0	Wrongfully arrested individuals
+3	0	2	1	0	YouTube viewers
+2	0	0	2	0	Academics targeted by Matryoshka
+2	0	0	2	0	Academics targeted by Operation Overload
+2	0	0	2	0	Academics targeted by Storm-1679
+2	0	1	1	0	Accused people
+2	0	2	0	0	Advertisers
+2	0	1	1	0	African-American voters
+2	0	1	1	0	Airbnb users
+2	0	2	0	0	Alexa owners
+2	0	2	0	0	Amazon users
+2	0	1	1	0	Amazon workers
+2	0	1	1	0	American electorate
+2	0	1	1	0	American social media users
+2	0	0	2	0	Android users
+2	0	1	1	0	Anthropic customers
+2	0	2	0	0	Apple Intelligence users
+2	0	2	0	0	Apple users
+2	0	2	0	0	Arjun Singh
+2	0	0	2	0	Arup
+2	0	1	1	0	Asian women
+2	0	0	2	0	Australian welfare recipients
+2	0	2	0	0	Autonomous-vehicle passengers
+2	0	1	1	0	Baltimore County Public Schools community
+2	0	2	0	0	Bank of America
+2	0	2	0	0	Ben Stiller
+2	0	2	0	0	Berk Ergoz
+2	0	2	0	0	Biden administration
+2	0	2	0	0	Bing users
+2	0	1	1	0	Black Americans
+2	0	1	1	0	Black patients
+2	0	0	2	0	Black people in Detroit
+2	0	1	1	0	Black students
+2	0	2	0	0	Bola Tinubu
+2	0	1	1	0	Brad Pitt
+2	0	2	0	0	Brian Hood
+2	0	2	0	0	British Labour Party
+2	0	2	0	0	Bus passengers
+2	0	0	2	0	California residents
+2	0	0	2	0	Canadian investors
+2	0	1	1	0	Canadian media ecosystem
+2	0	2	0	0	Chicago Residents
+2	0	0	1	1	Child sexual abuse victims
+2	0	0	0	2	Children depicted in synthetic sexual content
+2	0	1	1	0	Chinese citizens
+2	0	1	1	0	Chinese general public
+2	0	1	1	0	Chuck Schumer
+2	0	2	0	0	CNET readers
+2	0	2	0	0	Communities debating AI data center development
+2	0	1	1	0	communities of color
+2	0	1	1	0	Community college students
+2	0	2	0	0	Community colleges
+2	0	1	1	0	Construction workers
+2	0	1	1	0	Consumers misled by fraudulent ads
+2	0	1	1	0	Cruise passengers
+2	0	0	2	0	Cryptocurrency exchanges
+2	0	0	2	0	Cryptocurrency users
+2	0	1	1	0	Data annotators
+2	0	1	1	0	Database operators
+2	0	2	0	0	David Woulard
+2	0	1	1	0	deepfaked celebrities
+2	0	1	1	0	DeepSeek users
+2	0	2	0	0	Deloitte
+2	0	1	1	0	Democratic National Committee
+2	0	2	0	0	Democratic Party
+2	0	1	1	0	Democratic Progressive Party
+2	0	0	2	0	Diplomats
+2	0	1	1	0	Disney
+2	0	2	0	0	Doctors
+2	0	0	1	1	Domestic violence victims
+2	0	2	0	0	Donald Trump supporters
+2	0	2	0	0	Drake
+2	0	1	1	0	Dumitru Alaiba
+2	0	2	0	0	E! News
+2	0	1	1	0	Elderly patients
+2	0	1	1	0	Elizabeth Warren
+2	0	1	1	0	Emergency medical patients
+2	0	1	1	0	Emergency services
+2	0	0	2	0	Enterprises relying on Microsoft 365 and identity services
+2	0	1	1	0	European Union
+2	0	2	0	0	Facebook users having posts about painful events
+2	1	1	0	0	Fans of Katy Perry
+2	0	0	2	0	Ferdinand Marcos Jr.
+2	0	0	2	0	Financial Times
+2	0	0	2	0	Francisco Arteaga
+2	0	0	2	0	Gazans
+2	0	1	1	0	General public misled by deepfake content
+2	0	2	0	0	General public of Armenia
+2	0	1	1	0	General public of Chicago
+2	0	1	1	0	General public of Florida
+2	0	1	1	0	General public of Germany
+2	0	1	1	0	General public of Illinois
+2	0	1	1	0	General public of Indonesia
+2	0	0	1	1	General public of Iran
+2	0	1	1	0	General public of Israel
+2	0	2	0	0	General public of Korea
+2	0	2	0	0	General public of Madhya Pradesh
+2	0	1	1	0	General public of New York
+2	0	1	1	0	General public of New York City
+2	0	2	0	0	General public of Norway
+2	0	2	0	0	General public of Papua New Guinea
+2	0	1	1	0	General public of Russia
+2	0	0	2	0	General public of Sweden
+2	0	0	2	0	Giorgia Meloni
+2	0	0	2	0	Global victims targeted by scams
+2	0	1	1	0	Google Gemini users
+2	0	0	2	0	Government of the Philippines
+2	0	2	0	0	Hamza Jilani
+2	0	2	0	0	healthcare providers
+2	0	2	0	0	Homeowners affected by AI-assisted insurance nonrenewals
+2	0	0	2	0	Identity theft victims
+2	0	0	2	0	Illinois residents
+2	0	2	0	0	Immigrants
+2	0	2	0	0	Independent artists
+2	0	0	2	0	Indian electorate
+2	0	1	1	0	Indian investors
+2	0	1	1	0	Individuals mistakenly detained by law enforcement
+2	0	0	2	0	Individuals subjected to unauthorized surveillance
+2	0	0	2	0	Individuals whose likenesses were used without consent
+2	0	2	0	0	Instinct users
+2	0	0	2	0	Investors in Malta
+2	0	1	0	1	Iranian schoolchildren
+2	0	0	2	0	IRS
+2	0	2	0	0	James Burjek
+2	0	2	0	0	JD Vance
+2	0	2	0	0	Jennifer Aniston
+2	0	1	1	0	Job applicants
+2	0	1	1	0	John Mahama
+2	0	0	2	0	Jonathan Shaw
+2	0	2	0	0	Jonathan Turley
+2	0	1	1	0	Justin Bieber
+2	1	1	0	0	Katy Perry
+2	0	2	0	0	Kosovo parliamentary candidates
+2	0	0	2	0	Lai Ching-te
+2	0	2	0	0	Law enforcement agencies
+2	0	2	0	0	Lawrence Wong
+2	0	1	1	0	Legal clients
+2	0	1	1	0	Legal observers
+2	0	2	0	0	Literary prize organizers
+2	0	2	0	0	Litigants
+2	0	1	1	0	Lumir Abdixhiku
+2	0	2	0	0	Maatkara Wilson
+2	0	0	2	0	macOS users
+2	0	2	0	0	Magnus Fiennes
+2	0	1	1	0	Marco Rubio
+2	0	2	0	0	Maritime workers
+2	0	0	2	0	Martin Lewis
+2	0	2	0	0	Michael Mell
+2	0	1	1	0	Microsoft Copilot users
+2	0	1	1	0	Middle schools
+2	0	1	0	1	Minab school-strike victims and families
+2	0	1	1	0	Ministarstvo zdravstva
+2	0	1	1	0	Ministry of Health (Croatia)
+2	0	2	0	0	Minorities
+2	0	0	2	0	Minors depicted in deepfake pornography
+2	0	1	1	0	Minors in Italy
+2	0	0	2	0	Misidentified individuals
+2	0	1	1	0	Moldovan general public
+2	0	1	1	0	neighborhoods of color
+2	0	1	1	0	New York City Police Department
+2	0	0	2	0	Nijeer Parks
+2	0	2	0	0	Nirmala Sitharaman
+2	0	2	0	0	Nnamdi Kanu
+2	0	0	2	0	Nomi users
+2	0	0	2	0	Non-native English speakers
+2	0	1	1	0	Pensioners
+2	0	2	0	0	People participating in U.S. AI policy debates
+2	0	2	0	0	People searching for missing pets
+2	0	1	1	0	People seeking information about the war in Iran
+2	0	2	0	0	People seeking weight loss supplements
+2	0	1	1	0	People susceptible to radicalism
+2	0	0	2	0	People with gambling disorders
+2	0	0	2	0	Philippines-China relations
+2	0	1	1	0	Police officers
+2	0	2	0	0	Policymakers
+2	0	0	2	0	Political figures
+2	0	2	0	0	political organizations
+2	0	2	0	0	Pope Francis
+2	0	0	2	0	Porcha Woodruff
+2	0	2	0	0	Predominantly Black communities
+2	0	2	0	0	Professors
+2	0	2	0	0	Public transit infrastructure operators
+2	0	0	2	0	Quran Reid
+2	0	2	0	0	Record labels
+2	0	1	1	0	Reddit users
+2	0	0	2	0	Religious institutions
+2	0	0	2	0	Renée Good
+2	0	2	0	0	Replika
+2	0	1	1	0	Retail investors
+2	0	0	2	0	Retirees seeking investment opportunities
+2	0	0	2	0	Rishi Sunak
+2	0	0	2	0	Robby Starbuck
+2	0	1	1	0	Robin Williams
+2	0	2	0	0	Ron DeSantis
+2	0	1	1	0	Sama
+2	0	1	1	0	Sama data annotators in Kenya
+2	0	1	1	0	San Francisco emergency services
+2	0	2	0	0	San Francisco public
+2	0	0	2	0	Sanjay Gupta
+2	0	1	1	0	Scam victims
+2	0	1	1	0	Scholars
+2	0	2	0	0	Scott Shambaugh
+2	0	0	2	0	Selena Gomez
+2	0	0	1	1	Sewell Setzer III
+2	0	1	1	0	sex workers
+2	0	1	0	1	Shajareh Tayyebeh Primary School
+2	0	1	0	1	Shajareh Tayyebeh Primary School community
+2	0	2	0	0	Sichuan general public
+2	0	2	0	0	Sidewalk users
+2	0	0	2	0	Single mothers
+2	0	1	1	0	small businesses
+2	0	2	0	0	Sony Music Entertainment
+2	0	2	0	0	Stan Burjek
+2	0	1	0	1	Students in India
+2	0	2	0	0	Students of color
+2	0	0	2	0	Surgical patients
+2	0	1	1	0	Target customers
+2	0	1	1	0	Targets of romance scams
+2	0	0	2	0	Targets of scammers in India
+2	0	0	2	0	Targets of scammers in Nigeria
+2	0	0	2	0	Taxpayers
+2	0	0	2	0	Taxpayers in the United States
+2	0	0	2	0	Teenagers targeted in sextortion scams
+2	0	0	1	1	Tesla users
+2	0	0	2	0	Thai PBS World
+2	0	0	2	0	Thai social media users
+2	0	1	1	0	The Guardian
+2	0	1	1	0	Third parties whose confidential data was exposed
+2	0	2	0	0	TikTok
+2	0	2	0	0	TikTok content creators
+2	0	1	1	0	TikTok young users
+2	0	2	0	0	Tony Justice
+2	0	1	1	0	transgender people
+2	0	2	0	0	Twitch users
+2	0	2	0	0	Twitter
+2	0	1	1	0	U.S. electorate
+2	0	1	1	0	Ukrainian social media users
+2	0	2	0	0	underrepresented groups
+2	0	1	1	0	United States
+2	0	1	1	0	United States Department of State
+2	1	1	0	0	United States Government
+2	0	1	1	0	Unnamed pedestrian
+2	0	2	0	0	unnamed Tesla driver
+2	0	1	1	0	Uruguayan general public
+2	0	2	0	0	USAID
+2	0	0	2	0	Uyghur people
+2	0	2	0	0	vehicle owners
+2	0	1	1	0	Veterans
+2	0	0	1	1	Victims of domestic abuse
+2	0	0	2	0	Victims of online radicalization
+2	0	1	0	1	Victims of school violence planners and assailants
+2	0	0	1	1	Victims of violent attack planners and assailants
+2	0	1	1	0	Voters in Ireland
+2	0	1	1	0	Voters in New York
+2	0	2	0	0	Warner Music Group
+2	0	2	0	0	Waymo
+2	0	2	0	0	Waze users
+2	0	0	2	0	Web3
+2	0	1	1	0	Wikimedia Foundation
+2	0	2	0	0	Women of color
+2	0	2	0	0	YouTube content creators
+2	0	1	1	0	YouTube creators
+1	0	0	1	0	'@Pokimane
+1	0	0	1	0	'@QTCinderella
+1	0	0	1	0	'@Sweet Anita
+1	0	1	0	0	"Leon" (pseudonymous Australian fraud analyst)
+1	0	1	0	0	15.ai
+1	0	1	0	0	15.ai users
+1	0	0	1	0	163 victims of Poipet-based scam gang
+1	0	0	1	0	18 Islamic State West Africa Province (ISWAP) fighters
+1	0	0	1	0	2023 Turkey–Syria earthquake victims
+1	0	0	1	0	2024 U.S. elections candidates
+1	0	1	0	0	2026 Hohhot photography competition
+1	0	0	1	0	22 women depicted in alleged Silleda AI-generated sexual images
+1	0	0	1	0	23 unnamed victims whose payment accounts were accessed
+1	0	0	0	1	247 women in Spain (unnamed)
+1	0	0	1	0	27 of Retool's clients
+1	0	0	1	0	A legal team representing Northbound Processing
+1	0	0	1	0	a software engineer named Mark
+1	0	0	1	0	A-level pupils
+1	0	0	1	0	A.B. Paterson College
+1	0	0	1	0	A.B. Paterson College students and staff depicted in alleged AI-generated explicit images
+1	0	0	1	0	Aadhaar holders
+1	0	0	1	0	Abigail Ruvalcaba
+1	0	1	0	0	ABKCO Music
+1	0	0	1	0	Abuse survivors
+1	0	1	0	0	Academic conferences
+1	0	1	0	0	Academic journals
+1	0	1	0	0	Academic staff
+1	0	1	0	0	Académie Goncourt
+1	0	1	0	0	Accused minor in Victoria state murder case
+1	0	0	1	0	Acquaintances depicted in the Dongdaemun police officer's alleged sexual deepfakes
+1	0	0	1	0	Activists
+1	0	1	0	0	Actors
+1	0	0	1	0	Adam Dean
+1	0	1	0	0	Adam Levine
+1	0	0	1	0	Adam Raine
+1	0	1	0	0	Adam Sandler
+1	0	0	1	0	Adam Toledo
+1	0	1	0	0	adaptive fashion retailers
+1	0	0	1	0	Adele
+1	0	0	1	0	Adolescent boys
+1	0	1	0	0	Adriane Capers
+1	0	0	1	0	Afaan Oromo-speaking Facebook users
+1	0	0	1	0	African American applicants
+1	0	0	1	0	African asylum seekers
+1	0	1	0	0	African partners of the United States Department of State
+1	0	1	0	0	African-American patients
+1	0	0	1	0	Agnes Wold
+1	0	1	0	0	Ahmed Al Ahmed
+1	0	1	0	0	Ahmed Dogan
+1	0	1	0	0	AI companies facing reputational damage
+1	0	1	0	0	AI customer support system users
+1	0	1	0	0	AI policy stakeholders
+1	0	1	0	0	AI researchers
+1	0	0	1	0	AI service providers
+1	0	1	0	0	AIDS 2026 attendees
+1	0	0	1	0	Airbnb
+1	0	1	0	0	Airbnb customers
+1	0	1	0	0	Airbus
+1	0	1	0	0	Airline customers
+1	0	0	1	0	Airline Passengers
+1	0	1	0	0	Airlines
+1	0	0	0	1	Airplane crew
+1	0	0	0	1	Airplane passengers
+1	0	0	1	0	Airport travelers in South Korea
+1	0	0	1	0	AIXBT Investors
+1	0	0	1	0	AIXBT system
+1	0	0	1	0	AIXBT users
+1	0	1	0	0	Al-Udeid Air Base
+1	0	1	0	0	Alabama Department of Corrections
+1	0	0	1	0	Alan Kohler
+1	0	1	0	0	Alaska Board of Education members
+1	0	1	0	0	Alaskan education policymakers
+1	0	1	0	0	Alaskan education system
+1	0	1	0	0	Alaskan parents of students
+1	0	1	0	0	Alaskan students
+1	0	0	1	0	Albanians in the United Kingdom
+1	0	0	1	0	Aledo High School students
+1	0	0	1	0	Aleksandar Vučić
+1	0	1	0	0	Alemka Markotić
+1	0	0	1	0	Aleotti family
+1	0	1	0	0	Alex Bilzerian
+1	0	1	0	0	Alex Harker
+1	0	1	0	0	Alex Morgan
+1	0	0	1	0	Alex Pretti
+1	0	1	0	0	Alex Rivlin
+1	0	0	1	0	Alexa children users
+1	0	0	1	0	Alexa users
+1	0	0	1	0	Alexander Taylor
+1	0	1	0	0	Alexis Majano
+1	0	0	1	0	Alibaba
+1	0	0	0	1	Alice Carrier
+1	0	0	0	1	All life on earth
+1	0	1	0	0	Allison L. Stillman
+1	0	0	1	0	Allocation Adulte Handicapé recipients
+1	0	0	1	0	Allyson (surname withheld)
+1	0	0	1	0	Alonzo Sawyer
+1	0	1	0	0	Amanda Claypool
+1	0	0	1	0	Amanda Curry
+1	0	0	1	0	Amarsaikhan Sainbuyan
+1	0	1	0	0	Amaya Ross
+1	0	1	0	0	Amazon applicants
+1	0	0	1	0	Amazon customers in India
+1	0	1	0	0	Amazon delivery workers
+1	0	0	1	0	Amazon Echo customers
+1	0	1	0	0	Amazon Echo users
+1	0	1	0	0	Amazon Flex drivers
+1	0	1	0	0	Amazon Flex employees
+1	0	1	0	0	Amazon Fresh
+1	0	0	1	0	Amazon fulfillment center workers
+1	0	0	1	0	Amazon Music
+1	0	0	1	0	Amazon Q users
+1	1	0	0	0	Amazon sellers
+1	0	1	0	0	Amazon warehouse workers
+1	0	1	0	0	Amber George
+1	0	1	0	0	Amber Smith
+1	0	0	1	0	ambulance patient
+1	0	0	1	0	American businesses
+1	0	0	1	0	American citizens
+1	0	0	1	0	American conservatives
+1	0	1	0	0	American government
+1	0	0	1	0	American patients
+1	0	0	1	0	American patients of minority groups
+1	0	0	1	0	American pharmacists
+1	0	0	1	0	American physicians
+1	0	1	0	0	American public
+1	0	1	0	0	American public figures
+1	0	0	0	1	American Reproductive Centers in Palm Springs
+1	0	0	1	0	American widows
+1	0	1	0	0	American Zoetrope
+1	0	1	0	0	Amina V.
+1	0	0	1	0	Amir Yaron
+1	0	0	0	1	Amit (family name unknown)
+1	0	0	1	0	Amit Patel
+1	0	0	1	0	Amy Newton
+1	0	1	0	0	An Appalachian Summer Festival attendees
+1	0	0	1	0	Anders Tegnell
+1	0	0	1	0	Anderson Cooper
+1	0	1	0	0	Andon Labs
+1	0	1	0	0	Andrea Rozenberg
+1	0	1	0	0	Andreea-Maria Tobosaru
+1	0	0	1	0	Andres Asion
+1	0	0	1	0	Andrew (surname withheld)
+1	0	0	1	0	Andrew Bailey
+1	0	0	1	0	Andrew Forrest
+1	0	0	1	0	Andrew M.
+1	0	1	0	0	Andrew M. Gass
+1	0	1	0	0	Andriy Biletsky
+1	0	0	1	0	Android users in earthquake-affected areas
+1	0	0	1	0	Android users in earthquake-affected areas of Turkey
+1	0	0	1	0	Angel Aquino
+1	0	1	0	0	Angel Leal
+1	0	0	1	0	Angela Lipps
+1	0	0	1	0	Angela Rayner
+1	0	0	1	0	Angélica Huck
+1	0	1	0	0	Angelina Jolie
+1	0	0	1	0	Anne (French interior decorator)
+1	0	0	1	0	Anne Jakkraphong Jakrajutatip
+1	0	1	0	0	anonymous Pashto-speaking refugee
+1	0	1	0	0	Anonymous student
+1	0	0	1	0	Anonymous university professor targeted by James Florence Jr.
+1	0	0	1	0	Anthony Albanese
+1	0	0	1	0	Anthony Fauci
+1	0	1	0	0	Anthropic users
+1	0	1	0	0	Antonio Radic
+1	0	0	1	0	Anura Kumara Dissanayake
+1	0	0	1	0	Anuraag Gupta
+1	0	1	0	0	Anutin Charnvirakul
+1	0	0	1	0	Anwar Ibrahim
+1	0	1	0	0	AOS 47 community
+1	0	1	0	0	Apollo Go passengers
+1	0	1	0	0	Apple card credit applicants
+1	0	1	0	0	Apple card users
+1	0	1	0	0	Apple customers
+1	0	1	0	0	Apple Maps users
+1	0	0	1	0	Apple Music
+1	0	1	0	0	Apple Watch users doing winter activities
+1	0	0	1	0	applicants over 40
+1	0	0	1	0	applicants with disabilities
+1	0	0	1	0	Arabic-speaking Facebook users
+1	0	0	1	0	Archana
+1	0	0	1	0	Ari Melber
+1	0	1	0	0	Arizona Court of Appeals
+1	0	1	0	0	Arkansas healthcare workers
+1	0	1	0	0	Arkansas Medicaid waiver program beneficiaries
+1	0	0	1	0	Arnold Subel
+1	0	0	1	0	Arrested individuals in New Orleans
+1	0	0	1	0	arrested people
+1	0	0	1	0	Arriani Jaileen Arroyo
+1	0	0	1	0	Arriani Jaileen Arroyo's family
+1	0	1	0	0	Ars Technica readers
+1	0	1	0	0	artists publishing on social media
+1	0	1	0	0	artists submitting in the digital arts category
+1	0	1	0	0	Arve Hjalmar Holmen
+1	0	1	0	0	ASEAN
+1	0	1	0	0	Ashkali community in Kosovo
+1	0	1	0	0	Ashkali people
+1	0	1	0	0	Ashley Beauchamp
+1	0	1	0	0	Ashley James
+1	0	1	0	0	Ashley McIsaac
+1	0	1	0	0	Asian people in the United Kingdom
+1	0	0	1	0	Asian Wave Alliance
+1	0	0	1	0	Associates of Hong Kong pro-democracy activists
+1	0	0	1	0	At least 19 Bolivian citizens seeking employment
+1	0	1	0	0	Athletes
+1	0	1	0	0	Atlantic City casino-hotel guests allegedly charged anti-competitively high room rates
+1	0	1	0	0	Aung San Suu Kyi
+1	0	0	1	0	Aurelijus Veryga
+1	0	1	0	0	Auschwitz Memorial Museum
+1	0	0	1	0	Austin Gordon
+1	0	1	0	0	Austin Independent School District
+1	0	1	0	0	Austin-Travis County EMS
+1	0	0	1	0	Australian businesses
+1	0	0	1	0	Australians with chronic health problems
+1	0	0	1	0	authors of copyrighted works
+1	0	1	0	0	Automated driving system deployers
+1	0	0	1	0	Averof Neofytou
+1	0	0	1	0	AWS
+1	0	0	1	0	aws tOOLKIT USERS
+1	0	1	0	0	Ayrin (pseudonym)
+1	0	0	1	0	Azure OpenAI customers
+1	0	0	1	0	Bacchus Marsh Grammar girls
+1	0	0	1	0	Bacchus Marsh Grammar students
+1	0	0	1	0	Balloon sinuplasty patients
+1	0	0	1	0	Baltimore residents
+1	0	0	1	0	Banca d'Italia
+1	0	0	1	0	Bank account holders enrolled in auto-saves
+1	0	0	1	0	Bank customers in the Netherlands
+1	0	0	1	0	Bank of Cyprus
+1	0	0	1	0	Bank of Cyprus customers
+1	0	0	1	0	Bank of England
+1	0	0	1	0	Bank of Italy
+1	0	0	1	0	Bank of Montreal
+1	0	0	1	0	Barack Obama White House Instagram account
+1	0	0	1	0	Barbara O'Neill
+1	0	1	0	0	Bath officials
+1	0	0	1	0	Baton Haxhiu
+1	0	1	0	0	Bay Area residents targeted by Trump Golden Eagles scam
+1	0	0	1	0	Bayou Title
+1	0	1	0	0	BBC News
+1	0	0	1	0	BBC News presenters
+1	0	1	0	0	Bear River Middle School (California)
+1	0	1	0	0	Beastie Boys
+1	0	0	1	0	Bee Cups
+1	0	1	0	0	Beep automated shuttle bus passengers
+1	0	1	0	0	Begoña Gómez
+1	0	1	0	0	Belgian government
+1	0	0	0	1	Belgian Man
+1	0	0	1	0	Bellefonte Area High School
+1	0	1	0	0	Ben Cardin
+1	0	0	1	0	Ben Perkin's parents
+1	0	1	0	0	Benedetto Vigna
+1	0	0	0	1	Benjamin Maldonado
+1	0	1	0	0	Benjamin Mauerberger
+1	0	0	1	0	Benjamin Riley
+1	0	1	0	0	Bereaved families
+1	0	0	1	0	Beretta family
+1	0	0	1	0	Bernice King
+1	0	0	1	0	Bernie Sanders
+1	0	1	0	0	Bert Gor
+1	0	1	0	0	Besnik Tahiri
+1	0	0	1	0	Betfair users
+1	0	1	0	0	Beth Holland
+1	0	0	1	0	Beth Hyland
+1	0	1	0	0	Beverly Hills citizens
+1	0	0	1	0	Beyoncé
+1	0	1	0	0	Bhupesh Baghel
+1	0	1	0	0	Biafra activists
+1	0	1	0	0	Bicyclist
+1	0	0	1	0	Bicyclists
+1	0	0	1	0	Biden presidential campaign
+1	0	0	1	0	Bill Ackman
+1	0	1	0	0	Bill Cosens
+1	0	0	1	0	Bill Gates
+1	0	1	0	0	Billy Ramirez
+1	0	1	0	0	Bing Chat users
+1	0	1	0	0	Birkenhead News
+1	0	1	0	0	Bishop T.D. Jakes
+1	0	1	0	0	Bishop’s Stortford Independent
+1	0	0	1	0	Bita Hemmati
+1	0	1	0	0	Black actresses
+1	0	0	1	0	Black asylum seekers
+1	0	1	0	0	Black celebrities
+1	0	0	1	0	Black Chicago residents
+1	0	1	0	0	Black college students
+1	0	0	1	0	Black communities
+1	0	1	0	0	Black Facebook users
+1	0	1	0	0	Black families in Allegheny
+1	0	1	0	0	Black Google Home Mini users
+1	0	1	0	0	Black Lives Matter activists
+1	0	1	0	0	Black Livonia residents
+1	0	1	0	0	Black men who underwent lung function tests between 2010 and 2020 and potentially received inaccurate or delayed diagnoses and medical interventions due to the biased algorithm
+1	0	1	0	0	Black people in Bahia
+1	0	1	0	0	Black people in Brazil
+1	0	0	1	0	Black people in Louisiana
+1	0	1	0	0	Black people in the United Kingdom
+1	0	0	1	0	Black renters
+1	0	1	0	0	Black residents in Edmonton
+1	0	1	0	0	Black South Africans
+1	0	0	1	0	Black State Farm customers
+1	0	0	1	0	Black taxpayers
+1	0	1	0	0	Black test-takers
+1	0	0	1	0	Black voters
+1	0	1	0	0	Black WeChat users
+1	0	1	0	0	Black women
+1	0	0	0	1	Blake Gallier
+1	0	0	1	0	Blake Shelton
+1	0	1	0	0	BlenderBot 3 users
+1	0	1	0	0	Blendi Fevziu
+1	0	1	0	0	Blind people
+1	0	0	1	0	Blockchain projects
+1	0	1	0	0	BMG Rights Management
+1	0	1	0	0	BMW
+1	0	1	0	0	BMW Toronto
+1	0	0	1	0	BNN Breaking readers
+1	0	0	1	0	Bobbi Althoff
+1	0	1	0	0	Boies Schiller Flexner LLP
+1	0	1	0	0	Bondi Beach shooting bystanders
+1	0	0	1	0	Bonneville Foods Private Limited
+1	0	0	1	0	Booking.com
+1	0	0	1	0	Booking.com customers
+1	0	1	0	0	Boone County Sheriff's Office
+1	0	1	0	0	Boone County, Missouri, resident targeted by alleged AI voice kidnapping scam
+1	0	1	0	0	Boosie Badazz
+1	0	1	0	0	Bougainville Autonomous Government
+1	0	0	1	0	Brandon Upchurch
+1	0	0	1	0	Brazilian consumers defrauded via Instagram ads
+1	0	1	0	0	Brazilian labor courts
+1	0	0	1	0	Bree Smith
+1	0	0	1	0	Breeze Liu
+1	0	0	1	0	Brian Belski
+1	0	1	0	0	Brian Crecente
+1	0	0	1	0	Brian Hofer
+1	0	1	0	0	Brian May fans
+1	0	1	0	0	Brian Moynihan
+1	0	1	0	0	Bridget Todd
+1	0	1	0	0	Bridget Todd's family
+1	0	1	0	0	Bridgeton Police Department
+1	0	0	1	0	British businesses
+1	0	0	1	0	British public
+1	0	0	1	0	British public figures
+1	0	0	1	0	British Royal Family
+1	0	0	1	0	British Royal Family's staff
+1	0	0	1	0	British single mothers
+1	0	1	0	0	British voters
+1	0	1	0	0	Brittany N. Lovejoy
+1	0	1	0	0	Bronwyn Hendry
+1	0	0	1	0	Brown communities
+1	0	0	1	0	Browser extension users
+1	0	0	1	0	Bruce Vilanch
+1	0	0	1	0	Bruce Willis
+1	0	0	1	0	Bruno Lemos
+1	0	0	1	0	Bryce Vincent Gowryluk
+1	0	1	0	0	Bucheon citizens
+1	0	0	1	0	Budapest Bank call center employees
+1	0	0	1	0	Budapest Bank callers
+1	0	0	1	0	Budapest Bank customers
+1	0	1	0	0	Buddhika Rajapakse
+1	0	1	0	0	Buding Movie Tickets
+1	0	0	1	0	Buenos Aires children
+1	0	0	1	0	Buenos Aires residents
+1	0	1	0	0	Bugatti
+1	0	0	0	1	Building occupants
+1	0	1	0	0	Bukayo Saka
+1	0	1	0	0	Bulgarian Facebook users
+1	0	1	0	0	Bulgarian voters
+1	0	0	1	0	Bulgarians in the United Kingdom
+1	0	0	1	0	Buna Independent School District community
+1	0	1	0	0	Bunnings customers
+1	0	0	1	0	Burmese-speaking Facebook users
+1	0	1	0	0	Bus shelter users
+1	0	1	0	0	Business owners
+1	0	1	0	0	Business website users
+1	0	1	0	0	businesses on Facebook
+1	0	0	1	0	Businesses using biometrics
+1	0	1	0	0	Butler Snow
+1	0	0	1	0	ByBit
+1	0	0	1	0	Bystanders and guests of the Trump International Hotel in Las Vegas
+1	0	0	1	0	Bystanders recorded by smart glasses
+1	0	0	1	0	C. Joseph Vijay
+1	0	0	1	0	Cai Xia
+1	0	1	0	0	Caine Prize for African Writing
+1	0	1	0	0	Caleb Cain
+1	0	0	1	0	California bar exam takers
+1	0	1	0	0	California communities of color
+1	0	0	1	0	California community college faculty
+1	0	0	1	0	California community college students
+1	0	0	1	0	California community colleges
+1	0	1	0	0	California Court of Appeal, Second Appellate District
+1	0	0	1	0	California Department of Motor Vehicles
+1	0	1	0	0	California drivers
+1	0	1	0	0	California gasoline purchasers
+1	0	1	0	0	California Highway Patrol
+1	0	0	0	1	California public
+1	0	1	0	0	call center agents having non-Midwestern-American accent
+1	0	0	1	0	Call center workers
+1	0	0	1	0	Caltagirone family
+1	0	0	1	0	Canadian cryptocurrency investors
+1	0	1	0	0	Canadian Journal of Respiratory Therapy
+1	0	1	0	0	Canadian students
+1	0	1	0	0	Canadian taxpayers
+1	0	0	1	0	cancer patients
+1	0	0	1	0	Cannes Lions International Festival of Creativity
+1	0	0	1	0	Caprotti family
+1	0	1	0	0	Car dealerships
+1	0	0	1	0	Car rental businesses
+1	0	1	0	0	Car rental customers
+1	0	0	1	0	Cara Hunter
+1	0	0	1	0	Carmen Lau
+1	0	0	1	0	Carmine Marceno
+1	0	1	0	0	Carnie Wilson
+1	0	0	1	0	Caroline van der Plas
+1	1	0	0	0	Carollers
+1	0	1	0	0	Carolyn Adams
+1	0	0	1	0	Carrie Williams
+1	0	1	0	0	Casino-hotel customers
+1	0	1	0	0	Catherine Connolly
+1	0	0	1	0	Cathie Wood
+1	0	0	1	0	Catholic Health
+1	0	1	0	0	Catholics
+1	0	0	1	0	Cathy Newman
+1	0	1	0	0	Céline Dion
+1	0	0	1	0	Centennial Bank
+1	0	1	0	0	Central Bank of Nigeria
+1	0	1	0	0	Central Board of Secondary Education students
+1	0	0	1	0	Central Group (Thailand)
+1	0	0	1	0	Centrelink
+1	0	1	0	0	Centrelink account holders
+1	0	0	1	0	Centrelink beneficiaries
+1	0	0	1	0	Chaac Pizza Northeast
+1	0	1	0	0	Chad Larson
+1	0	1	0	0	Chai users
+1	0	1	0	0	Chainalysis
+1	0	1	0	0	Chainalysis users
+1	0	0	0	1	Changan Qiyuan vehicle occupants
+1	0	1	0	0	Channels Television
+1	0	1	0	0	Chantal Rodrigues
+1	0	0	1	0	Charbel Habib
+1	0	0	1	0	Charlie Cleveland
+1	0	0	1	0	Charlotte Austin
+1	0	1	0	0	Chase Whiteside
+1	0	0	1	0	Chatbot developers
+1	0	1	0	0	Chengcheng County Shaanxi residents
+1	0	1	0	0	Cherelle Kozak
+1	0	0	1	0	Cherokee Bluff High School (Georgia)
+1	0	1	0	0	Cherokee County Sheriff’s Office (Georgia)
+1	0	1	0	0	Chevrolet of Watsonville
+1	0	1	0	0	Chicago drivers
+1	0	1	0	0	Chicago Minority Communities
+1	0	1	0	0	Chicago Police Department
+1	0	0	1	0	Chicago Tribune
+1	0	1	0	0	Chicago voters
+1	0	1	0	0	child named Christopher
+1	0	0	1	0	Children exposed to AI-generated self-harm content
+1	0	0	1	0	Children exposed to AI-generated sexual content
+1	0	0	1	0	Children interacting with Kumma
+1	0	0	1	0	Children interacting with Miko 3
+1	0	1	0	0	Children killed in the Vanderbijlpark school-transport crash
+1	0	1	0	0	children of minority groups
+1	0	0	1	0	children using Alexa
+1	0	0	1	0	Children whose data was collected and used for advertising
+1	0	1	0	0	Chinese Communist Party
+1	0	1	0	0	Chinese companies
+1	0	0	1	0	Chinese dissidents
+1	0	1	0	0	Chinese government
+1	0	1	0	0	Chinese minority groups
+1	0	0	1	0	Chinese online platform users
+1	0	1	0	0	Chinese startups
+1	0	1	0	0	Chinese tech workers
+1	0	1	0	0	Chinonso Egemba
+1	0	1	0	0	Chinook Centre mall goers
+1	0	1	0	0	Chris Cowell
+1	0	1	0	0	Chris Cuomo
+1	0	1	0	0	Chris Mohney
+1	0	1	0	0	Chris Mohney's family
+1	0	1	0	0	Christchurch drivers
+1	0	0	1	0	Christeyns
+1	0	0	1	0	Christian Erickson
+1	0	0	1	0	Christopher Gatlin
+1	0	0	1	0	Christopher Golden
+1	0	1	0	0	Christopher I. Kachouroff
+1	0	1	0	0	Christopher Kohls
+1	0	0	1	0	Chunji Jin
+1	0	1	0	0	Church of Scientology Celebrity Centre International
+1	0	1	0	0	Church of Scientology International
+1	0	0	1	0	Churches
+1	0	1	0	0	Cindy Picos
+1	0	1	0	0	CIOs
+1	0	0	1	0	Ciro Pellegrino
+1	0	1	0	0	Citigroup
+1	0	0	1	0	Citizen TV
+1	0	0	1	0	Citizens of various African nations
+1	0	1	0	0	Citizenship, immigration, and refugee policy stakeholders
+1	0	1	0	0	City Magazine
+1	0	1	0	0	City of Aberdeen, Mississippi
+1	0	0	1	0	City of Athens, Tennessee
+1	0	1	0	0	City of Johannesburg Emergency Management Services
+1	0	1	0	0	City of Portland
+1	0	0	1	0	city traffic participants
+1	0	0	1	0	Civic society
+1	0	1	0	0	Civil society groups
+1	0	0	1	0	Civil society of Iran
+1	0	0	1	0	Civil society organizations in developing countries
+1	0	0	1	0	Civil society organizations in Serbia
+1	0	0	1	0	Civil society workers
+1	0	0	1	0	Claims verification and due diligence infrastructures in secondary debt markets
+1	0	1	0	0	Claire Vo
+1	0	1	0	0	Clara Jeffery
+1	0	1	0	0	Clark Howard
+1	0	1	0	0	Clarkesworld
+1	0	1	0	0	Clarkesworld readers
+1	0	0	1	0	Classmates of two unnamed middle school boys
+1	0	1	0	0	Classmates of unnamed adolescent boy in Quilmes, Argentina
+1	0	1	0	0	Claude Code users
+1	0	1	0	0	Clients of Goody Law Group
+1	0	1	0	0	Clients of Morgan & Morgan
+1	0	1	0	0	Cline Bot Inc.
+1	0	1	0	0	Cline CLI users
+1	0	1	0	0	Clinicians
+1	0	1	0	0	Clive Kabatznik
+1	0	0	1	0	Cloud LLM service providers
+1	0	0	1	0	Cloud LLM users
+1	0	0	1	0	Clyde Caruana
+1	0	1	0	0	Clyde Vanel
+1	0	0	1	0	CNN Philippines
+1	0	1	0	0	Coco Robotics
+1	0	1	0	0	Cody Enterprise
+1	0	1	0	0	Cody Enterprise readers
+1	0	1	0	0	Coffee Meets Bagel users
+1	0	1	0	0	Coffee Meets Bagel users having no ethnicity preference
+1	0	1	0	0	Cogo Guebara
+1	0	0	1	0	Colleagues of Hannah Grundy
+1	0	0	1	0	Colleen Fagan
+1	0	0	1	0	Collège Béliveau students
+1	0	0	1	0	Collien Fernandes
+1	0	0	1	0	Collin Pearson
+1	0	1	0	0	Communities impacted by Hurricane Helene
+1	0	1	0	0	Community service organizations
+1	0	1	0	0	Companies hiring for remote positions
+1	0	1	0	0	Companies in general
+1	0	0	1	0	Companies in Singapore
+1	0	0	1	0	Companies in the United States
+1	0	0	1	0	Companies whose domains and websites are impersonated by scammers
+1	0	1	0	0	Computer science PhD applicants
+1	0	1	0	0	Concord Music Group
+1	0	0	1	0	Congregants
+1	1	0	0	0	Congressional public records
+1	0	0	1	0	Congresswomen
+1	0	0	1	0	Connecticut State Police
+1	0	0	1	0	ConnectWise
+1	0	0	1	0	ConnectWise customers
+1	0	1	0	0	Conservationists in Bangladesh
+1	0	1	0	0	Conservationists in the United Kingdom
+1	0	0	1	0	Conservative Party (UK)
+1	0	1	0	0	Consumers affected by insurance rates
+1	0	0	1	0	Consumers charged overdraft fees due to auto-saves
+1	0	0	1	0	Consumers denied overdraft reimbursement
+1	0	1	0	0	Consumers of wellness and beauty products
+1	0	1	0	0	Consumers relying on accurate image categorization
+1	0	1	0	0	Consumers seeking auto insurance
+1	0	0	1	0	Consumers targeted by ransomware
+1	0	0	1	0	Consumers who purchased fake Outback vouchers
+1	0	0	1	0	Consumers whose accrued interest was retained
+1	0	1	0	0	Content creators
+1	0	1	0	0	Cosens family
+1	0	1	0	0	Coupang customers
+1	0	1	0	0	Coupang suppliers
+1	0	1	0	0	Court-appointed liquidators
+1	0	1	0	0	COVID patients
+1	0	1	0	0	COVID-19 healthcare providers
+1	0	1	0	0	COVID-19 patients
+1	0	0	1	0	Creative industries
+1	0	1	0	0	Crecente family
+1	0	0	1	0	Credit card issuers
+1	0	0	1	0	Crew of Chinese vessel targeted for United States military interception
+1	0	1	0	0	criminal investigators
+1	0	0	1	0	Critical infrastructure systems
+1	0	0	1	0	Critics of the Chinese government
+1	0	1	0	0	Croatian investors
+1	0	1	0	0	Cruise
+1	0	1	0	0	Cruise customers
+1	0	1	0	0	Cruise driver employee
+1	0	1	0	0	Cruise vehicle
+1	0	1	0	0	Cruise vehicles
+1	0	1	0	0	CrushOn.AI users
+1	0	0	1	0	Cryptocurrency infrastructure
+1	0	0	1	0	Cryptocurrency market participants exposed to fraudulent claims resale
+1	0	0	1	0	Cryptocurrency platforms
+1	0	0	1	0	Cryptocurrency token holders
+1	0	0	1	0	Cryptocurrency wallet owners
+1	0	1	0	0	Culver City Fire Department
+1	0	0	1	0	Cummins
+1	0	1	0	0	Curl
+1	0	1	0	0	Cursor users
+1	0	1	0	0	Cybersecurity and Infrastructure Security Agency
+1	0	0	1	0	Cybersecurity firms
+1	0	0	1	0	Cynthia Black
+1	0	1	0	0	Daejeon Fire Headquarters
+1	0	1	0	0	Daejeon Metropolitan City
+1	0	1	0	0	Daejeon Metropolitan Police Agency
+1	0	0	1	0	Daily Mirror
+1	0	0	1	0	Daily Mirror of Sri Lanka
+1	0	1	0	0	Dan Simmons
+1	0	1	0	0	Dana Yao
+1	0	1	0	0	Dana Yao's husband Robert
+1	0	1	0	0	Dangdang
+1	0	0	1	0	Daniel Kurzyna
+1	0	1	0	0	Daniel Porceddu
+1	0	0	1	0	Daniel Swenson
+1	0	0	1	0	DAO Token Holders
+1	0	1	0	0	Dari-speaking asylum seekers
+1	0	1	0	0	dark-skinned people
+1	0	1	0	0	dark-skinned women
+1	0	0	1	0	Darn Tough Vermont
+1	0	1	0	0	Dartmouth College
+1	0	1	0	0	Data center developers
+1	0	0	1	0	DataTalks.Club
+1	0	0	1	0	DataTalks.Club users
+1	0	1	0	0	Daughter of Boone County, Missouri, resident targeted by alleged AI voice kidnapping scam
+1	0	0	1	0	Daughter of Deborah Del Mastro
+1	0	1	0	0	Daughter of Linda Roan
+1	0	0	1	0	Daughter of Mark A. Young
+1	0	0	1	0	Dave Fanning
+1	0	1	0	0	David Amron
+1	0	0	1	0	David Beckham
+1	0	1	0	0	David Burt
+1	0	1	0	0	David Clough
+1	0	1	0	0	David Faber
+1	0	0	1	0	David Greene
+1	0	1	0	0	David Harris
+1	0	1	0	0	David M. Schwartz
+1	0	1	0	0	David Mayer
+1	0	0	1	0	David Rosenberg
+1	0	0	1	0	David Rosenthal
+1	0	1	0	0	David Schwimmer
+1	0	1	0	0	David Taylor-Robinson
+1	0	0	0	1	David Williams
+1	0	0	1	0	David Yambio
+1	0	0	1	0	DeAndrea Salvador
+1	0	0	1	0	Deborah Del Mastro
+1	0	0	1	0	Deere
+1	0	1	0	0	Defendants in Brazilian labor cases
+1	0	1	0	0	Defense counsel in Lacey v. State Farm
+1	0	0	1	0	Dehenna Davison
+1	0	1	0	0	Dejona Mihali
+1	0	0	1	0	Del Vecchio family
+1	0	0	1	0	Delhi Metro Rail Corporation
+1	0	0	1	0	Deliveroo workers
+1	0	0	1	0	Deliveroo workers with legitimate reasons for cancelling shifts
+1	0	0	1	0	delivery truck
+1	0	1	0	0	Delphi Technologies
+1	0	1	0	0	Democratic League of Kosovo
+1	0	1	0	0	Democratic League of Kosovo Youth Forum
+1	0	0	1	0	Democratic process in Slovakia
+1	0	1	0	0	Democrats
+1	0	0	0	1	Deng (31-year-old driver of a Xiaomi SU7 Ultra)
+1	0	0	1	0	Denise Green
+1	0	1	0	0	Dennis Morida
+1	0	1	0	0	Denzel Washington
+1	0	1	0	0	Department of Employment and Workplace Relations (DEWR)
+1	0	1	0	0	Department of Health and Social Care
+1	0	1	0	0	Department of Housing and Urban Development (HUD)
+1	0	1	0	0	Department of State
+1	0	0	1	0	Department of Veterans Affairs (VA)
+1	0	0	1	0	Derek Mobley
+1	0	0	1	0	Derence V. Fivehouse
+1	0	1	0	0	Derrick Ingram
+1	0	0	0	1	Derrick Monet
+1	0	1	0	0	Designers and developers using Figma’s AI tool
+1	0	0	1	0	DeStefanos family
+1	0	0	1	0	Developers
+1	0	0	1	0	Developers and businesses incorporating AI-suggested packages
+1	0	0	1	0	developers using Replit in production environments
+1	0	1	0	0	Device owners
+1	0	0	1	0	Diabetes patients in New Zealand
+1	0	0	1	0	Diana Taherabadi
+1	0	1	0	0	Dianne Milton
+1	0	1	0	0	Diaspora
+1	0	1	0	0	Dick Cheney
+1	0	0	1	0	Digital asset holders
+1	0	1	0	0	Digitally excluded populations
+1	0	0	0	1	Dillon Angulo
+1	0	1	0	0	Dimal Basha
+1	0	1	0	0	Diplomacy
+1	0	0	1	0	Dirección General del Registro Civil de la Ciudad de México (DGRC)
+1	0	0	1	0	Disaster relief workers
+1	0	1	0	0	Discord users
+1	0	1	0	0	Disney Cruise Line
+1	0	1	0	0	Disney Cruise Line customers
+1	0	0	1	0	Disney employees
+1	0	0	1	0	Dissidents in Serbia
+1	0	1	0	0	District of Columbia Court of Appeals
+1	0	0	1	0	DJI Romo owners
+1	0	1	0	0	Dmytro Kuleba
+1	0	0	1	0	DNB Bank
+1	0	0	1	0	DNB Bank employees
+1	0	0	1	0	Docomo Pacific
+1	0	1	0	0	Doddanna
+1	0	0	1	0	Dogs
+1	0	0	1	0	Doliyana Bunnak
+1	0	0	1	0	Domenica In
+1	0	0	0	1	Domingo Gonzales
+1	0	1	0	0	Donald Trump presidential campaign
+1	0	1	0	0	Dong Mingzhu
+1	0	0	1	0	Donna Fernihough
+1	0	0	1	0	DoNotPay customers
+1	0	0	0	1	Dorothy Whittemore
+1	0	1	0	0	Doug Dunbar
+1	0	0	1	0	Doug Lloyd
+1	0	1	0	0	Doug Webster
+1	0	1	0	0	DPD
+1	0	1	0	0	Dr. Eye Health
+1	0	0	1	0	Dragon's Den
+1	0	0	1	0	Dražen Živković
+1	0	0	1	0	DRB token holders
+1	0	1	0	0	Drew Crecente
+1	0	0	0	1	Driver-assistance system users
+1	0	1	0	0	drivers in Jokkmokk
+1	0	1	0	0	drivers in Sweden
+1	0	1	0	0	Drivers unaware of data collection
+1	0	1	0	0	Drivers whose vehicles are scanned by BP New Zealand's license plate recognition system
+1	0	1	0	0	DSEWiki
+1	0	0	1	0	Dubuque Police Department
+1	1	0	0	0	Ducks
+1	0	1	0	0	Duda Balje
+1	0	0	1	0	Durham Police Department
+1	0	0	1	0	Durham residents
+1	0	0	1	0	Dutch families
+1	0	1	0	0	Dutch municipal resources
+1	0	1	0	0	Dutch police
+1	0	0	1	0	Dutch Tax Authority
+1	0	0	1	0	DW News
+1	0	0	1	0	E-ZPass
+1	0	0	1	0	East Londonderry constituents
+1	0	0	1	0	Economically vulnerable communities
+1	0	1	0	0	Economically vulnerable communities in New York
+1	0	1	0	0	Economically vulnerable neighborhoods in California
+1	0	1	0	0	Economically vulnerable students
+1	0	0	1	0	Economically vulnerable students in Nevada
+1	0	0	1	0	Economically vulnerable tenants
+1	0	0	1	0	Economically vulnerable tenants in Canada
+1	0	0	1	0	Economy of Israel
+1	0	0	1	0	Ecovacs customers
+1	0	0	1	0	Ecovacs Deebot X2 users
+1	0	0	1	0	Edi Rama
+1	0	1	0	0	Edimar Rocha Martins
+1	0	0	1	0	Educational communities targeted in Sarthe, France
+1	0	0	1	0	Educational institutions
+1	0	1	0	0	Eight Sleep
+1	0	1	0	0	Eight Sleep customers
+1	0	0	1	0	Eight women targeted by alleged Queensland deepfake poster campaign
+1	0	0	1	0	El País (Spain)
+1	0	0	1	0	El Universo
+1	0	0	0	1	Elaine Herzberg
+1	0	1	0	0	elder Thai citizens
+1	0	0	1	0	Elderly individuals in Canada
+1	0	0	1	0	Elderly individuals in China
+1	0	0	1	0	Elderly individuals in Guam
+1	0	1	0	0	Elderly individuals in Indonesia
+1	0	1	0	0	Elderly individuals in Malaysia
+1	0	1	0	0	Electric scooter owner
+1	0	0	0	1	Elijah Heacock
+1	0	0	1	0	Elijah Ott
+1	0	0	1	0	Eline Vedder
+1	0	0	1	0	Elinor Hilton
+1	0	1	0	0	Elizabeth Laraki
+1	0	1	0	0	Elizabeth Smither
+1	0	1	0	0	Ella Stapleton
+1	0	1	0	0	Ellie Goulding
+1	0	1	0	0	Ellis George LLP
+1	0	0	1	0	Elliston Berry
+1	0	0	1	0	Elton John
+1	0	0	1	0	Elton John fans
+1	0	0	1	0	Embassy of Israel in Austria
+1	0	1	0	0	emergency dispatchers
+1	0	1	0	0	Emergency medical responders
+1	0	1	0	0	emergency vehicles
+1	0	0	1	0	Eminem
+1	0	0	1	0	Emma Watson
+1	0	0	1	0	Employees in Singapore
+1	0	1	0	0	Employees of LastPass
+1	0	1	0	0	Employees of Sama
+1	0	0	1	0	Employees taking or requesting protected leave
+1	0	0	1	0	Employees targeted by deepfake impersonations
+1	0	0	1	0	Employees targeted by phishing
+1	0	0	1	0	Employees with disabilities
+1	0	1	0	0	employers of remote-work positions
+1	0	1	0	0	employers using Curious Thing
+1	0	1	0	0	employers using MyInterview
+1	0	0	1	0	end users of the SaaStr database
+1	0	0	1	0	End users of undisclosed Middle Eastern AI-powered cloud call center platform
+1	0	1	0	0	Engineering firms
+1	0	0	1	0	Ensieh Nejati
+1	0	0	1	0	Enterprise application users
+1	0	0	1	0	Enterprise clients
+1	0	1	0	0	Enterprise teams
+1	0	0	1	0	Enterprises
+1	0	0	1	0	Entities targeted by GTG-1002
+1	0	0	1	0	Environmental activists in Serbia
+1	0	1	0	0	Environmental restoration programs in the United Kingdom
+1	0	0	1	0	Epstein abuse survivors
+1	0	1	0	0	Eric Adams administration
+1	0	0	1	0	Eric Eiswert
+1	0	1	0	0	Eric Horvitz
+1	0	1	0	0	Eric Trump
+1	0	0	0	1	Erik Rossiter
+1	0	0	1	0	Erin Kistler
+1	0	0	1	0	Erin Ralph
+1	0	1	0	0	Ernie Smith
+1	0	1	0	0	ESL students
+1	0	0	1	0	Essel Infraprojects Ltd
+1	0	0	1	0	Esselunga
+1	0	0	1	0	EssilorLuxottica
+1	0	0	1	0	Estate of Tupac Shakur
+1	0	0	1	0	Estonia
+1	0	0	1	0	Ethiopian public
+1	0	0	1	0	Ethnic minorities in China
+1	0	0	1	0	Eugene Torres
+1	0	1	0	0	European Commission
+1	0	1	0	0	European politicians
+1	0	1	0	0	EVA AI users
+1	0	0	0	1	Eva Jaular
+1	0	1	0	0	Event organizers
+1	0	0	1	0	Ever AI users
+1	0	0	1	0	Exante
+1	0	0	1	0	Executives in Singapore
+1	0	1	0	0	Expense management platforms
+1	0	1	0	0	Experian Information Solutions
+1	0	0	1	0	Experts investigating the Air India Flight 171 crash
+1	0	1	0	0	Extradition appellants
+1	0	0	1	0	Eyal Golan
+1	0	1	0	0	Fa'alagilagi Meni-Siliga
+1	0	0	1	0	Fabio Panetta
+1	0	1	0	0	Fable
+1	0	1	0	0	Fable users
+1	0	1	0	0	FaceApp non-binary presenting users
+1	0	1	0	0	FaceApp transgender users
+1	0	1	0	0	FaceApp users
+1	0	1	0	0	Facebook
+1	0	1	0	0	Facebook content creators
+1	0	1	0	0	Facebook content moderators
+1	0	1	0	0	Facebook employees having families affected by the conflict
+1	0	0	1	0	Facebook Marketplace users
+1	0	1	0	0	Facebook Messenger users
+1	0	0	1	0	Facebook users in disaster zones
+1	0	1	0	0	Facebook users in East Africa
+1	0	0	1	0	Facebook users in Ethiopia
+1	0	1	0	0	Facebook users in gardening groups
+1	0	0	1	0	Facebook users in Mongolia
+1	0	0	1	0	Facebook users in Myanmar
+1	0	1	0	0	Facebook users in online support communities
+1	0	1	0	0	Facebook users in Plymouth Hoe
+1	0	0	1	0	Facebook users interested in accessibility
+1	0	1	0	0	Facebook users interested in arts
+1	0	1	0	0	Facebook users interested in COVID information
+1	0	0	1	0	Facebook users interested in Hispanic culture
+1	0	1	0	0	Facebook users interested in the Lekki Massacre incident
+1	0	1	0	0	Facebook users interested in the US Presidential Election
+1	0	1	0	0	Facebook users of small language groups
+1	0	1	0	0	Facebook users posting about Plymouth Hoe
+1	0	1	0	0	Facebook users posting legitimate COVID-19 news
+1	0	1	0	0	Facebook users sharing photo evidence of slavery
+1	0	1	0	0	Facebook users speaking East African languages
+1	0	1	0	0	Facebook users speaking English
+1	0	1	0	0	Facebook users speaking Swahili
+1	0	0	1	0	Facebook's children users
+1	0	1	0	0	Faculty and staff at Korea University
+1	0	1	0	0	Faculty and staff at Seoul National University
+1	0	1	0	0	Faculty and staff at Yonsei University
+1	0	1	0	0	fair visitors
+1	0	0	1	0	Faisal S. Ahmed
+1	0	1	0	0	Fall River Police Department
+1	0	1	0	0	Fall River residents
+1	0	1	0	0	falsely accused Finals attendees
+1	0	1	0	0	Families
+1	0	1	0	0	Families of deceased children
+1	0	0	1	0	Families of Gladstone Park Secondary College students
+1	0	0	1	0	Families of grandparents targeted by Canadian fraud ring
+1	0	0	1	0	Families of Highline Public Schools
+1	0	0	1	0	Families of Lancaster Country Day School students
+1	0	1	0	0	Families of military personnel in Ukraine
+1	0	1	0	0	families of minority groups
+1	0	0	1	0	Families of minors using Character.ai
+1	0	0	1	0	Families of residents of Brookdale facilities
+1	0	0	1	0	Families of students at a high school in Athens
+1	0	0	1	0	Families of students at Sixth Ward Middle School
+1	0	0	0	1	Families of students of Corinth School District in Mississippi
+1	0	0	1	0	Families of students of Rockingham County, North Carolina
+1	0	0	0	1	Families of the victims
+1	0	0	1	0	Families of the victims of Air India Flight 171
+1	0	1	0	0	Families of the victims of school shootings
+1	0	0	1	0	Families of unnamed students at Mountain View Middle School
+1	0	0	1	0	Families of unnamed students at Western Dubuque Community School District
+1	0	0	1	0	Families of unnamed Sydney high school students
+1	0	0	1	0	Families of victims targeted by James Florence Jr.
+1	0	0	0	1	Family and Friends of Deceased
+1	0	0	1	0	Family and friends of United States government officials
+1	0	0	1	0	Family members of domestic violence victims
+1	0	0	1	0	Family members of Hong Kong pro-democracy activists
+1	0	0	1	0	Family of Abigail Ruvalcaba
+1	0	0	1	0	Family of Adam Raine
+1	0	0	1	0	Family of Alex Pretti
+1	0	0	1	0	Family of Austin Gordon
+1	0	0	0	1	Family of Blake Gallier
+1	0	0	1	0	Family of Charlie Kirk
+1	0	0	0	1	Family of Elijah Heacock
+1	0	1	0	0	Family of George Floyd
+1	0	0	1	0	Family of J.F. (adolescent user of Character.ai)
+1	0	1	0	0	Family of Jacob Irwin
+1	0	0	1	0	Family of Jonathan Gavalas
+1	0	0	1	0	Family of Juliana Peralta
+1	0	1	0	0	Family of Kate Garraway
+1	0	1	0	0	Family of Lilie James
+1	0	0	1	0	Family of Luke Ashton
+1	0	0	1	0	Family of Martin Luther King Jr.
+1	0	0	1	0	Family of Mathias Habib
+1	0	0	1	0	Family of Molly Rose Russell
+1	0	0	1	0	Family of Nahida Bristy
+1	0	1	0	0	Family of Nick Davidov
+1	0	0	1	0	Family of Patricia Taylor
+1	0	1	0	0	Family of People Near Pentagon
+1	0	0	1	0	Family of Renée Good
+1	0	1	0	0	Family of Robin Williams
+1	0	0	1	0	Family of Sam Nelson
+1	0	0	1	0	Family of students of Escuela Secundaria Técnica No. 1 in Zacatecas
+1	0	0	0	1	Family of Thongbue Wongbandue
+1	0	0	1	0	Family of unnamed Malaysian minor in sextortion attempt
+1	0	0	1	0	Family of Zamil Limon
+1	0	0	0	1	Family of Zane Shamblin
+1	0	0	1	0	Fanpage.it
+1	0	0	1	0	Fans
+1	0	1	0	0	Fans of Alex Morgan
+1	0	0	1	0	Fans of Andy Lau
+1	0	1	0	0	Fans of Ashley James
+1	0	1	0	0	Fans of Céline Dion
+1	0	1	0	0	Fans of Chinonso Egemba
+1	0	1	0	0	Fans of Doddanna
+1	0	0	1	0	Fans of Elon Musk
+1	0	1	0	0	Fans of Fat Joe
+1	0	0	1	0	Fans of Grigor Dimitrov
+1	0	0	1	0	Fans of Jin Dong
+1	0	1	0	0	Fans of Kim Seon-ho
+1	0	1	0	0	Fans of Lee Ji-hye
+1	0	1	0	0	Fans of Luka Modric
+1	0	0	1	0	Fans of MrBeast
+1	0	0	1	0	Fans of Naga Munchetty
+1	0	1	0	0	Fans of Ravish Kumar
+1	0	0	1	0	Fans of Shilpa Shetty
+1	0	0	1	0	Fans of Steven Bartlett
+1	0	1	0	0	Fans of Taiwo Ajai-Lycett
+1	0	1	0	0	Fans of Whoopi Goldberg
+1	0	1	0	0	Fareed Zakaria
+1	0	1	0	0	Farmers
+1	0	1	0	0	Farmers in China
+1	0	1	0	0	Farmers in the United Kingdom
+1	0	1	0	0	fast food job applicants
+1	0	1	0	0	Fat Joe
+1	0	1	0	0	Federal Navy Credit Union Customers
+1	0	1	0	0	Fedora
+1	0	1	0	0	Female students at Colegio Alicante del Sol
+1	0	1	0	0	Ferrari
+1	0	0	1	0	Fideuram
+1	0	1	0	0	Figma users
+1	0	0	1	0	Filipino social media users
+1	0	0	0	1	Filipinos
+1	0	1	0	0	Film critics
+1	0	1	0	0	Film industry
+1	0	1	0	0	Filmmakers
+1	0	1	0	0	FInals attendees
+1	0	0	1	0	Finance professionals
+1	0	0	1	0	Financial aid recipients
+1	0	0	1	0	Financial institutions conducting remote KYC verification
+1	0	0	1	0	Financial professionals
+1	0	0	1	0	Financial services customers
+1	0	0	1	0	Financially distressed individuals
+1	0	0	1	0	Fine Gael
+1	0	0	1	0	Fire safety coordinators
+1	0	1	0	0	Fire Victims
+1	0	1	0	0	Firebird
+1	0	0	1	0	flagged California bar exam takers
+1	0	1	0	0	Florence Atieno
+1	0	0	1	0	Florida State University campus community
+1	0	0	1	0	Florida State University shooting victims
+1	0	0	1	0	Florida Title & Trust
+1	0	1	0	0	Followers of Dr. Eye Health
+1	0	1	0	0	Followers of Jessica Foster (@jessicaa.foster on Instagram)
+1	0	1	0	0	Food to Power
+1	0	0	1	0	Forbes
+1	0	0	1	0	Foreign nationals traveling through South Korean airports
+1	0	0	1	0	Former classmate of Callum Brooks
+1	0	0	1	0	Former friends and acquaintances of Andrew Thomas Hayler
+1	0	0	1	0	Former neighbor of Peter Solomon Ruma
+1	0	0	1	0	Former shareholders of Unknown Worlds Entertainment
+1	0	0	1	0	Former United States government officials
+1	0	0	1	0	Fortune 500 technology companies
+1	0	1	0	0	FOSS projects and communities
+1	0	1	0	0	Four unnamed Summit County Ohio men
+1	0	1	0	0	France 24
+1	0	1	0	0	Frances Walter
+1	0	0	1	0	Francesca Mani
+1	0	0	1	0	Francesco Cancellato
+1	0	1	0	0	Francis Ford Coppola
+1	0	0	1	0	Francis J. Vassallo
+1	0	1	0	0	Frankie Johnson
+1	0	0	1	0	Fraud victims in the Czech Republic
+1	0	1	0	0	Frauke Zeller
+1	0	1	0	0	freight train crew
+1	0	0	1	0	French general public
+1	0	1	0	0	French police
+1	0	0	1	0	Friedrich Merz
+1	0	0	1	0	Friend of Guo (surname of deepfake scam victim)
+1	0	1	0	0	Frisco residents
+1	0	1	0	0	Frontier Airlines
+1	0	0	1	0	FTX estate
+1	0	1	0	0	Fullerton Police Department
+1	0	0	1	0	FunkSec ransomware targets
+1	0	1	0	0	Fuzhou Zhongfang Marlboro Mall goers
+1	0	0	1	0	Gabriel Mellqvist
+1	0	1	0	0	Gail Tomblin Murphy
+1	0	0	1	0	Gal Gadot
+1	0	0	1	0	Gamma
+1	0	1	0	0	Gannett
+1	0	0	0	1	Gao Yaning
+1	0	1	0	0	Garda Síochána
+1	0	1	0	0	gardening Facebook groups
+1	0	1	0	0	Gauteng Department of Education
+1	0	0	1	0	gay men in New York City
+1	0	1	0	0	Gayanne Potter
+1	0	0	1	0	Gayle King
+1	0	0	1	0	GCSE pupils
+1	0	1	0	0	Geelong Cats
+1	0	1	0	0	Geelong Cats fans
+1	0	1	0	0	Geelong Cats players
+1	0	1	0	0	Geelong Football Club
+1	0	1	0	0	Geisel School of Medicine's accused students
+1	0	1	0	0	Geisel School of Medicine's professors
+1	0	1	0	0	Geisel School of Medicine's students
+1	0	0	1	0	GEMA
+1	0	0	1	0	Gemini CLI
+1	0	1	0	0	Gen Z TikTok users
+1	0	1	0	0	Gender minorities in South Korea
+1	0	1	0	0	gender-nonconforming travelers
+1	0	1	0	0	Genderify customers
+1	0	1	0	0	General Motors
+1	0	0	1	0	General public in Houston
+1	0	1	0	0	General public in Tanzania
+1	0	0	1	0	General public in Thailand
+1	0	1	0	0	General public of African nations
+1	0	1	0	0	General public of Alabama
+1	0	1	0	0	General public of Albania
+1	0	1	0	0	General public of Alberta
+1	0	0	1	0	General public of Arizona
+1	0	0	1	0	General public of Bengaluru
+1	0	1	0	0	General public of Bermuda
+1	0	0	1	0	General public of Bolivia
+1	0	0	1	0	General public of Bosnia and Herzegovina
+1	0	1	0	0	General public of Bougainville
+1	0	0	1	0	General public of Brunei
+1	0	0	1	0	General public of Buenos Aires
+1	0	1	0	0	General public of Cambodia
+1	0	1	0	0	General public of Cincinnati
+1	0	0	1	0	General public of countries in which Graphite is being deployed
+1	0	1	0	0	General public of Daejeon
+1	0	0	1	0	General public of Gaza
+1	0	1	0	0	General public of Georgia
+1	0	0	1	0	General public of Ghana
+1	0	0	1	0	General public of Greece
+1	0	0	1	0	General public of Guam
+1	0	0	1	0	General public of Guernsey
+1	0	0	1	0	General public of Hyderabad
+1	0	1	0	0	General public of Idaho
+1	0	0	1	0	General public of Kerala
+1	0	1	0	0	General public of Khandwa District (Madhya Pradesh)
+1	0	0	1	0	General public of Lithuania
+1	0	0	0	1	General public of Los Angeles
+1	0	1	0	0	General public of Louisville, Kentucky
+1	0	1	0	0	General public of Macau
+1	0	1	0	0	General public of Maine
+1	0	1	0	0	General public of Mali
+1	0	1	0	0	General public of Manila
+1	0	1	0	0	General public of Miami
+1	0	0	1	0	General public of Minnesota
+1	0	1	0	0	General public of Mississippi
+1	0	1	0	0	General public of Missouri
+1	0	0	1	0	General public of Moldova
+1	0	0	0	1	General public of Montana
+1	0	0	1	0	General public of Montenegro
+1	0	0	1	0	General public of Namibia
+1	0	1	0	0	General public of Nevada
+1	0	1	0	0	General public of New Brunswick
+1	0	1	0	0	General public of New Jersey
+1	0	0	1	0	General public of New Orleans
+1	0	0	1	0	General public of New South Wales
+1	0	1	0	0	General public of Newfoundland and Labrador
+1	0	1	0	0	General public of Niger
+1	0	0	1	0	General public of North Carolina
+1	0	0	1	0	General public of Ontario
+1	0	1	0	0	General public of Oregon
+1	0	1	0	0	General public of Orrington, Maine
+1	0	1	0	0	General public of Poland
+1	0	1	0	0	General public of Portland
+1	0	1	0	0	General public of Rwanda
+1	0	0	1	0	General public of Serbia
+1	0	0	1	0	General public of Silleda, Galicia
+1	0	0	1	0	General public of Simcoe County
+1	0	1	0	0	General public of Southampton, United Kingdom
+1	0	1	0	0	General public of Spokane
+1	0	1	0	0	General public of Spokane, Washington
+1	0	0	1	0	General public of Sri Lanka
+1	0	1	0	0	General public of Sydney
+1	0	1	0	0	General public of the Democratic Republic of the Congo
+1	0	0	1	0	General public of the United Arab Emirates
+1	0	1	0	0	General public of Tromsø
+1	0	1	0	0	General public of United Kingdom
+1	0	0	1	0	General public of Utah
+1	0	1	0	0	General public of Venezuela
+1	0	1	0	0	General public of Vietnam
+1	0	1	0	0	General public of Washington State
+1	0	1	0	0	General public of Wentzville, Missouri
+1	0	1	0	0	General public of Westbrook, Maine
+1	0	0	1	0	General public of Western Australia
+1	0	1	0	0	General public of Zambia
+1	0	0	1	0	General public susceptible to AI-enhanced scams
+1	0	1	0	0	Genesia AI Friend & Partner users
+1	0	1	0	0	Genoa Prosecutor’s Office
+1	0	1	0	0	Geoffrey A. Fowler
+1	0	1	0	0	George Carlin
+1	0	1	0	0	George Carlin's estate
+1	0	1	0	0	George Floyd
+1	0	1	0	0	George Floyd protest participants
+1	0	0	1	0	George Freeman
+1	0	0	1	0	George Hendricks
+1	0	1	0	0	George Soros
+1	0	0	1	0	George Warner Jr.
+1	0	1	0	0	George Will
+1	0	1	0	0	Georgie Purcell
+1	0	0	1	0	German artists
+1	0	0	1	0	German musicians
+1	0	0	1	0	German politicians
+1	0	0	1	0	German publishers
+1	0	0	1	0	German songwriters
+1	0	0	1	0	German voters
+1	0	0	1	0	Getty Images
+1	0	0	1	0	Getty Images contributors
+1	0	1	0	0	Gëzim Bimbashi
+1	0	1	0	0	Ghanaian electorate
+1	0	0	1	0	Ghazal Ghalandari
+1	0	1	0	0	Ghazala Hashmi
+1	0	0	1	0	Gibran Rakabuming Raka
+1	0	1	0	0	gig workers
+1	0	0	0	1	Gilberto Alcazar Lopez
+1	0	0	1	0	Giles Barclay-Beuthin
+1	0	0	1	0	Gillian Keegan
+1	0	0	1	0	Giorgio Armani
+1	0	1	0	0	Giovanni Toti
+1	0	0	1	0	Girls attending Royal School Armagh
+1	0	0	1	0	Girls from New Orleans
+1	0	0	1	0	Gisele Bündchen
+1	0	1	0	0	GitHub
+1	0	1	0	0	GitHub repositories
+1	0	0	1	0	Giuseppe "Beppe" Caccia
+1	0	1	0	0	Gizmodo journalists
+1	0	0	1	0	Gladstone Park Secondary College
+1	0	0	1	0	Gladstone Park Secondary College students
+1	0	1	0	0	Glendale Community College community
+1	0	1	0	0	Glendale Community College students
+1	0	0	1	0	Glimpse AI customers
+1	0	0	1	0	Global defense companies
+1	0	0	1	0	Global South Citizens
+1	0	0	1	0	Global South journalists
+1	0	0	1	0	Global South local fact-checkers
+1	0	1	0	0	GMX users
+1	0	1	0	0	GNC
+1	0	1	0	0	GNOME
+1	0	1	0	0	GoDaddy sites
+1	0	1	0	0	Golden State Warriors
+1	0	0	1	0	Golnaz Naraghi
+1	0	1	0	0	Google Books
+1	0	1	0	0	Google Docs users
+1	0	1	0	0	Google Drive users
+1	0	1	0	0	Google Home Mini users
+1	0	1	0	0	Google Lens users
+1	0	1	0	0	Google Maps users traveling in Sierra Nevada
+1	0	1	0	0	Google Maps users traveling in the mountains
+1	0	1	0	0	Google Ngram Viewer
+1	0	0	1	0	Google Photos users
+1	0	0	1	0	Google Photos users residing in Illinois
+1	0	1	0	0	Google Pixel 6a users
+1	0	1	0	0	Google shareholders
+1	0	0	1	0	Google's competitor shopping services
+1	0	1	0	0	Goran Rakiq
+1	0	0	1	0	Government agencies using biometrics
+1	0	1	0	0	Government of Azerbaijan
+1	0	1	0	0	Government of Bangladesh
+1	0	1	0	0	Government of Bermuda
+1	0	1	0	0	Government of Canada
+1	0	0	1	0	Government of China
+1	0	1	0	0	Government of France
+1	0	0	1	0	Government of Greece
+1	0	0	1	0	Government of Indonesia
+1	0	0	1	0	Government of Israel
+1	0	1	0	0	Government of Japan
+1	0	1	0	0	Government of Kenya
+1	0	0	1	0	Government of New South Wales
+1	0	1	0	0	Government of Newfoundland and Labrador
+1	0	1	0	0	Government of Papua New Guinea
+1	0	1	0	0	Government of Rwanda
+1	0	1	0	0	Government of Singapore
+1	0	0	1	0	Government of South Korea
+1	0	0	1	0	Government of Spain
+1	0	0	1	0	Government of Sri Lanka
+1	0	0	1	0	Government of Taiwan
+1	0	1	0	0	Government of Thailand
+1	0	0	1	0	Government of the Dominican Republic
+1	0	1	0	0	Government of the United Kingdom
+1	0	0	1	0	Government workers
+1	0	1	0	0	GPT-2 users
+1	0	1	0	0	Grab drivers
+1	0	1	0	0	Grab drivers in Indonesia
+1	0	1	0	0	Graciela Dela Torre
+1	0	0	1	0	Gráinne Seoige
+1	0	1	0	0	Grainville School (Jersey)
+1	0	1	0	0	Grainville School (Jersey) staff
+1	0	0	1	0	Grammarly users
+1	0	0	1	0	Grandparents targeted by Canadian fraud ring
+1	0	1	0	0	Grant applicants
+1	0	0	1	0	Greek investors
+1	0	0	1	0	Greeks in the United Kingdom
+1	0	0	1	0	Grigor Dimitrov
+1	0	0	1	0	Grok Imagine users
+1	0	0	1	0	Guido Crosetto
+1	0	1	0	0	Guido Scorza
+1	0	0	1	0	Guillermo Ibarrola
+1	0	0	1	0	Günter Mårder
+1	0	0	1	0	Guo (surname of deepfake scam victim)
+1	0	1	0	0	Guy's and St Thomas' NHS Foundation Trust
+1	0	1	0	0	Guy's and St Thomas' NHS Foundation Trust clinicians
+1	0	1	0	0	Gym member removed from waitlist by Andrew Bird's AI agent
+1	0	1	0	0	Gym members
+1	0	1	0	0	Hachette Book Group
+1	0	1	0	0	Hackneys family
+1	0	0	1	0	Haitian asylum seekers
+1	0	1	0	0	Hakainde Hichilema
+1	0	0	1	0	Hakeem Jeffries
+1	0	0	1	0	Hale Kereci
+1	0	1	0	0	Halle Bailey
+1	0	1	0	0	Hamdan bin Mohammed Al Maktoum
+1	0	0	1	0	Hanna Ko
+1	0	0	1	0	Hannah Grundy
+1	0	0	0	1	Hans von Ohain
+1	0	0	1	0	Haoran Xu
+1	0	0	1	0	Haris Georgiades
+1	0	0	1	0	HarperCollins
+1	0	1	0	0	Harry Sisson
+1	0	1	0	0	Harvest912
+1	0	0	1	0	Harvey Murphy Jr
+1	0	1	0	0	Hawaiian government
+1	0	1	0	0	Healthcare institutions
+1	0	1	0	0	Healthcare organizations in Argentina
+1	0	1	0	0	Healthcare policymakers
+1	0	1	0	0	Healthcare professionals relying on AI‑generated diagnostic content
+1	0	0	1	0	Healthcare Providers (Doctors and Therapists)
+1	0	1	0	0	Healthcare workers
+1	0	0	1	0	Heather Humphreys
+1	0	0	1	0	Hélène Hendriks
+1	0	0	1	0	Helideck Certification Agency
+1	0	0	1	0	Hello Digit customers
+1	0	0	1	0	Helyeh Doutaghi
+1	0	0	1	0	Hempstead High School
+1	0	1	0	0	Henn na Hotal staff
+1	0	1	0	0	Henn na Hotel guests
+1	0	0	1	0	Hennepin County District Court
+1	0	1	0	0	Henry Wingate
+1	0	0	1	0	Herbert Grönemeyer
+1	0	0	1	0	Hicham Jerando
+1	0	1	0	0	High Court of Justice (England and Wales)
+1	1	0	0	0	High Court of South Africa
+1	1	0	0	0	High Court of South Africa, Gauteng Division, Johannesburg
+1	0	0	1	0	Highline Public Schools
+1	0	1	0	0	Hillary Clinton
+1	0	1	0	0	Hingham High School
+1	0	1	0	0	Hingham High School student RNH
+1	0	1	0	0	Hingham High School students
+1	0	1	0	0	HireVue customers
+1	0	0	1	0	Hiring managers
+1	0	1	0	0	Hispanic patients
+1	0	0	1	0	Hispanic renters
+1	0	1	0	0	historically disadvantaged groups
+1	0	1	0	0	Hive Box customers
+1	0	1	0	0	Home Bargains customers
+1	0	0	0	1	Home occupants
+1	0	1	0	0	Homeowners
+1	0	1	0	0	Homeowners in Texas
+1	0	0	1	0	Honda customers
+1	0	0	1	0	Honduran electorate
+1	0	0	1	0	Honduras
+1	0	0	1	0	Hong Kong financial institutions
+1	0	0	1	0	Hong Kong financial regulators investigating fraud
+1	0	0	1	0	Hong Kong Police
+1	0	0	1	0	Hong Kong pro-democracy activists
+1	0	0	1	0	Hong Kong retail banks
+1	0	1	0	0	Honolulu homeless people
+1	0	1	0	0	Hoodline readers
+1	0	1	0	0	horse-drawn carriages
+1	0	0	1	0	Hospitals
+1	0	1	0	0	Hotel customers
+1	0	1	0	0	Houston Independent School District teachers
+1	0	1	0	0	Høyesterett
+1	0	1	0	0	HSBC UK customers
+1	0	0	1	0	Huawei
+1	0	1	0	0	hugging face
+1	0	0	1	0	Human resources staff
+1	0	0	1	0	Human rights defenders in Serbia
+1	0	1	0	0	Human rights investigators
+1	0	0	1	0	Humanitarian workers
+1	0	0	1	0	Humanities organizations
+1	0	1	0	0	Hun Sen
+1	0	1	0	0	Hunters
+1	0	1	0	0	Hurricane Helene victims
+1	0	1	0	0	Hykmete Bajrami
+1	0	1	0	0	Hypertension patients
+1	0	0	1	0	Ian Borg
+1	0	0	1	0	Ian Hanomansing
+1	0	0	1	0	IBM
+1	0	1	0	0	Ibrahim Diallo
+1	0	1	0	0	ICE recruits without law-enforcement experience
+1	0	0	1	0	Ida Lerner
+1	0	1	0	0	Idaho Fish and Game
+1	0	1	0	0	Ilir Topi
+1	0	0	1	0	Imam Ali Islamic Center (Vienna, Austria)
+1	0	0	1	0	Immigrants in Canada
+1	0	1	0	0	Immigrants in the United States
+1	0	0	1	0	Immigrants in Toronto
+1	0	1	0	0	Immigration enforcement observers
+1	0	1	0	0	Immunefi
+1	0	0	1	0	Impersonated American military officials
+1	0	0	1	0	Impersonated New Zealand business leaders
+1	0	0	1	0	Impersonated organizations
+1	0	0	1	0	Incarcerated people
+1	0	0	1	0	India
+1	0	1	0	0	India-Bangladesh relations
+1	0	1	0	0	Indian social media users
+1	0	0	1	0	Indian stock market experts
+1	0	1	0	0	Indian women journalists
+1	0	1	0	0	Indigenous People of Biafra
+1	0	1	0	0	indigenous students
+1	0	0	1	0	Individual investors
+1	1	0	0	0	Individual Kaggle Competitors
+1	0	0	1	0	Individual professionals on LinkedIn
+1	0	0	1	0	Individuals affected by compromise of 1.95 million+ personal records
+1	0	1	0	0	Individuals affected by unauthorized biometric data use
+1	0	0	1	0	Individuals assessed as high-risk based on the flawed criteria
+1	0	0	1	0	Individuals coerced into criminal activities
+1	0	0	1	0	Individuals deceived by celebrity deepfake impersonations
+1	0	0	1	0	Individuals depicted in deepfake porn
+1	0	1	0	0	Individuals detained during Operation Midway Blitz
+1	0	0	1	0	Individuals struggling with self-harm
+1	0	1	0	0	Individuals subject to immigration enforcement
+1	0	0	1	0	Individuals targeted by malware
+1	0	0	1	0	Individuals targeted by Noodlophile Stealer
+1	0	0	1	0	Individuals using biometrics
+1	0	0	1	0	Individuals who lost money through scam investment platforms
+1	0	0	1	0	Individuals with eating disorders
+1	0	0	1	0	Individuals with health problems
+1	0	1	0	0	Individuals with speech impairments
+1	0	1	0	0	Indonesian electorate
+1	0	0	1	0	Indonesian government officials
+1	0	1	0	0	Inkscape
+1	0	0	1	0	inmates of color
+1	0	1	0	0	Insolvency practitioners
+1	0	0	1	0	Instagram Business users
+1	0	1	0	0	Instagram content creators
+1	0	0	1	0	Instagram sellers
+1	0	1	0	0	Instagram users in Kosovo
+1	0	0	1	0	Instagram's children users
+1	0	1	0	0	Institutions of higher education
+1	0	0	1	0	Instituto Nacional Electoral (INE)
+1	0	0	1	0	Intel
+1	0	0	1	0	Internal Revenue Service
+1	0	1	0	0	International Baccalaureate students
+1	0	1	0	0	International Court of Justice investigators
+1	0	1	0	0	International Criminal Court investigators
+1	0	0	1	0	international students in Henan
+1	0	1	0	0	internet social platform users
+1	0	1	0	0	internet users with disabilities
+1	0	1	0	0	Interracial couples
+1	0	0	1	0	Interviewees
+1	0	1	0	0	interviewers of remote-work positions
+1	0	0	1	0	Intesa Sanpaolo
+1	0	0	1	0	Investors in Thailand
+1	0	1	0	0	IoT security camera owners
+1	0	1	0	0	iPhone Face ID users
+1	0	1	0	0	iPhone X Face ID users
+1	0	0	0	1	Iranian civilians
+1	0	0	1	0	Iranian diaspora
+1	0	0	0	1	Iranian teachers
+1	0	1	0	0	Iranians
+1	0	0	1	0	İsa Kereci
+1	0	1	0	0	Ishmael Toroama
+1	0	0	1	0	Isidore Newman School community
+1	0	1	0	0	Israel
+1	0	0	1	0	Israel law enforcement
+1	0	0	1	0	Israeli Border Police officers
+1	0	0	1	0	Israeli investors
+1	0	1	0	0	Israeli people having tax fines
+1	0	1	0	0	Israelis
+1	0	0	1	0	Italian business leaders
+1	0	1	0	0	Italian general public
+1	0	1	0	0	Ivan Hristanov
+1	0	1	0	0	Ivan Tomanovich
+1	0	1	0	0	Ivana Dukanovic
+1	0	0	1	0	J. Jayalalithaa
+1	0	0	1	0	J.F. (adolescent user of Character.ai)
+1	0	0	1	0	J.F. (Texas teenager)
+1	0	1	0	0	Jace Edgar
+1	0	1	0	0	Jack Black
+1	0	0	1	0	Jack Tame
+1	0	0	1	0	Jackson County Schools (Georgia)
+1	0	0	1	0	Jaclynn Gonzales and her 12-year-old sister
+1	0	1	0	0	Jacob Irwin
+1	0	1	0	0	Jacob Keller
+1	0	1	0	0	Jade Thirlwall
+1	0	1	0	0	Jadon Sancho
+1	0	1	0	0	Jaivin Lohan
+1	0	1	0	0	Jake Gyllenhaal
+1	0	1	0	0	Jake Moffatt
+1	0	1	0	0	Jakob Rosin
+1	0	1	0	0	Jamel Durden
+1	0	1	0	0	James Elliott
+1	0	1	0	0	James Fletcher
+1	0	1	0	0	James Guthrie
+1	0	1	0	0	James Guthrie's co-authors
+1	0	1	0	0	James Marape
+1	0	1	0	0	James Nachtwey
+1	0	0	1	0	James Talarico
+1	0	1	0	0	Jamie Foxx
+1	0	0	1	0	Jane Manchun Wong
+1	0	1	0	0	Janina Boughey
+1	0	1	0	0	Japan-China relations
+1	0	1	0	0	Japanese IT company recruiter(s)
+1	0	1	0	0	Japanese pornographic actors
+1	1	0	0	0	Jarrod Shannon
+1	0	0	1	0	Jason Killinger
+1	0	0	1	0	Jason Lemkin
+1	0	0	1	0	Jason Vernau
+1	0	0	1	0	Jaswant Singh Chail
+1	0	0	1	0	Jay Baron
+1	0	1	0	0	Jayla (sister of Jace Edgar)
+1	0	1	0	0	JCDecaux
+1	0	1	0	0	Jeff Hancock
+1	0	1	0	0	Jeff Koinange
+1	0	1	0	0	Jeffrey Kotchka
+1	0	0	1	0	Jenifer Hanki
+1	0	0	0	1	Jenna Monet
+1	0	1	0	0	Jennifer Aniston fans
+1	0	1	0	0	Jennifer Ann Crecente
+1	0	1	0	0	Jennifer Baing
+1	0	0	1	0	Jennifer DeStefano
+1	0	0	1	0	Jennifer Hoffman
+1	0	1	0	0	Jennifer Ketchmark
+1	0	0	1	0	Jennifer Lopez
+1	0	1	0	0	Jennifer T. DeMaster
+1	0	0	0	1	Jeremy Banner
+1	0	0	0	1	Jeremy Banner's family
+1	0	0	0	1	Jeremy Beren Banner
+1	0	0	1	0	Jerry Dunaway
+1	0	1	0	0	Jerry Seinfeld
+1	0	0	1	0	Jess Asato
+1	0	0	1	0	Jess Weatherbed
+1	0	0	1	0	Jesse Waters
+1	0	1	0	0	Jewish community
+1	0	1	0	0	Jewish community in Birmingham and the West Midlands
+1	0	0	1	0	Jewish community of France
+1	0	0	1	0	Jewish public figures
+1	0	1	0	0	Jeyhun Bayramov
+1	0	0	1	0	JG Summit Holdings
+1	0	0	1	0	Jiho Han
+1	0	0	1	0	Jill Creasy
+1	0	0	1	0	Jim Carter
+1	0	1	0	0	Jim Mann
+1	0	0	1	0	Jisuh Lee
+1	0	1	0	0	Jisuk Mok
+1	0	1	0	0	Joan Rivers
+1	0	0	1	0	Joann's Fabrics
+1	0	0	1	0	Joanna Gaines
+1	0	1	0	0	job applicants using HireVue
+1	0	1	0	0	job candidates using Curious Thing
+1	0	1	0	0	job candidates using MyInterview
+1	0	1	0	0	Job seekers in Eastern Europe
+1	0	1	0	0	Joe Rogan
+1	0	1	0	0	Joe Rogan fans
+1	0	1	0	0	John Absmeier
+1	0	1	0	0	John Bernal
+1	0	0	1	0	John C. Farris
+1	0	0	1	0	John F. Bentivegna
+1	0	1	0	0	John Godfrey
+1	0	1	0	0	John Murray Press
+1	0	0	1	0	John Piscitella
+1	0	1	0	0	John Stachura
+1	0	0	1	0	Johns Hopkins Bayview Medical Center patients
+1	0	1	0	0	Jon Ossoff
+1	0	0	1	0	Jon Rottenberg
+1	0	1	0	0	Jonathan Challinger
+1	0	0	1	0	Jonathan Faridian
+1	0	0	1	0	Jonathan Gavalas
+1	0	1	0	0	Jonathan Zittrain
+1	0	1	0	0	Jordanians in poverty
+1	0	0	1	0	Jose A. Saucedo
+1	0	1	0	0	José Luis Ábalos
+1	0	1	0	0	José Luis Rodríguez Zapatero
+1	0	1	0	0	Joseph Allen
+1	0	1	0	0	Joseph Guy
+1	0	0	1	0	Joseph Muscat
+1	0	0	1	0	Joseph Neal Riley
+1	0	1	0	0	Joseph R. Wetzel
+1	0	0	1	0	Josh Mor
+1	0	1	0	0	Josh Shapiro
+1	0	0	0	1	Joshua Brown
+1	0	0	1	0	Josip Paladino
+1	0	0	1	0	Journalists in Malta
+1	0	0	1	0	Journalists in Serbia
+1	0	0	1	0	Journalists of Sudan
+1	0	0	0	1	Jovani Maldonado
+1	0	0	1	0	JPMorgan Chase
+1	0	0	1	0	Juana Cobo
+1	0	1	0	0	Judged competitions
+1	0	1	0	0	Judicial system of Brazil
+1	0	0	1	0	Judicial system of the Philippines
+1	0	0	1	0	Judy Skene
+1	0	0	1	0	Julia Angwin
+1	0	0	1	0	Juliana Peralta
+1	0	1	0	0	Julien Fanciulli
+1	0	1	0	0	Julien Neals
+1	0	0	1	0	Juliette Freire Feitosa
+1	0	0	1	0	Julio Ramirez
+1	0	1	0	0	Jurie Hayes
+1	0	1	0	0	Justice system of Argentina
+1	0	1	0	0	Justin Bieber fans
+1	0	1	0	0	Justin Brewer
+1	0	1	0	0	Justine Hsu
+1	0	1	0	0	Juzgado Penal de Esquel
+1	0	1	0	0	K&L Gates LLP
+1	0	1	0	0	Kaarel Kotkas
+1	0	0	1	0	Kaikatsu Frontier
+1	0	0	1	0	Kaikatsu Frontier customers
+1	0	0	1	0	Kalin Sarasin
+1	0	1	0	0	Kambala (Sydney, Australia) students
+1	0	1	0	0	Kambala (Sydney, Australia) teachers
+1	0	1	0	0	Kamen Donev
+1	0	1	0	0	Kannada speakers
+1	0	1	0	0	Kao Chia-yu
+1	0	1	0	0	Kara Swisher
+1	0	1	0	0	Kari Lake
+1	0	1	0	0	Karim Toubba
+1	0	0	1	0	Karin Keller-Sutter
+1	0	0	1	0	Karl Kruszelnicki
+1	0	0	1	0	Karl Stefanovic
+1	0	1	0	0	Karmelo Anthony
+1	0	0	1	0	Karoline Leavitt
+1	0	1	0	0	Kate Garraway
+1	0	0	1	0	Kate Isaacs
+1	0	0	1	0	Katelin Cruz
+1	0	0	1	0	Kathy Sullivan
+1	0	1	0	0	Katie Jacobs Stanton
+1	0	1	0	0	Kayode Okikiolu
+1	0	0	1	0	KB Kookmin Bank
+1	0	1	0	0	KDE
+1	0	1	0	0	Keanu Reeves
+1	0	1	0	0	Keith Ellison
+1	0	1	0	0	Kelly Carlin
+1	0	1	0	0	Kelly Clarkson
+1	0	1	0	0	Kelly Conlon
+1	0	1	0	0	Kelly Gale
+1	0	0	1	0	Kemal Kilicdaroglu
+1	0	1	0	0	Ken Sahib
+1	0	1	0	0	Kenbun Yoshii
+1	0	0	1	0	Kenneth Farrugia
+1	0	1	0	0	Kenny Loggins
+1	0	0	1	0	Kenwood High School students
+1	0	0	1	0	Kenya Broadcasting Corporation employees
+1	0	1	0	0	Kenyan political discourse
+1	0	1	0	0	Keolis North America
+1	0	1	0	0	Kevin Bankston
+1	0	0	0	1	Kevin Main
+1	0	1	0	0	Kevin Zorn
+1	0	0	1	0	Khunnapat Pichetworawut
+1	0	1	0	0	Kim Dineen
+1	0	1	0	0	Kim Reynolds
+1	0	1	0	0	Kim Seon-ho
+1	0	0	1	0	Kimberlee Williams
+1	0	1	0	0	Kindercare Wigram Skies parents
+1	0	1	0	0	King Maha Vajiralongkorn
+1	0	1	0	0	Kiri Wagstaff
+1	0	1	0	0	Kit Kat
+1	0	0	1	0	Kjerstin Braathen
+1	0	1	0	0	Klan Kosova
+1	0	1	0	0	Klaus Schwab
+1	0	1	0	0	Klay Thompson
+1	0	1	0	0	Kmart customers
+1	0	1	0	0	Knightscope
+1	0	1	0	0	Koko customers
+1	0	1	0	0	Korea University
+1	0	1	0	0	Korean Broadcasting System (KBS) viewers
+1	0	0	1	0	Korean citizens whose airport facial images were used
+1	0	1	0	0	Korean Facebook Messenger users
+1	0	1	0	0	Korir Sing’Oei
+1	0	1	0	0	Kosovo diaspora
+1	0	1	0	0	Kostadin Kostadinov
+1	0	1	0	0	KPMG
+1	0	1	0	0	KPMG Australia
+1	0	0	1	0	Krista Perry
+1	0	0	1	0	Kristen Bell
+1	0	1	0	0	Kristen Gonzalez
+1	0	0	0	1	Kristie Carrier
+1	0	0	1	0	Kristin Livdahl's daughter
+1	0	1	0	0	Kristy Probert
+1	0	0	1	0	Krokodil
+1	0	0	1	0	Kroll
+1	0	0	1	0	Kyriakos Pierrakakis
+1	0	0	1	0	Kyrylo Budanov
+1	0	1	0	0	Laguna Beach Police Department
+1	0	0	1	0	Lainey Wilson
+1	0	0	1	0	LAION
+1	0	0	1	0	Lake Zurich High School community
+1	0	0	1	0	Lake Zurich High School students
+1	0	0	1	0	Lalani Erika Renee Walton
+1	0	0	1	0	Lalani Erika Renee Walton's family
+1	0	1	0	0	Lamya Robinson
+1	0	0	1	0	Lana Smalls
+1	0	0	1	0	Lancaster Country Day School
+1	0	0	1	0	Lancaster Country Day School students
+1	0	0	1	0	Lance Gokongwei
+1	0	0	0	1	Landon Embry
+1	0	1	0	0	Landowners in the United Kingdom
+1	0	1	0	0	Lapine
+1	0	1	0	0	LaPoste users
+1	0	0	1	0	Lara Lewington
+1	0	0	1	0	Laravel CVE-2021-3129 users
+1	0	0	1	0	Laravel users
+1	0	0	1	0	Large language model developers
+1	0	0	1	0	Larissa Martinez
+1	0	0	1	0	Larkin Seiler
+1	0	1	0	0	Larry Towell
+1	0	1	0	0	LastPass employee
+1	0	1	0	0	Latham & Watkins LLP
+1	0	0	1	0	Latino people
+1	0	1	0	0	Latinx college students
+1	0	0	1	0	Latitude
+1	0	0	1	0	Latvia
+1	0	0	1	0	Laura Reiley
+1	0	0	1	0	Lauren Albrecht
+1	0	0	1	0	Lawrence Public Schools (USD 497) students
+1	0	1	0	0	Lawton Chiles Middle School staff
+1	0	1	0	0	Lawton Chiles Middle School students
+1	0	0	1	0	Lawyers
+1	0	0	1	0	lawyers and other experts who were not informed of the tool's limitations
+1	0	0	1	0	Layal al-Ekhtiar
+1	0	0	1	0	Le Creuset
+1	0	0	1	0	Le Pen family
+1	0	0	1	0	Lea (pseudonym)
+1	0	1	0	0	Leah Spurlock
+1	0	0	1	0	Leaving Certificate exam takers
+1	0	1	0	0	Lee Ji-hye
+1	0	1	0	0	Lee McIntyre
+1	0	1	0	0	Lee Miller
+1	0	1	0	0	Lee Nygaard's unnamed former girlfriend
+1	0	1	0	0	Legal professionals
+1	0	1	0	0	Legislative Assembly of New Brunswick
+1	0	1	0	0	Legislative proceedings
+1	0	1	0	0	Leigh-Anne Pinnock
+1	0	1	0	0	Leire Díez
+1	0	1	0	0	Lenny Kravitz
+1	0	1	0	0	Lensa AI users
+1	0	0	1	0	Leontine Ruiters
+1	0	1	0	0	LGBTQ communities
+1	0	0	1	0	LGBTQ people
+1	0	0	1	0	LGBTQ people of color
+1	0	1	0	0	LGBTQ+ community
+1	0	0	1	0	LGBTQ+ law enforcement officers
+1	0	1	0	0	LGBTQ+ people
+1	0	0	1	0	Liberal Party of Canada
+1	0	0	1	0	Libertad y Refundación (LIBRE) supporters
+1	0	1	0	0	Library and Archives Canada
+1	0	0	1	0	Libyan soldiers
+1	0	1	0	0	Life360 users
+1	0	1	0	0	Lilli users
+1	0	0	1	0	Lin (林)
+1	0	1	0	0	Linda Roan
+1	0	0	1	0	Lindsay de Sausmarez
+1	0	0	1	0	Linnea Sage
+1	0	1	0	0	Linux Weekly News
+1	0	1	0	0	Lionsgate
+1	0	1	0	0	Lisa Burton Crawford
+1	0	1	0	0	Lisa Feldman Barrett
+1	0	1	0	0	Lisa Kudrow
+1	0	1	0	0	Lisa Swearingen
+1	0	0	1	0	Lithuania
+1	0	1	0	0	Litigants in Nippon Life disability litigation
+1	0	1	0	0	live-stream ceremony viewers
+1	0	1	0	0	livestream viewers
+1	0	0	1	0	Lloyds Bank
+1	0	0	1	0	Loan providers targeted through fake identities
+1	0	0	0	1	Lobna Hemid
+1	0	0	1	0	local law enforcement officers
+1	0	0	1	0	Lombard Bank Malta
+1	0	0	1	0	Long Eaton Gallery
+1	0	0	1	0	Long Eaton Gallery customers
+1	0	1	0	0	Lookers Land Rover
+1	0	1	0	0	Lookers Land Rover customers
+1	0	1	0	0	Los Angeles city government
+1	0	0	1	0	Los Angeles parents
+1	0	0	1	0	Los Angeles students
+1	0	1	0	0	Los Angeles Times
+1	0	1	0	0	Los Angeles Times readers
+1	0	0	1	0	Los Angeles Unified School District (LAUSD)
+1	0	1	0	0	Los Gatos residents
+1	0	1	0	0	Louise Littlejohn
+1	0	0	1	0	Louise Walker
+1	0	1	0	0	low digitally skilled Facebook users
+1	0	1	0	0	Low-income households in Kenya
+1	0	1	0	0	Lower-income workers
+1	0	0	1	0	Luca Casarini
+1	0	1	0	0	Lucie Inland
+1	0	1	0	0	Lucy Goetz
+1	0	1	0	0	Luda users
+1	0	1	0	0	Luigi Mangione
+1	0	0	1	0	Luis Suárez
+1	0	1	0	0	Luka Modric
+1	0	1	0	0	Lukasz Zaleski
+1	0	0	1	0	Luke Ashton
+1	0	0	0	1	Luz
+1	0	1	0	0	Lyft customers
+1	0	0	1	0	Lynn Schulman
+1	0	1	0	0	Lynsey Addario
+1	0	0	1	0	M. Karunanidhi
+1	0	1	0	0	Maccabi Tel Aviv F.C.
+1	0	1	0	0	Maccabi Tel Aviv supporters
+1	0	0	1	0	Macmillan
+1	0	0	1	0	Macy's customers
+1	0	1	0	0	Madison Surber
+1	0	0	1	0	Mahboubeh Shabani
+1	0	0	1	0	Mai Fujimoto
+1	0	0	1	0	Mailchimp
+1	0	0	1	0	Maisa Silva
+1	0	1	0	0	Major brands whose advertisements were found on these sites
+1	0	0	1	0	Malaysian business leaders
+1	0	1	0	0	Malaysian convicted people
+1	0	0	1	0	Malaysian political leaders
+1	0	0	1	0	Malaysian public figures
+1	0	1	0	0	Malkeet LNU
+1	0	0	1	0	Malta Financial Services Authority
+1	0	0	1	0	Malta Independent
+1	0	0	1	0	MaltaToday
+1	0	1	0	0	Manchester court system
+1	0	0	1	0	Manoj Tiwari
+1	0	0	1	0	Manuel Clayton
+1	0	1	0	0	Māori Community
+1	0	0	1	0	Marco Tronchetti Provera
+1	0	0	1	0	Marcos Mion
+1	0	1	0	0	Marcus Rashford
+1	0	0	1	0	Margaret Atwood
+1	0	0	0	1	Margaux Whittemore
+1	0	1	0	0	Marginalized groups
+1	0	0	1	0	Margrit Pritchard
+1	0	0	0	1	María
+1	0	1	0	0	Maria (victim of Dubai prince impersonation scam)
+1	0	0	0	1	Maria Guadalupe Nieves-Lopez
+1	0	0	1	0	Maria Ressa
+1	0	1	0	0	Marian Tofan
+1	0	1	0	0	Marie Curtis beachgoers
+1	0	1	0	0	Marietje Schaake
+1	0	1	0	0	Marilyn Shuler
+1	0	0	1	0	Mark A. Young
+1	0	1	0	0	Mark Gordon
+1	0	0	1	0	Mark Laurence Zammit
+1	0	1	0	0	Mark Molner
+1	0	1	0	0	Mark Read
+1	0	1	0	0	Mark Thompson
+1	0	1	0	0	Market Mall goers
+1	0	0	1	0	Market participants
+1	0	1	0	0	Marley Stevens
+1	0	1	0	0	Marsha Blackburn
+1	0	0	0	1	Martha Avila
+1	0	1	0	0	Martha MacLeod
+1	0	0	1	0	Martha Stewart
+1	0	0	1	0	Martin Bernklau
+1	0	0	1	0	Martin Henderson
+1	0	0	1	0	Martin Luther King Jr.
+1	0	0	1	0	Martin Wolf
+1	0	1	0	0	Marvin von Hagen
+1	0	1	0	0	Mary Franson
+1	0	0	1	0	Mary Louis
+1	0	0	1	0	mass shooting victims
+1	0	0	1	0	Massachusetts renters
+1	0	0	1	0	Massimo Moratti
+1	0	0	1	0	Matata Nursing Home
+1	0	0	1	0	Mater Academy of Nevada
+1	0	1	0	0	Mateusz Demski
+1	0	0	1	0	Mathias Habib
+1	0	1	0	0	matplotlib users
+1	0	0	1	0	Matt Robb
+1	0	0	1	0	Matt Shumer
+1	0	0	1	0	Matthew Amroliwala
+1	0	1	0	0	Matthew B. Reeves
+1	0	0	1	0	Matthew Bonanno
+1	0	1	0	0	Matthew Clinard
+1	0	0	1	0	Matthew Livelsberger
+1	0	0	1	0	Matthew Metro
+1	0	1	0	0	Matthew Miller
+1	0	1	0	0	Matthew Spurlock
+1	0	0	1	0	Matthew Van Andel
+1	0	0	1	0	Matthew W. McFarlane
+1	0	0	1	0	Mauricio Macri
+1	0	0	1	0	Maurine Meleck
+1	0	0	1	0	Max Chaudhary
+1	0	0	1	0	Max McGuire
+1	0	1	0	0	Max Schrems
+1	0	0	1	0	Maya Higa
+1	0	1	0	0	McDonald's applicants
+1	0	0	1	0	McDonald's customers residing in Illinois
+1	0	1	0	0	McKinsey & Company
+1	0	1	0	0	McKinsey & Company consultants
+1	0	1	0	0	McKinsey & Company employees
+1	0	1	0	0	McSweeny Synkar and Kachouroff PLLC
+1	0	0	1	0	Media discourse
+1	0	0	1	0	Mediaset
+1	0	1	0	0	Medicaid beneficiaries
+1	0	1	0	0	Medical personnel
+1	0	1	0	0	Medical practitioners reliant on Whisper
+1	0	1	0	0	Medical research community citing or using erroneous AI outputs
+1	1	0	0	0	Medical residents
+1	0	1	0	0	Medical students
+1	0	0	1	0	Medicare Advantage Plan Patients
+1	0	0	1	0	Medicare of Australia beneficiaries
+1	0	1	0	0	Medicare Statistics Reporting Service
+1	0	0	1	0	Mediterranea Saving Humans
+1	0	1	0	0	Medium-sized business owners
+1	0	1	0	0	MeetingTV
+1	0	0	1	0	Megan Thee Stallion
+1	0	1	0	0	Meghan Markle
+1	0	0	1	0	Mehdi Hijaouy
+1	0	0	1	0	Melissa Sims
+1	0	0	1	0	Members of the public near Miami International Airport
+1	0	1	0	0	Members of the public subject to ICE enforcement
+1	0	1	0	0	Meredith Broussard
+1	0	0	1	0	Meta employees
+1	0	0	1	0	Mexican government employees
+1	0	0	1	0	Mexican taxpayers
+1	0	0	1	0	Mexican voters
+1	0	1	0	0	Mia Ballard
+1	0	1	0	0	Michael Beason
+1	0	0	1	0	Michael C. Bonello
+1	0	1	0	0	Michael Cohen
+1	0	1	0	0	Michael Lines
+1	0	0	1	0	Michael Mallinson
+1	0	0	1	0	Michael Oliver
+1	0	0	1	0	Michael Pollan
+1	0	1	0	0	Michael Smith (Ohio driver)
+1	0	0	1	0	Michael Thomas
+1	0	0	1	0	Michael Williams
+1	0	1	0	0	Michael Wilner
+1	0	0	1	0	Michal Šimečka
+1	0	1	0	0	Micheál Martin
+1	0	0	1	0	Michel Janse
+1	0	0	1	0	Michele Bullock
+1	0	1	0	0	Michelle Morida
+1	0	0	1	0	Michelle Obama
+1	0	1	0	0	Michelle Parker
+1	0	0	1	0	Michigan residents who faced bankruptcy or foreclosure due to MiDAS
+1	0	1	0	0	Microsoft 365 Copilot enterprise customers
+1	0	0	1	0	Microsoft employees
+1	0	1	0	0	Microsoft Outlook users
+1	0	0	1	0	Microsoft SharePoint users
+1	0	0	1	0	Microsoft users
+1	0	0	1	0	Migrant women
+1	0	0	1	0	Migrant women in China
+1	0	0	1	0	Migrant women in Henan
+1	0	1	0	0	Mihail Bilalov
+1	0	0	1	0	Mike Brown
+1	0	1	0	0	Mike Lindell
+1	0	0	1	0	Mike Schmitz
+1	0	1	0	0	Mila Kunis
+1	0	0	1	0	Military of Nigeria
+1	0	1	0	0	Military of Ukraine
+1	0	0	1	0	Military personnel of Nigeria
+1	0	1	0	0	Minab Hermud Cemetery
+1	0	0	1	0	Mindy Dunaway
+1	0	0	1	0	Ministry of Economy and Finance of Greece
+1	0	0	1	0	Ministry of Education of Bolivia
+1	0	1	0	0	Ministry of Foreign Affairs of Kenya
+1	0	1	0	0	Minorities in Korea
+1	0	1	0	0	Minorities in the United Kingdom
+1	0	1	0	0	Minority students
+1	0	0	1	0	Minors captured in Roomba training images
+1	0	0	0	1	Minors depicted in synthetic sexual content
+1	0	1	0	0	Minors in India
+1	0	0	1	0	Minors in Malta
+1	0	1	0	0	Minors interacting with Google Gemini
+1	0	0	0	1	Minors targeted by online sextortion schemes
+1	0	0	1	0	Minors using Character.ai
+1	0	0	1	0	Minors using chatbots
+1	0	0	1	0	Minors using TikTok
+1	0	0	1	0	Miranda Jane Ellison
+1	0	0	1	0	Mirjam Bikker
+1	0	1	0	0	Mississippi Bureau of Investigation
+1	0	0	1	0	Mistral users
+1	0	0	1	0	Misty McGraw
+1	0	0	0	1	Mohammed Khadeer
+1	0	0	1	0	Mohammed Yusuf
+1	0	1	0	0	Moira Olmsted
+1	0	0	1	0	Moldova
+1	0	0	1	0	Moldovan democratic institutions
+1	0	0	1	0	Moldovan voters
+1	0	0	1	0	Molly Rose Russell
+1	0	0	1	0	Moltbook account holders
+1	0	0	1	0	Moltbook users
+1	0	0	1	0	Mona Awad
+1	0	0	1	0	Mongolian investors
+1	0	0	1	0	Monica Douglas
+1	0	0	1	0	Monica Geingos
+1	0	0	1	0	Monika Todova
+1	0	1	0	0	Montefiore utilization-review nurses
+1	0	0	1	0	Monterrey Water and Drainage Services
+1	0	1	0	0	Montse Mínguez
+1	0	0	1	0	Mosab Abu Toha
+1	0	1	0	0	Moshe Har Shemesh
+1	0	1	0	0	Mother and daughter in Louisville
+1	0	1	0	0	Mother Jones
+1	0	0	1	0	Mother of Christine Baleto
+1	0	0	0	1	motorcyclists
+1	0	0	1	0	Motorists recorded by Motive ALPR systems
+1	0	1	0	0	Mount Pleasant District Hospital
+1	0	1	0	0	Mountain View municipal bus
+1	0	1	0	0	Mountain View municipal bus passengers
+1	0	0	1	0	MrBeast
+1	0	1	0	0	MSNBC
+1	0	1	0	0	Muhammad Yunus
+1	0	0	1	0	Muharrem İnce
+1	0	1	0	0	Muli County in Sichuan residents
+1	0	0	1	0	Mumbai businessman
+1	0	0	1	0	Musée du Louvre
+1	0	0	1	0	Musée du Louvre visitors and staff
+1	0	1	0	0	museums on Facebook
+1	0	1	0	0	Music publishers
+1	0	0	1	0	Music streaming services
+1	0	1	0	0	my_handy_design
+1	0	0	1	0	Myanmar public
+1	0	1	0	0	MyPillow
+1	0	1	0	0	MyRadar users
+1	0	0	1	0	Myriam Spiteri Debono
+1	0	0	1	0	N. R. Narayana Murthy
+1	0	1	0	0	N1 HR
+1	0	1	0	0	Nabla customers
+1	0	0	1	0	Naeem Haider Panjutha
+1	0	0	1	0	Naga Munchetty
+1	0	0	1	0	Nahida Bristy
+1	0	0	0	1	Naibel Benavides Leon
+1	0	0	1	0	NASDAQ
+1	0	0	1	0	Natalie Finch
+1	0	1	0	0	Natalie Harp
+1	0	1	0	0	Natalie Portman
+1	0	0	0	1	Nathan White
+1	0	0	0	1	Nathan White's family
+1	0	1	0	0	National Democratic Congress
+1	0	0	1	0	National Endowment for the Humanities grantees
+1	0	1	0	0	National Women’s Soccer League (NWSL)
+1	0	1	0	0	NATO
+1	0	1	0	0	NATO Summit organizers
+1	0	1	0	0	Natural Cycles users
+1	0	1	0	0	Navajo people
+1	0	0	1	0	Naver customers
+1	0	1	0	0	Navya
+1	0	1	0	0	NBA fans
+1	0	0	1	0	Neal Zoglmann
+1	1	0	0	0	Nebraska Supreme Court
+1	0	1	0	0	Neighbors
+1	0	0	1	0	Neighbors of Hong Kong pro-democracy activists
+1	0	0	1	0	Nekima Levy Armstrong
+1	1	0	0	0	Nesting duck near Mueller Lake Park, Austin, Texas
+1	0	1	0	0	Netflix users
+1	0	1	0	0	Neukgu
+1	0	1	0	0	Neurodivergent students
+1	0	0	1	0	Nevada school districts
+1	0	0	1	0	New Hampshire voters
+1	0	1	0	0	New Jersey Transit
+1	0	1	0	0	New Jersey Transit passengers
+1	0	1	0	0	New York City employers and employees
+1	0	1	0	0	New York City landlords and tenants
+1	0	0	1	0	New York City Police Department 112th Precinct
+1	0	1	0	0	New York City residents
+1	0	1	0	0	New York City small business owners
+1	0	1	0	0	New York City students
+1	0	1	0	0	New York City subway riders
+1	0	1	0	0	New York City teachers
+1	0	0	1	0	New York Daily News
+1	0	1	0	0	New York lawmakers
+1	0	0	1	0	New York Post
+1	0	1	0	0	New York University
+1	0	0	1	0	New Zealand dating app users
+1	0	1	0	0	New Zealand general public
+1	0	0	1	0	New Zealand Inland Revenue
+1	0	0	1	0	New Zealand taxpayers
+1	0	0	1	0	New Zealanders
+1	0	1	0	0	News media in Latin America
+1	0	0	1	0	News organizations impersonated by scammers
+1	0	1	0	0	news sites
+1	0	1	0	0	News sources
+1	0	0	1	0	Newsbook
+1	0	0	1	0	NewsChannel 5 Nashville WTVF
+1	0	1	0	0	Newspapers relying on Gannett
+1	0	1	0	0	NHK
+1	0	1	0	0	NHK viewers
+1	0	1	0	0	NHS Greater Manchester
+1	0	0	1	0	Nicholas Clayton
+1	0	1	0	0	Nick Davidov
+1	0	1	0	0	Nicolás Maduro
+1	0	1	0	0	Nicole Cleland
+1	0	0	1	0	Nigel Farage
+1	0	1	0	0	Nikki Glaser
+1	0	0	1	0	Nikki MacLeod
+1	0	1	0	0	Nikol Pashinyan
+1	0	0	1	0	Nikola Ristić
+1	0	0	1	0	Nikos Christodoulides
+1	0	1	0	0	Nintendo
+1	0	1	0	0	Nippon Life Insurance Company of America
+1	0	1	0	0	Nissan drivers
+1	0	1	0	0	No Kings protesters
+1	0	0	1	0	Noa Kirel
+1	0	0	1	0	Noa Vahle
+1	0	0	1	0	Noelle Martin
+1	0	0	1	0	Nohemi Gonzalez
+1	0	0	1	0	Nohemi Gonzalez family
+1	0	0	1	0	non-American LGBTQ people
+1	0	0	1	0	non-American-born Facebook users
+1	0	0	1	0	non-Christian Facebook users
+1	0	1	0	0	Non-cisgender individuals
+1	0	0	1	0	Non-Muslim men
+1	0	1	0	0	non-TPI-registered Grab drivers
+1	0	1	0	0	non-white neighborhoods
+1	0	1	0	0	none
+1	0	0	1	0	Nonprofit organizations
+1	0	0	1	0	Norman Swan
+1	0	0	1	0	Northbound Processing
+1	0	0	1	0	Northeast Ohio man "Ray"
+1	0	1	0	0	Northeastern University
+1	0	1	0	0	Northeastern University students
+1	0	1	0	0	Northgate House
+1	0	1	0	0	Noticias Maia
+1	0	1	0	0	Notting Hill Carnival goers
+1	0	0	1	0	Nottingham art community
+1	0	1	0	0	Novelists
+1	0	1	0	0	noyb
+1	0	0	1	0	NPR
+1	0	1	0	0	Nurses
+1	0	0	1	0	Nx users and organizations installing compromised npm packages
+1	0	0	1	0	NYC Black people
+1	0	0	1	0	NYC Black young people
+1	0	1	0	0	Oakland Residents
+1	0	1	0	0	Ocado
+1	0	0	0	1	Occupants and residents of buildings adjacent to American Reproductive Centers in Palm Springs
+1	0	1	0	0	Ockham New Zealand Book Awards
+1	0	1	0	0	Off Radio Krakow audience
+1	0	1	0	0	Off Radio Krakow employees
+1	0	0	1	0	Office of the President of Malta
+1	0	0	1	0	Office of the President of the United States
+1	0	0	1	0	Officials targeted by impersonator of Marco Rubio
+1	0	1	0	0	Ohio Bureau of Criminal Investigation
+1	0	0	1	0	Olaf Scholz
+1	0	0	1	0	Olcay Gulsen
+1	0	0	1	0	Old Mutual
+1	0	0	1	0	Oleksandr Didenko
+1	0	0	1	0	Oleksiy Danilov
+1	0	1	0	0	Olena Zelenska
+1	0	0	1	0	Olga Loiek
+1	0	1	0	0	Olha Stefanishnyna
+1	0	1	0	0	Oliver Haberstroh
+1	0	1	0	0	Olivia Solon
+1	0	1	0	0	Olivia Solon's Facebook connections
+1	0	1	0	0	Omar al-Bashir
+1	0	0	1	0	Omar Véliz Ramos
+1	0	0	1	0	oncologists
+1	0	0	1	0	Online gambling users at risk of addiction
+1	0	0	1	0	Online investors
+1	0	0	1	0	Online marketplace users
+1	0	0	1	0	Ontario Superior Court of Justice
+1	0	0	1	0	OPay
+1	0	1	0	0	Open-source intelligence researchers
+1	0	1	0	0	Open-source investigators
+1	0	0	1	0	Operators of Langflow deployments
+1	0	0	1	0	Opposition voices against the Chinese Communist Party
+1	0	0	1	0	Oprah
+1	0	1	0	0	Oregon State University
+1	0	1	0	0	Organization affected by AI-agent data breach reported to AEPD
+1	0	0	1	0	Organizations falsely represented as political endorsers
+1	0	0	1	0	Organizations in India
+1	0	1	0	0	Organizations relying on audit logs for compliance and security
+1	0	0	1	0	Organizations that incorporated fake dependencies
+1	0	0	1	0	Organizations using OpenClaw
+1	0	0	1	0	Organizations whose employees interacted with Gamma-hosted phishing content
+1	0	1	0	0	Organizations whose internal data was exposed by AI coding agents
+1	0	1	0	0	Oriana Albornoz
+1	0	1	0	0	Orlando Bloom
+1	0	1	0	0	Orlando West High School
+1	0	0	1	0	Ostin Technology Group
+1	0	0	1	0	Ottawa Citizen
+1	0	1	0	0	Otter.ai users
+1	0	1	0	0	Oura Ring users
+1	0	0	1	0	Ousmane Bah
+1	0	0	1	0	Outback Steakhouse
+1	0	0	1	0	Over 170,000 authors found in Books3
+1	0	0	1	0	Overstock.com
+1	0	0	1	0	Owen Wilson
+1	0	0	1	0	Oxford University Press
+1	0	0	1	0	P.S. 101 School in Queens
+1	0	0	1	0	Pa Edrissa Manjang
+1	0	0	0	1	Pacific Palisades community
+1	0	1	0	0	Paetongtarn Shinawatra
+1	0	1	0	0	Pakistan-Turkey relations
+1	0	0	1	0	Pakistani citizens
+1	0	0	1	0	Palestinian Facebook users
+1	0	1	0	0	Palestinian social media users
+1	0	0	1	0	Palestinians residing in the West Bank
+1	0	0	1	0	Palestinians traveling through Gaza checkpoints
+1	0	0	1	0	Panah Movahedi
+1	0	0	1	0	Panicos Nicolaou
+1	0	1	0	0	Paolo Emilio Signorini
+1	0	0	1	0	Paolo Molesini
+1	0	0	1	0	Paolo Nastasi
+1	0	0	1	0	Parents of minors using Character.ai
+1	0	0	1	0	Parents of students at Charlotte Mecklenburg Schools
+1	0	1	0	0	Parents of twins
+1	0	0	1	0	parents using telemedicine services
+1	0	1	0	0	Paris Guri
+1	0	1	0	0	Parkview High School (Georgia)
+1	0	1	0	0	Parkview High School students and staff (Georgia)
+1	0	1	0	0	Parliament of Australia
+1	0	1	0	0	Participants in European Commission public consultations
+1	0	1	0	0	Partido Socialista Obrero Español
+1	0	1	0	0	Parties in American Federation of Government Employees, AFL-CIO v. Trump
+1	0	1	0	0	Parties in In re Prince Global Holdings Limited
+1	0	1	0	0	Parties in Trump administration layoffs
+1	0	0	1	0	Parties to insolvency proceedings
+1	0	1	0	0	Pasco Black students
+1	0	1	0	0	Pasco residents
+1	0	1	0	0	Pasco students with disabilities
+1	0	1	0	0	Pashto-speaking asylum seekers
+1	0	0	1	0	Patchari Raksawong
+1	0	0	0	1	Patients of American Reproductive Centers in Palm Springs
+1	0	0	1	0	Patients of Catholic Health
+1	0	1	0	0	Patients reliant on Whisper
+1	0	0	1	0	Patients undergoing AI-assisted procedures
+1	0	0	1	0	Patients undergoing AI-guided procedures
+1	0	1	0	0	Patients whose care could be affected by undetected AI hallucinations
+1	0	1	0	0	Patients whose medical photos were included in LAION-5B
+1	0	0	1	0	Patricia Taylor
+1	0	0	1	0	Patrizio Bertelli
+1	0	1	0	0	Paul Davis
+1	0	1	0	0	Paul Kagame
+1	0	0	1	0	Paul Skye Lehrman
+1	0	0	1	0	Paul Tremblay
+1	0	1	0	0	Paul Vallas
+1	0	1	0	0	Paul Vallas's campaign
+1	0	1	0	0	Paula Knight
+1	0	1	0	0	Pauline Kael
+1	0	0	1	0	PayPal
+1	0	1	0	0	PayPal customer service representatives
+1	0	1	0	0	PayPal customers
+1	0	0	1	0	Pedro Sánchez
+1	0	0	1	0	Peekskill School District families
+1	0	1	0	0	Peer review process
+1	0	1	0	0	Peer reviewers
+1	0	0	1	0	Penguin Random House
+1	0	1	0	0	Pennsylvania State Police
+1	0	0	1	0	Penny Mordaunt
+1	0	1	0	0	People at emergency scenes
+1	0	0	1	0	people attempting suicides
+1	0	0	1	0	People captured in Roomba training images
+1	0	1	0	0	people changing addresses frequently
+1	0	0	1	0	People depicted in redacted images
+1	0	0	1	0	People depicted in Secret Desires deepfakes
+1	0	1	0	0	People experiencing homelessness
+1	0	0	1	0	People exposed to earthquake hazards
+1	0	0	1	0	People falsely attributed as authors
+1	0	1	0	0	people having non-Caucasian facial features
+1	0	1	0	0	people having non-Midwestern-American accent
+1	0	1	0	0	People misquoted by AI-assisted books
+1	0	0	1	0	People named Steve Grove
+1	0	0	0	1	People near the Red Fort in Delhi, India
+1	0	1	0	0	People needing emergency services
+1	0	0	1	0	People of Pakistan
+1	0	0	1	0	People recorded by Ray-Ban Meta smart glasses
+1	0	1	0	0	people scored on old scoring versions
+1	0	1	0	0	People seeking food assistance
+1	0	1	0	0	People suffering from hypertension
+1	0	1	0	0	People targeted by malware
+1	0	0	1	0	People targeted for personal-data theft
+1	0	0	1	0	People whose images were uploaded to Clearview AI
+1	0	1	0	0	People whose personal data was included in GPT-2 training data
+1	0	1	0	0	People whose private images were included in AI training datasets
+1	0	0	1	0	People with Alzheimer's disease and their families and caregivers
+1	0	0	1	0	people with autism
+1	0	1	0	0	People with bipolar disorder
+1	0	1	0	0	People with Dark Skin
+1	0	0	1	0	People with dementia and their families and caregivers
+1	0	1	0	0	People with diabetes
+1	0	0	1	0	People with disabilities in France
+1	0	1	0	0	People with disabilities in South Korea
+1	0	1	0	0	People with eating disorders
+1	0	1	0	0	People with larger bodies
+1	0	0	1	0	People with neurological disorders
+1	0	1	0	0	People with poor credit scores
+1	0	1	0	0	Performers
+1	0	1	0	0	Peris Nduta
+1	0	0	1	0	Perkins family
+1	0	1	0	0	Perplexity AI
+1	0	0	1	0	Pet owners
+1	0	0	1	0	Petar Ivanović
+1	0	0	1	0	Peter Bourget
+1	0	1	0	0	Peter LoDuca
+1	0	0	1	0	Peter Lynch
+1	0	0	1	0	Péter Magyar
+1	0	1	0	0	Peter McMahon
+1	0	0	1	0	Peter Mersi
+1	0	1	0	0	Peter Obi
+1	0	0	1	0	Pets
+1	0	0	1	0	Pharmaceutical companies
+1	0	1	0	0	Pharmacists
+1	0	1	0	0	PhD applicants
+1	0	1	0	0	PhD applicants from underrepresented groups
+1	0	1	0	0	Phil McGraw
+1	0	1	0	0	Philadelphia Police Department
+1	0	1	0	0	Philani Godfrey Mavundla
+1	0	0	1	0	Philippines
+1	0	1	0	0	Philippines Bureau of Fire Protection
+1	0	1	0	0	Phillip Mendoza
+1	0	0	1	0	Phillipsburg High School
+1	0	0	1	0	Phishing victims
+1	0	1	0	0	Photography competitions
+1	0	0	1	0	Pig-butchering scam victims
+1	0	0	1	0	Pikesville High School
+1	0	0	1	0	Pikesville High School students and staff
+1	0	0	1	0	Pinarayi Vijayan
+1	0	1	0	0	Pindrop Security
+1	0	1	0	0	Pinecrest Academy Horizon students
+1	0	1	0	0	Ping An customers
+1	0	0	0	1	Pirkkala school stabbing victims
+1	0	0	1	0	Pizza Hut
+1	0	1	0	0	plagiarized entities
+1	0	1	0	0	Plaintiffs and defendants in CorMedix Securities Litigation
+1	0	1	0	0	Plaintiffs and defendants in Jackson Federation of Teachers et al. v. Mississippi State Board of Education
+1	0	1	0	0	Plaintiffs challenging a logging permit in Estonia
+1	0	1	0	0	Plaintiffs in Bixler v. Church of Scientology International
+1	0	0	1	0	Plaintiffs in Watson Grinding explosion litigation
+1	0	1	0	0	Plaintiffs in Wyoming Walmart Hoverboard Lawsuit
+1	0	0	1	0	Players of Yahtzee with Friends
+1	0	1	0	0	Plymouth Hoe residents
+1	0	0	1	0	PocketOS
+1	0	0	1	0	PocketOS customers
+1	0	1	0	0	police investigators
+1	0	1	0	0	Policy analysts
+1	0	0	1	0	Policy Options
+1	0	1	0	0	Policymakers in the United Kingdom
+1	0	1	0	0	Polish voters
+1	0	1	0	0	political campaigns
+1	0	0	1	0	Political institutions of the Philippines
+1	0	0	1	0	Political leaders of Sudan
+1	0	0	1	0	political opposition in Uganda
+1	0	0	1	0	Political researchers
+1	0	0	1	0	Politicians in India
+1	0	1	0	0	Politicians in Spain
+1	0	0	1	0	Politicians in the Netherlands
+1	0	0	1	0	Politicians in the United Kingdom
+1	0	1	0	0	Politicians in Ukraine
+1	0	1	0	0	Politico
+1	0	0	1	0	Pooja Ramesh Singh
+1	0	1	0	0	poor neighborhoods
+1	0	1	0	0	Pope Leo XIV
+1	0	1	0	0	Port of Constanța employees
+1	0	1	0	0	Portland Water Bureau
+1	0	1	0	0	Ports
+1	0	0	1	0	Potential cryptocurrency scam victims
+1	0	0	1	0	Potential investors
+1	0	0	1	0	Potential passengers and road users at risk due to malfunctioning AEB systems
+1	0	1	0	0	Potential users of the Savey Meal-bot
+1	0	1	0	0	Potentially exploited groups
+1	0	0	1	0	Prabowo Subianto
+1	0	1	0	0	Pregnant individuals
+1	0	1	0	0	Pregnant patients
+1	0	1	0	0	Pregnant women
+1	0	1	0	0	Presidency of Moldova
+1	0	0	1	0	Presidential norms
+1	0	0	1	0	Press freedom
+1	0	1	0	0	Prince Archie
+1	0	0	1	0	Prince George's County parents
+1	0	0	1	0	Prince George's County students
+1	0	0	1	0	Prince George’s County Public Schools
+1	0	1	0	0	Prince Harry
+1	0	1	0	0	Princess Cruises
+1	0	1	0	0	Princess Cruises customers
+1	0	1	0	0	Princess Lilibet
+1	0	0	1	0	Priti Patel
+1	0	1	0	0	Privacy-conscious individuals
+1	0	0	1	0	Private citizens falsely accused of crimes
+1	0	0	1	0	Private companies
+1	0	1	0	0	Pro se litigants
+1	0	1	0	0	Pro-democracy activists
+1	0	0	1	0	Pro-EU Moldovans
+1	0	1	0	0	Pro-European Union Moldovans
+1	0	1	0	0	Professionals relying on accurate transcriptions
+1	0	0	1	0	Project IO participants
+1	0	0	1	0	Prominent Australian women
+1	0	0	1	0	Prospective investors
+1	0	0	1	0	Prospective investors in Cyprus
+1	0	1	0	0	Protesters against right-wing extremism in Germany
+1	0	1	0	0	Protesters and bystanders in Chicago neighborhoods
+1	0	1	0	0	pseudonymized psychiatrist
+1	0	1	0	0	pseudonymized psychiatrist's patients
+1	0	1	0	0	pseudonymous Estée Lauder's former staff
+1	0	0	1	0	PTI (Pakistan Tehreek-e-Insaf)
+1	0	1	0	0	Public AI infrastructure
+1	0	0	1	0	Public institutions
+1	0	1	0	0	Public road users in Washington, D.C.
+1	0	0	1	0	Public sector information systems
+1	0	1	0	0	Public transit passengers
+1	0	0	1	0	Publishers found in Books3
+1	0	1	0	0	publishing editors
+1	0	0	1	0	pupils in state schools
+1	0	1	0	0	Queen (band) fans
+1	0	0	1	0	Queen Elizabeth II
+1	0	0	1	0	Queen Hera
+1	0	0	1	0	Queen Hera's daughter
+1	0	0	1	0	Queens Jewish Alliance
+1	0	1	0	0	Quentin Wilson Publishing
+1	0	0	1	0	Qwen users
+1	0	0	1	0	R (11-year-old Character.ai user)
+1	0	0	1	0	R. Kelly
+1	0	1	0	0	Rachel S. Horn
+1	0	1	0	0	racial minorities
+1	0	1	0	0	Radar installations
+1	0	1	0	0	Radio Television of Kosovo
+1	0	1	0	0	Radnor High School community
+1	0	1	0	0	Radnor High School students
+1	0	0	1	0	Raegan Bartlo
+1	0	1	0	0	Rail passengers
+1	0	1	0	0	Rail transit workers
+1	0	0	1	0	Raja Bashara
+1	0	1	0	0	Rajat Sharma
+1	0	0	1	0	Rajya Sabha
+1	0	0	0	1	Ramji Lal
+1	0	0	1	0	Rana Atif
+1	0	0	1	0	Rana Ayyub
+1	0	0	1	0	Randal Quran Reid
+1	0	0	1	0	Randal Reid
+1	0	0	1	0	Randall Reid
+1	0	0	1	0	Rappler
+1	0	0	1	0	Ratikanta Giri
+1	0	1	0	0	Raúl Amelio Payalef
+1	0	1	0	0	Ravish Kumar
+1	0	0	1	0	Ray Dalio
+1	0	0	1	0	Ray-Ban Meta smart glasses users
+1	0	1	0	0	Raymond D’Addario
+1	0	1	0	0	Read the Docs
+1	0	1	0	0	Readers of academic and technical books
+1	0	1	0	0	Readers of academic and technical publications
+1	0	1	0	0	Readers of scientific publications
+1	0	1	0	0	Readers of Sports Illustrated
+1	0	0	1	0	Real estate market
+1	0	1	0	0	Real Women in Trucking
+1	0	0	1	0	Rebeca Cardoso Tenente Molina
+1	0	0	1	0	Rebecca Cooke
+1	0	1	0	0	Rebecca Green
+1	0	0	1	0	Rebel Wilson
+1	0	1	0	0	Recep Tayyip Erdoğan
+1	0	0	1	0	Recipients of phishing emails sent from compromised accounts
+1	0	0	1	0	Recovering problem gamblers
+1	0	0	1	0	Recruitment teams
+1	0	0	1	0	Reddit user Sharp_Ad_8771
+1	0	1	0	0	Reddit users on r/ChangeMyView subreddit
+1	0	1	0	0	RedNote user Jianghan
+1	0	1	0	0	RedNote users
+1	0	0	1	0	Ree Drummond
+1	0	0	1	0	Refugees in Libya
+1	0	1	0	0	Regional peacebuilding efforts in the African Great Lakes region
+1	0	1	0	0	Registered nurses
+1	0	1	0	0	Regulatory agencies
+1	0	0	1	0	Regulatory and compliance infrastructure
+1	0	0	1	0	Rekognition users
+1	0	1	0	0	Relations between Cambodia and Thailand
+1	0	0	1	0	Relations between Spain and the Dominican Republic
+1	0	0	1	0	Relations between the U.S. and Pakistan
+1	0	1	0	0	Relations between the United Kingdom and Russia
+1	0	0	1	0	Religious leaders
+1	0	1	0	0	Renren
+1	0	1	0	0	Replika male users
+1	0	1	0	0	Republicans
+1	0	1	0	0	Research community
+1	0	1	0	0	research grant administrators
+1	0	1	0	0	research grant applicants
+1	0	1	0	0	Research institutions
+1	0	1	0	0	research participants
+1	0	1	0	0	Residents and staff of Mount Pleasant District Hospital
+1	0	1	0	0	Residents and staff of Northgate House
+1	0	1	0	0	Residents living in the vicinity of the Colossus supercomputer
+1	0	1	0	0	Residents living near data centers
+1	0	0	1	0	Residents of Brookdale facilities
+1	0	1	0	0	Residents of Camas Prairie, Idaho
+1	0	1	0	0	Residents of Geelong, Victoria
+1	0	1	0	0	Residents of Gray Maine
+1	0	0	1	0	Residents of Littleton
+1	0	1	0	0	Residents of Portland
+1	0	0	1	0	Residents of Rockingham County, North Carolina
+1	0	1	0	0	Residents of San Mateo County
+1	0	0	1	0	Residents subject to live surveillance in New Orleans
+1	0	1	0	0	Residents with pre-existing health conditions
+1	0	0	1	0	Resilient Homes Program
+1	0	0	1	0	Resilient Homes Program applicants
+1	0	0	1	0	Restaurants
+1	0	1	0	0	Retail gasoline market competition in California
+1	0	0	1	0	Retool
+1	0	0	1	0	Retool employees
+1	0	1	0	0	rhinos in conservation
+1	0	0	1	0	Richard Branson
+1	0	0	1	0	Richard Grenell
+1	0	0	1	0	Richard Kadrey
+1	0	0	1	0	Richard Lyons
+1	0	1	0	0	Richard White
+1	0	1	0	0	Richland School District students
+1	0	0	1	0	Richmond-Burton Community High School
+1	0	1	0	0	Rick Arrowood
+1	0	1	0	0	Rigathi Gachagua
+1	0	0	1	0	Rihanna
+1	0	0	1	0	Rinki Murphy
+1	0	1	0	0	Rishi Nathwani
+1	0	0	1	0	Rite Aid customers
+1	0	0	0	1	road engineer
+1	0	1	0	0	Road users in Wuhan, China
+1	0	1	0	0	Rob Wittman
+1	0	0	1	0	Robert Dillon
+1	0	1	0	0	Robert F. Kennedy Jr.
+1	0	0	1	0	Robert Habeck
+1	0	0	1	0	Robert Holden
+1	0	0	1	0	Robert Julian-Borchak Williams
+1	0	0	1	0	Robert Morales
+1	0	0	1	0	Robert Morales's family
+1	0	1	0	0	Robert Moreno
+1	0	1	0	0	Robert Moreno's husband
+1	0	0	1	0	Robert Williams
+1	0	0	1	0	Roberta Metsola
+1	0	1	0	0	Roberto Mata
+1	0	1	0	0	Roberto Spinelli
+1	0	1	0	0	Robotaxi operators
+1	0	0	1	0	Robotaxi passengers
+1	0	0	0	1	Robotics Consultant
+1	0	1	0	0	Rock Hill School students
+1	0	1	0	0	Rodrigues Blignaut Attorneys
+1	0	0	1	0	Roger Cook
+1	0	0	1	0	Rohingya Facebook users
+1	0	0	1	0	Rohingya people
+1	0	1	0	0	Roman Catholic public
+1	0	0	1	0	Romance scam victims
+1	0	0	1	0	Romanians in the United Kingdom
+1	0	1	0	0	Romantic AI users
+1	0	1	0	0	Ron DeSantis's presidential campaign
+1	0	1	0	0	Ron Haviv
+1	0	1	0	0	Rona Wang
+1	0	0	1	0	Ronald Hutton
+1	0	1	0	0	Ronald L. Haeberle
+1	0	0	1	0	Rosianne Cutajar
+1	0	1	0	0	Round Hill Music
+1	0	0	1	0	Royal Brunei Police Force
+1	0	1	0	0	Royal Caribbean
+1	0	1	0	0	Royal Caribbean customers
+1	0	1	0	0	Royal Malaysia Police
+1	0	0	1	0	Royal School Armagh
+1	0	0	1	0	Royal School Armagh community
+1	0	1	0	0	RTÉ
+1	0	0	1	0	RTM (recovering problem gambler)
+1	0	0	0	1	RubyDoc.info
+1	0	0	0	1	RubyGems
+1	0	0	0	1	RubyGems users
+1	0	1	0	0	Rudwin Ayala
+1	0	1	0	0	Rural workers in Brazil
+1	0	0	1	0	Russian pornographic actresses
+1	0	0	1	0	Russian sex workers
+1	0	0	1	0	SaaStr
+1	0	0	1	0	Sabrina Javellana
+1	0	0	1	0	Sabrina Sato
+1	0	1	0	0	Sacha Baron Cohen
+1	0	0	1	0	Sadhguru Jaggi Vasudev
+1	0	0	1	0	Safeer Mohammed Koorimannil
+1	0	0	1	0	Safiria Leccese
+1	1	0	0	0	sagehrke
+1	0	0	1	0	Saint Petersburg pedestrians
+1	0	0	1	0	Sally Bundock
+1	0	0	1	0	Salt Lake City residents
+1	0	0	1	0	Salta girls of minority groups
+1	0	0	1	0	Salta teenage girls
+1	0	1	0	0	Sam Hou Fai
+1	0	1	0	0	Sam Mitrovic
+1	0	0	1	0	Sam Nelson
+1	0	0	1	0	Sama workers affected by Meta contract termination
+1	0	0	1	0	Sami Lushtaku
+1	0	0	1	0	Samsung
+1	0	0	1	0	Samuel McCarthy
+1	0	1	0	0	San Antonio Police Department
+1	0	1	0	0	San Antonio residents
+1	0	1	0	0	San Francisco city government
+1	0	1	0	0	San Francisco drivers
+1	0	1	0	0	San Francisco homeless people
+1	0	1	0	0	San Francisco Police Department
+1	0	1	0	0	San Francisco road users
+1	0	1	0	0	San Francisco traffic participants
+1	0	1	0	0	San Jose public
+1	0	1	0	0	San Mateo County District Attorney
+1	0	0	1	0	Sandra Beckerman
+1	0	1	0	0	Santa Ana Police Department
+1	0	1	0	0	Santa Ana residents
+1	0	1	0	0	Santiago Schnell
+1	0	1	0	0	Santos Cerdán
+1	0	0	1	0	São Paulo citizens
+1	0	0	1	0	São Paulo Metro users
+1	0	1	0	0	Sara
+1	0	1	0	0	Sara E. Sampoli
+1	0	0	1	0	Sara Sandlin
+1	0	0	1	0	Sarah Silverman
+1	0	1	0	0	Sarang V. Damle
+1	0	0	1	0	Sasha Davies
+1	0	1	0	0	Saumya Chaurasia
+1	0	1	0	0	Scholars erroneously cited
+1	0	0	1	0	School administrators at Charlotte Mecklenburg Schools
+1	0	0	1	0	School employees
+1	0	0	1	0	Schools and teachers who were misinformed and burdened with COPPA compliance responsibilities without adequate disclosure
+1	0	1	0	0	Scientific authors
+1	0	1	0	0	Scientific publishers
+1	0	1	0	0	Scientific record
+1	0	1	0	0	Scientific rigor
+1	0	1	0	0	Scopus
+1	0	0	0	1	Scott Winters
+1	0	1	0	0	Sean Combs
+1	0	1	0	0	Sean “Diddy” Combs
+1	0	1	0	0	Sean Penn
+1	0	0	1	0	Sebastian Galassi
+1	0	0	1	0	Sebastian Galassi's family
+1	0	1	0	0	Secret Service
+1	0	0	1	0	security officers at Charlotte Mecklenburg Schools
+1	0	1	0	0	Seminole County Sheriff’s Office deputy
+1	0	0	1	0	Senior citizens of Arizona
+1	0	1	0	0	Sennett Devermont
+1	0	1	0	0	Seoul National University
+1	0	0	1	0	Sephora
+1	0	1	0	0	sepsis patients
+1	0	1	0	0	Sergio Cerna
+1	0	0	1	0	Sergio Mattarella
+1	0	1	0	0	Serve Robotics
+1	0	1	0	0	Services Australia
+1	0	0	1	0	Servicio de Administración Tributaria (SAT)
+1	0	1	0	0	Seth Lazar
+1	0	1	0	0	Seth Rudetsky
+1	0	0	1	0	Seven French families
+1	0	0	1	0	Seven injured victims in Las Vegas
+1	0	0	1	0	sex workers using Facebook
+1	0	0	1	0	Shadé Zahrai
+1	0	0	1	0	Shannon Carpenter
+1	0	0	1	0	SharkNinja
+1	0	0	1	0	Sharon Brightwell
+1	0	0	1	0	Sharon Dijksma
+1	0	0	1	0	Sharp HealthCare patients
+1	0	1	0	0	Shaun Rein
+1	0	0	1	0	Shaun Thompson
+1	0	0	1	0	Shehbaz Sharif
+1	0	1	0	0	Sherman Oaks residents
+1	0	0	1	0	Sherman Watson
+1	0	0	1	0	Shia Muslims
+1	0	0	1	0	Shilpa Shetty
+1	0	0	1	0	Shinhan Bank
+1	0	1	0	0	Shophie Wilmès
+1	0	1	0	0	Shopify sites
+1	0	0	1	0	Shoppers
+1	0	1	0	0	Sichuan authorities
+1	0	1	0	0	Sikh people
+1	0	1	0	0	Silicon Valley residents
+1	0	1	0	0	Silicon Valley traffic participants
+1	0	0	1	0	Silvia Lospennato
+1	0	0	1	0	Silvio Schembri
+1	0	0	1	0	Silvon Simmons
+1	0	1	0	0	Simeon Ivanov
+1	0	0	1	0	Simone Simms
+1	0	0	1	0	Simone Simons
+1	0	1	0	0	Singapore-China relations
+1	0	1	0	0	Singapore-United States relations
+1	0	0	1	0	Single mothers in France
+1	0	0	1	0	Single parents
+1	0	0	1	0	Sinus surgery patients
+1	0	1	0	0	Sirey Zhang
+1	0	0	1	0	Siri Dahl
+1	0	1	0	0	SIT Acronis Autonomous
+1	0	0	1	0	Six other women and a 17-year-old girl targeted by James Florence Jr.
+1	0	1	0	0	Skënder Brataj
+1	0	1	0	0	ski patrols
+1	0	0	1	0	Sky Betting & Gaming customers with gambling disorders
+1	0	0	1	0	Sky Gold and Diamonds
+1	0	0	1	0	Slack
+1	0	0	1	0	Slaviša Milanov
+1	0	0	1	0	Slovakian electorate
+1	0	0	1	0	Small business customers
+1	0	0	1	0	Small business employees
+1	0	0	1	0	Small businesses in India
+1	0	1	0	0	small businesses on Amazon
+1	0	1	0	0	small businesses on Facebook
+1	0	1	0	0	Small businesses relying on Cursor
+1	0	0	1	0	Small businesses targeted by Noodlophile Stealer
+1	0	1	0	0	Small private school owners in Indore, India
+1	0	1	0	0	Smita Sinha (pseudonym)
+1	0	0	1	0	Smithville International
+1	0	0	1	0	Snapchat users
+1	0	0	1	0	Snoop Dogg
+1	0	1	0	0	Social assistance recipients
+1	0	1	0	0	Social media users in Kosovo
+1	0	0	1	0	Social media users in Latin America
+1	0	0	1	0	Social media users in Lithuania
+1	0	0	1	0	Social media users in Mongolia
+1	0	0	1	0	Social media users in New Zealand
+1	0	1	0	0	Social media users in South Africa
+1	0	0	1	0	Social Security Administration
+1	0	1	0	0	SoftBank
+1	0	0	1	0	Software ecosystems
+1	0	0	1	0	Soha Samaha
+1	0	0	1	0	Soldiers
+1	0	0	1	0	Somerset Academy
+1	0	0	1	0	Son of Mumbai businessman
+1	0	1	0	0	Sonumbtopguy
+1	0	0	1	0	Sophie Rottenberg
+1	0	1	0	0	SoundSlice
+1	0	1	0	0	SourceHut
+1	0	1	0	0	South African social grant beneficiaries
+1	0	0	1	0	South Korean defense personnel
+1	0	0	1	0	South Korean voters
+1	0	1	0	0	South Memphis community
+1	0	1	0	0	South Memphis, Tennessee residents
+1	0	1	0	0	South of Market businesses
+1	0	1	0	0	South of Market residents
+1	0	1	0	0	Southaven, Mississippi residents
+1	0	1	0	0	Souther Co-op customers
+1	0	1	0	0	Southern California residents
+1	0	1	0	0	SpaceX
+1	0	1	0	0	Spanish language speakers
+1	0	1	0	0	Spanish Socialist Workers' Party
+1	0	1	0	0	Spanish speakers
+1	0	1	0	0	Spanish-speaking American voters
+1	1	0	0	0	Spanish-speaking Instagram users
+1	0	1	0	0	Spas Spaskov
+1	0	0	1	0	Spencer & Stanley
+1	0	1	0	0	Spike Jonze
+1	0	1	0	0	Spiro Qirko
+1	0	1	0	0	Spokane Transit Authority bus passengers
+1	0	1	0	0	Spokane Transit Authority personnel
+1	0	1	0	0	Spokespeople
+1	0	0	1	0	Spotify
+1	0	1	0	0	SquareSpace sites
+1	0	0	1	0	Sruti Bhaumik
+1	0	0	1	0	SSA
+1	0	1	0	0	St. Petersburg Police Department
+1	0	1	0	0	St. Rose Dominican Hospital (Henderson, Nevada)
+1	0	1	0	0	Stability AI
+1	0	0	1	0	Stacey Svegliato
+1	0	1	0	0	Stack Overflow
+1	0	1	0	0	Stack Overflow users
+1	0	0	1	0	Staff members of Brookdale facilities
+1	0	0	0	1	Staff of American Reproductive Centers in Palm Springs
+1	0	1	0	0	Stanford Medical frontline workers
+1	0	1	0	0	Stanford Medical residents
+1	0	1	0	0	Starbucks employees
+1	0	0	1	0	Starmangalsutra
+1	0	1	0	0	Starship Technologies
+1	0	0	1	0	State government of Jalisco
+1	0	0	1	0	State government of Michoacán
+1	0	0	1	0	State government of Tamaulipas
+1	0	0	1	0	State institutions targeted by espionage operations
+1	0	1	0	0	State of Alabama
+1	0	1	0	0	State of Arizona
+1	0	1	0	0	State wildlife agencies
+1	0	1	0	0	Stefanina's Restaurant (Wentzville, Missouri)
+1	0	0	0	1	Stefany González Escarraman
+1	0	0	0	1	Stein-Erik Soelberg
+1	0	0	1	0	Stella Creasy
+1	0	0	1	0	Steph McGovern
+1	0	1	0	0	Stephan de Vries
+1	0	0	1	0	Stephanie Gray
+1	0	1	0	0	Stephanie Johnson
+1	0	0	1	0	Stephen King
+1	0	1	0	0	Stephen M. Wagstaffe
+1	0	0	1	0	Steve Beauchamp
+1	0	0	1	0	Steve Burton
+1	0	0	1	0	Steve Cohen
+1	0	1	0	0	Steve Harvey
+1	0	1	0	0	Steven A. Schwartz
+1	0	0	1	0	Steven Bartlett
+1	0	1	0	0	Steven Melvin
+1	0	1	0	0	Steven Souchek
+1	0	1	0	0	Steven Spielberg
+1	0	0	1	0	Stevie Hyder
+1	0	1	0	0	Stipan Jonjić
+1	0	0	1	0	Stock market
+1	0	1	0	0	Store Patrons
+1	0	1	0	0	Student athletes
+1	0	0	1	0	Students at a high school in Athens
+1	0	0	1	0	students at Charlotte Mecklenburg Schools
+1	0	1	0	0	Students at Korea University
+1	0	1	0	0	Students at Seoul National University
+1	0	0	1	0	Students at Sixth Ward Middle School
+1	0	1	0	0	Students at Yonsei University
+1	0	1	0	0	Students in Australia
+1	0	0	1	0	Students in Ireland
+1	0	0	1	0	Students in Malta
+1	0	1	0	0	Students in Vietnam
+1	0	0	0	1	Students of Corinth School District in Mississippi
+1	0	0	1	0	Students of Escuela Secundaria Técnica No. 1 in Zacatecas
+1	0	0	1	0	Students of Marana High School
+1	0	0	1	0	Students of Marana Unified School District
+1	0	1	0	0	Students of Parkville High School
+1	0	0	1	0	Students of Rockingham County, North Carolina
+1	0	1	0	0	Students with disabilities
+1	0	1	0	0	Subaru
+1	0	0	1	0	Substack @interruptingtea
+1	0	0	1	0	Sudha Murty
+1	0	1	0	0	Sugar and Dice
+1	0	1	0	0	Sugar and Dice employee
+1	0	1	0	0	Summer Yue
+1	0	1	0	0	Sunita Rani LNU
+1	0	1	0	0	Sunnyside beachgoers
+1	0	0	1	0	Superannuitants
+1	0	1	0	0	Supply-chain gatekeepers
+1	0	1	0	0	Support boats
+1	0	1	0	0	Supreme Court of Norway
+1	0	1	0	0	Supreme Court of Victoria
+1	0	1	0	0	Surendra Singh and Associates
+1	0	1	0	0	Survivors of Holocaust victims
+1	0	1	0	0	Survivors of military sexual trauma
+1	0	0	1	0	Susie Wiles
+1	0	0	1	0	Susie Wiles's network
+1	0	0	0	1	Suzanne Eberson Adams
+1	0	0	1	0	Swaleh Mdoe
+1	0	0	1	0	Swedish investors
+1	0	1	0	0	Swifties
+1	0	1	0	0	Swiss Federal Railways
+1	0	0	1	0	Syed Asim Munir
+1	0	0	1	0	Syed Hasan
+1	0	0	1	0	Sylvana IJsselmuiden
+1	0	1	0	0	Synthesia
+1	0	1	0	0	Syracuse Police Department
+1	0	1	0	0	Syracuse residents
+1	0	1	0	0	Sysadmins
+1	0	1	0	0	T. Michael Morgan
+1	0	1	0	0	T7 (Kosovo)
+1	0	1	0	0	Taco Bell customers
+1	0	0	1	0	Taiwan Ministry of Justice
+1	0	0	1	0	Taiwanese government agencies
+1	0	0	1	0	Taiwanese government employees
+1	0	1	0	0	Taiwo Ajai-Lycett
+1	0	0	1	0	Taki Allen
+1	0	1	0	0	Taly Goody
+1	0	0	1	0	Tammy Dobbs
+1	0	1	0	0	Tan Sri Acryl Sani Abdullah Sani
+1	0	0	1	0	Tan Sri Robert Kuok
+1	0	0	1	0	Tan Sri Tony Fernandes
+1	0	1	0	0	Tanzania Revenue Authority (TRA)
+1	0	1	0	0	Tanzanian job seekers
+1	0	0	1	0	Target
+1	0	0	1	0	Targets of brouteurs
+1	0	0	1	0	Targets of credential theft
+1	0	1	0	0	Targets of employment scams
+1	0	0	1	0	Targets of scammers in Canada
+1	0	0	1	0	Targets of scammers in Ghana
+1	0	0	1	0	Targets of scammers in Turkey
+1	0	1	0	0	Targets of scams in the United Arab Emirates
+1	0	0	1	0	Targets of the Yahoo Boys
+1	0	0	1	0	Tarra Chamberlain
+1	0	1	0	0	TaskRabbit worker
+1	0	1	0	0	Tassos M
+1	0	1	0	0	Te Ani Solomon
+1	0	0	1	0	Tea app users
+1	0	0	1	0	Tea Dating Advice users
+1	0	0	1	0	teachers at Charlotte Mecklenburg Schools
+1	0	0	1	0	Teckentrup
+1	0	0	1	0	Ted Gill
+1	0	0	1	0	Ted Hui
+1	0	0	1	0	Ted Hui's wife
+1	0	1	0	0	Teigan McMahon
+1	0	0	1	0	Telecommunications providers
+1	0	0	1	0	Telemundo
+1	0	1	0	0	Telenor
+1	0	0	1	0	Tenants
+1	0	0	1	0	Tenants in Canada
+1	0	0	1	0	Tencent
+1	0	1	0	0	Tencent Holdings
+1	0	0	1	0	Terry Gross
+1	0	0	1	0	Tesla customers
+1	0	0	1	0	Tesla engineer
+1	0	1	0	0	Tesla owner
+1	0	0	1	0	Tesla workers
+1	0	1	0	0	Texas A&M University students
+1	0	1	0	0	Texas citizens
+1	0	0	1	0	Texas Department of Public Safety
+1	0	1	0	0	Texas officials
+1	0	1	0	0	Texas school children
+1	0	1	0	0	Texas voters
+1	0	0	1	0	Thai Chamber of Commerce
+1	0	1	0	0	Thai citizens
+1	0	0	1	0	Thai Facebook users
+1	0	0	1	0	Thai investors
+1	0	1	0	0	Thailand Ministry of Finance
+1	0	0	1	0	Thairath TV
+1	0	1	0	0	The Age
+1	0	0	1	0	The Amsterdam News
+1	0	0	1	0	The Friends' School
+1	0	0	1	0	The Friends' School community
+1	0	0	1	0	the Gilliam family
+1	0	1	0	0	The Good Guys customers
+1	0	0	1	0	The Hub
+1	0	1	0	0	the Karnataka government
+1	0	1	0	0	The Landing car park customers
+1	0	0	1	0	the Mitchells family
+1	0	0	0	1	the Monets' family
+1	0	1	0	0	The Record-Argus
+1	0	1	0	0	The Royal Gazette
+1	0	1	0	0	The Seed Company by E.W. Gaze
+1	0	1	0	0	The Spokesman-Review
+1	0	1	0	0	The Sydney Morning Herald
+1	0	1	0	0	The Vindicator
+1	0	1	0	0	The Wall Street Journal
+1	0	1	0	0	The Weeknd
+1	0	1	0	0	TheFaceTag app users
+1	0	0	1	0	Thierry Rignol
+1	0	0	1	0	thisisbubby (Reddit user)
+1	0	1	0	0	Thomas Nordahl
+1	0	0	0	1	Thongbue Wongbandue
+1	0	1	0	0	Thoughts users
+1	0	1	0	0	Threads users
+1	0	0	1	0	Three boys injured in Zürich-Oerlikon knife attack
+1	0	1	0	0	Three unidentified companies accessed by Google Gemini during May 2026 cybersecurity evaluation
+1	0	0	1	0	Three unnamed men in their 20s in Seoul
+1	0	0	1	0	Tigrinya-speaking Facebook users
+1	0	1	0	0	TikTok content creators of marginalized groups
+1	0	1	0	0	TikTok male teenager users
+1	0	1	0	0	TikTok male users
+1	0	1	0	0	TikTok new users
+1	0	1	0	0	TikTok teenage users
+1	0	1	0	0	TikTok users under 18 years old
+1	0	0	1	0	Tillman Mitchell
+1	0	1	0	0	Tim Boyle
+1	0	0	1	0	Tim Cook
+1	0	1	0	0	Tim Hanssen
+1	0	0	1	0	Tim Walz
+1	0	0	1	0	Times of Malta
+1	0	0	1	0	Tinder
+1	0	1	0	0	Tinder users over 30 years old
+1	0	0	1	0	Tira, Israel, police station personnel
+1	0	0	1	0	Tiru Chabba
+1	0	0	1	0	Tiru Chabba's family
+1	0	1	0	0	Tom Cruise
+1	0	0	1	0	Tom Hanks
+1	0	1	0	0	Tom Withers III
+1	0	1	0	0	Top Fight
+1	0	1	0	0	Toronto citizens
+1	0	0	1	0	Toss Chirathivat
+1	0	1	0	0	Tourists seeking Weldborough Hot Springs
+1	0	1	0	0	Town of Gray Maine officials
+1	0	0	1	0	Toyota Prius passengers
+1	0	1	0	0	Tracy Gartenmann
+1	0	1	0	0	Train crew
+1	0	1	0	0	Trans women
+1	0	1	0	0	transgender communities
+1	0	1	0	0	transgender travelers
+1	0	1	0	0	transgender Uber drivers
+1	0	1	0	0	Transgender YouTubers
+1	0	1	0	0	Transit systems
+1	0	1	0	0	Transport for London
+1	0	0	1	0	Trevis Williams
+1	0	0	1	0	Trevor Manuel
+1	0	0	1	0	Trisha Yearwood
+1	0	1	0	0	Troy Police Department
+1	0	1	0	0	Troy residents
+1	0	1	0	0	truck drivers
+1	0	0	1	0	Truck drivers using Motive AI dashcams
+1	0	0	1	0	Tumbler Ridge Secondary School community
+1	0	1	0	0	Tumblr content creators
+1	0	1	0	0	Tumblr users
+1	0	0	1	0	Tun Tengku Maimun Tuan Mat
+1	0	0	1	0	Tupac Shakur
+1	0	1	0	0	Turing Robot
+1	0	0	1	0	Turkic Muslim ethnic groups
+1	0	1	0	0	Turkish educational institutions
+1	0	1	0	0	Turkish YKS exam takers
+1	0	1	0	0	TuSimple
+1	0	0	1	0	TVM
+1	0	1	0	0	Twitch content creators
+1	0	1	0	0	Twitter left-leaning news organizations
+1	0	1	0	0	Twitter left-leaning politicians
+1	0	1	0	0	Twitter left-leaning users
+1	0	1	0	0	Twitter non-male users
+1	0	1	0	0	Twitter non-white users
+1	0	1	0	0	Twitter users of small language groups
+1	0	1	0	0	Twitter users participating in COVID-19 discussions
+1	0	1	0	0	Two 19-year-old men detained in Cypress, Texas
+1	0	0	1	0	Two unnamed companies that purchased fraudulent FTX debt claims
+1	0	1	0	0	Two unnamed Stanford University students whose appearances were altered
+1	0	0	1	0	U.S. citizens
+1	0	0	1	0	U.S. Court of Appeals for the Sixth Circuit
+1	0	0	1	0	U.S. taxpayers
+1	0	0	1	0	U.S. voters
+1	0	1	0	0	U.S.-Nigeria relations
+1	0	1	0	0	Uber drivers in India
+1	0	0	1	0	Uber Eats Black delivery drivers
+1	0	1	0	0	UBS
+1	0	0	1	0	Udi Levi
+1	0	1	0	0	UDR tenants in San Diego
+1	0	1	0	0	Uhuru Kenyatta
+1	0	1	0	0	UK Defence Journal
+1	0	1	0	0	UK drivers
+1	0	0	1	0	UK ETS past test takers
+1	0	0	1	0	UK ETS test takers
+1	0	0	1	0	UK general public
+1	0	0	1	0	UK Home Office
+1	0	0	1	0	UK housing benefit claimants
+1	0	1	0	0	UK immigrant newlyweds
+1	0	1	0	0	UK Labour Party
+1	0	1	0	0	UK public
+1	0	0	0	1	UK Royal Air Force
+1	0	1	0	0	UK visa applicants from some countries
+1	0	1	0	0	Ukraine-France relations
+1	0	0	1	0	Ukrainian general public
+1	0	0	1	0	Ukrainian government ministries
+1	0	0	1	0	Ukrainian government officials
+1	0	0	1	0	Ukrainian public
+1	0	1	0	0	Ukrainian refugees
+1	0	1	0	0	Ula Kalsara Qadria High Madrasa
+1	0	1	0	0	Ula Kalsara Qadria High Madrasa students
+1	0	1	0	0	Ula Kalsara Qadria High Madrasa students' families
+1	0	0	0	1	Umesh Ramesh Dhake
+1	0	1	0	0	Undercover law enforcement officers
+1	0	0	1	0	underprivileged pupils
+1	0	1	0	0	Underrepresented genders
+1	0	1	0	0	underrepresented groups in training data
+1	0	0	1	0	unemployed Michigan residents falsely accused of fraud
+1	0	1	0	0	Unidentified boy in Xinjiang
+1	0	0	1	0	Unidentified person whose personal information was accessed by Claude Opus 4.6
+1	0	0	1	0	Unidentified third party compromised by Claude Opus 4.6 during Anthropic cybersecurity evaluation
+1	0	0	0	1	Unidentified victim
+1	0	1	0	0	United Party for National Development (UPND)
+1	0	1	0	0	United States Army
+1	0	1	0	0	United States Bankruptcy Court for the Southern District of New York
+1	0	1	0	0	United States Court of Appeals for the Fifth Circuit
+1	0	1	0	0	United States Court of Appeals for the Ninth Circuit
+1	0	0	1	0	United States Court of Appeals for the Sixth Circuit
+1	0	1	0	0	United States Court of Appeals for the Tenth Circuit
+1	0	0	1	0	United States critical infrastructure
+1	0	1	0	0	United States Department of Education
+1	0	1	0	0	United States Department of Education Office for Civil Rights
+1	0	1	0	0	United States Department of Health and Human Services
+1	0	1	0	0	United States Department of Homeland Security
+1	0	0	1	0	United States District Court for the District of Kansas
+1	0	1	0	0	United States District Court for the District of New Jersey
+1	0	1	0	0	United States District Court for the Southern District of Mississippi
+1	0	1	0	0	United States District Court for the Southern District of New York
+1	0	0	1	0	United States federal government officials
+1	0	1	0	0	United States military
+1	0	1	0	0	United States Navy Fifth Fleet
+1	0	0	1	0	United States Postal Service
+1	0	0	1	0	United States state government officials
+1	0	1	0	0	United States-Armenia relations
+1	0	1	0	0	United States-Armenia technology cooperation stakeholders
+1	0	1	0	0	United States-Kenya relations
+1	0	1	0	0	United States-Sudan relations
+1	0	1	0	0	Universitetet i Sørøst-Norge
+1	0	1	0	0	Universities relying on exam scores
+1	0	1	0	0	University faculty
+1	0	1	0	0	University hiring committees
+1	0	1	0	0	University job candidates
+1	0	1	0	0	University of Illinois Urbana-Champaign students
+1	0	0	1	0	University of Pittsburgh Police Department
+1	0	0	1	0	University of South Florida community
+1	0	1	0	0	University of South-Eastern Norway
+1	0	1	0	0	University of Texas at Austin PhD applicants of marginalized groups
+1	0	1	0	0	University of Toronto students
+1	0	0	1	0	Unknown Worlds Entertainment
+1	0	0	1	0	Unnamed 11-year-old Belgian Tervuren
+1	0	0	1	0	Unnamed 13-year-old student from Fairview, Tennessee
+1	0	0	1	0	Unnamed 15-year-old student at Deltona High School
+1	0	1	0	0	unnamed 22-year-old male driver
+1	0	0	1	0	Unnamed 56-year-old man from Denmark
+1	0	0	1	0	Unnamed 57-year-old woman in Bengaluru targeted by scammers impersonating Sadhguru
+1	0	0	1	0	Unnamed 60-year-old male patient with bromism
+1	0	0	1	0	Unnamed 80-year-old U.S. woman
+1	0	0	1	0	Unnamed acquaintance of Mai Fujimoto
+1	0	1	0	0	Unnamed Airbnb guest
+1	0	0	1	0	Unnamed American university presidents
+1	0	1	0	0	Unnamed AOS 47 teacher
+1	0	1	0	0	Unnamed Arizona State University employee
+1	0	1	0	0	Unnamed Aurora Colorado residents
+1	0	0	1	0	unnamed Australian telecommunications company
+1	0	1	0	0	Unnamed Boulder County Colorado resident
+1	0	1	0	0	Unnamed boyfriend of Lee Nygaard's former girlfriend
+1	0	0	1	0	Unnamed British police officer
+1	0	1	0	0	Unnamed Broward College student
+1	0	1	0	0	Unnamed child
+1	0	1	0	0	Unnamed clients represented by unnamed Norwegian lawyer
+1	0	0	1	0	Unnamed daughter of Sharon Brightwell
+1	0	0	1	0	Unnamed director of Starmangalsutra
+1	0	1	0	0	Unnamed elementary school student
+1	0	0	0	1	Unnamed employee of South Gyeongsang province produce distribution center
+1	0	0	1	0	Unnamed employee of Starmangalsutra
+1	0	1	0	0	Unnamed employee of the Cherokee County Sheriff's Office in Georgia
+1	0	0	1	0	Unnamed ex-girlfriend of 21-year-old male suspect from Delhi
+1	0	1	0	0	Unnamed family of child
+1	0	0	0	1	Unnamed family of Montana child
+1	0	0	1	0	Unnamed female students at Westfield High School
+1	0	0	1	0	Unnamed female students in Valencia
+1	0	1	0	0	Unnamed Ferrari executive
+1	0	0	1	0	Unnamed finance employee
+1	0	0	1	0	Unnamed financial payment platform
+1	0	1	0	0	Unnamed Fullerton police officer
+1	0	0	1	0	Unnamed Guelph, Ontario woman
+1	0	0	1	0	Unnamed Hong Kong-based branch manager of unnamed Japanese firm
+1	0	1	0	0	Unnamed hunter in Idaho
+1	0	1	0	0	Unnamed Japanese company
+1	0	0	1	0	Unnamed Japanese firm
+1	0	0	1	0	Unnamed kidney transplant patient in Hyderabad
+1	0	0	0	1	Unnamed Laredo, Texas, teenager
+1	0	0	1	0	Unnamed Malaysian minor in sextortion attempt
+1	0	0	1	0	Unnamed man who lost $450,000
+1	0	1	0	0	Unnamed Manchester litigant
+1	0	0	1	0	Unnamed Manuel Belgrano female students
+1	0	0	1	0	Unnamed Marana High School student
+1	0	0	1	0	Unnamed Marana High School student's family
+1	0	0	1	0	Unnamed middle school students
+1	0	0	1	0	Unnamed middle school students in Pennsylvania
+1	0	0	0	1	Unnamed Montana child
+1	0	0	1	0	Unnamed mother of Reddit user Sharp_Ad_8771
+1	0	1	0	0	Unnamed owner of tow truck
+1	0	0	1	0	unnamed Palestinian Facebook user
+1	0	0	0	1	unnamed passenger
+1	0	0	1	0	Unnamed patient with diabetes in Hyderabad
+1	0	1	0	0	unnamed property owner
+1	0	0	1	0	Unnamed resident from Markham, Ontario
+1	0	0	1	0	Unnamed resident from Prince Edward Island
+1	0	0	1	0	Unnamed Royal Canadian Air Force recruiter
+1	0	0	1	0	Unnamed Servicio Departamental de Salud (SEDES) Potosí official
+1	0	0	1	0	Unnamed spouse of George Hendricks
+1	0	0	1	0	Unnamed student
+1	0	0	0	1	Unnamed student in Greater Noida
+1	0	0	1	0	Unnamed students at Mountain View Middle School
+1	0	0	1	0	Unnamed students at Western Dubuque Community School District
+1	0	0	1	0	Unnamed students from Johor
+1	0	0	1	0	Unnamed students from Pensacola
+1	0	0	1	0	Unnamed Sydney high school students
+1	0	1	0	0	unnamed Tesla owner
+1	0	0	1	0	Unnamed TikTok influencer
+1	0	0	1	0	unnamed UK-based energy firm's CEO
+1	0	1	0	0	Unnamed venture capital investors
+1	0	0	1	0	Unnamed victim in Ards and North Down, Northern Ireland
+1	0	0	1	0	Unnamed victim of Jason Momoa deepfake scam
+1	0	0	1	0	Unnamed victims in Almendralejo
+1	0	0	1	0	Unnamed victims in Palma de Mallorca
+1	0	0	1	0	Unnamed victims of alleged Haydee Ortiz extortion and stalking scheme
+1	0	1	0	0	Unnamed Waymo passenger trapped in trunk
+1	0	0	1	0	Unnamed Web3 employee
+1	0	0	1	0	Unnamed woman allegedly tracked by Chris Ashley Rozar
+1	0	1	0	0	Unnamed woman detained by United States Immigration and Customs Enforcement
+1	0	1	0	0	Unnamed woman from Bhutan living in New Zealand
+1	0	1	0	0	Unnamed woman injured in Huntington Park fight near Knightscope robot
+1	0	0	1	0	Unnamed woman who lost $500,000
+1	0	0	1	0	Up to 60 unnamed students at Gladstone Park Secondary College
+1	0	0	1	0	Urban VPN Proxy users
+1	0	1	0	0	Uruguayan electorate
+1	0	0	0	1	US Air Force
+1	0	0	1	0	US citizenship applicants
+1	0	0	1	0	US immigrants
+1	0	0	1	0	US immigration applicants
+1	0	0	1	0	US naturalized citizens
+1	0	0	0	1	US Navy
+1	0	1	0	0	USC Information Sciences Institute
+1	0	0	1	0	Users downstream of software contaminated by hallucinated packages
+1	0	0	1	0	Users of fraudulent AI nudification sites
+1	0	0	1	0	Users of llama.cpp servers
+1	0	1	0	0	Users of online booking systems
+1	0	1	0	0	Users of Operator
+1	0	0	1	0	Users of production portal disrupted during Gemini 3.5 coding-agent incident
+1	0	0	1	0	Users targeted by phishing attacks
+1	0	0	1	0	Users whose devices were potentially compromised via remote access trojans (RATs)
+1	0	1	0	0	Users whose speech is misinterpreted by Whisper
+1	0	1	0	0	Usha Vance
+1	0	1	0	0	Ustaz Ujang Bustomi
+1	0	0	1	0	UTE
+1	0	0	1	0	Uyghurs
+1	0	0	1	0	VA clinical and research staff
+1	0	0	1	0	VA contractors
+1	0	0	0	1	Vähäjärvi School community
+1	0	0	0	1	Vähäjärvi School pupils
+1	0	1	0	0	Vanderbilt University
+1	0	1	0	0	Vanderbilt University students
+1	0	1	0	0	Varied
+1	0	0	1	0	Various organizations
+1	0	0	1	0	Various people
+1	0	1	0	0	Vedal
+1	0	1	0	0	vehicle repair shops
+1	0	1	0	0	Venezuelan people
+1	0	0	1	0	Venus Hossein-Nejad
+1	0	1	0	0	Veriff
+1	0	0	1	0	Verso
+1	0	1	0	0	Vessel operators
+1	0	0	1	0	Veterans receiving care through the VA
+1	0	1	0	0	Vetëvendosje
+1	0	0	1	0	Victim four in Tehrangi Chapman investigation
+1	0	0	1	0	Victim three in Tehrangi Chapman investigation
+1	0	0	1	0	victims in Paris attacks
+1	0	1	0	0	Victims of AkiraBot
+1	0	0	1	0	Victims of Brandon Tyler
+1	0	0	1	0	Victims of catfishing
+1	0	1	0	0	Victims of crimes documented on social media
+1	0	0	1	0	Victims of deepfake terrorism content
+1	0	0	1	0	Victims of doxxing
+1	0	0	0	1	Victims of exploitation
+1	0	1	0	0	Victims of extortion
+1	0	0	1	0	Victims of fake kidnapping scammers
+1	0	0	1	0	Victims of FTX's collapse
+1	0	0	1	0	Victims of gender violence
+1	0	0	1	0	Victims of gender violence in Spain
+1	0	1	0	0	Victims of interstate threats
+1	0	0	1	0	Victims of malware attacks
+1	0	0	1	0	Victims of phishing attacks
+1	0	1	0	0	Victims of romance scams in Brazil
+1	0	0	1	0	Victims of romance scams in Malaysia
+1	0	0	1	0	Victims of romance scams in Singapore
+1	0	0	1	0	Victims of romance scams in Taiwan
+1	0	0	1	0	Victims of romance scams in the United Kingdom
+1	0	1	0	0	Victims of school shootings
+1	0	0	0	1	Victims of the Palisades Fire
+1	0	0	1	0	Victims of the voice cloning fraud ring in Attica, Greece
+1	0	1	0	0	Victims whose images were manipulated
+1	0	0	1	0	Victor Heiar's estranged wife
+1	0	1	0	0	Victor Hernandez
+1	0	0	1	0	Victoria Lloyd
+1	0	1	0	0	Video game players
+1	0	1	0	0	Vidhay Reddy
+1	0	1	0	0	Vietnam Ministry of Education and Training
+1	0	0	1	0	Vietnamese Facebook users
+1	0	0	1	0	Viewers of True Crime Case Files YouTube channel
+1	0	1	0	0	Vikki Goodwin
+1	0	1	0	0	Virginia Black offenders
+1	0	1	0	0	Virginia convicted felons
+1	0	1	0	0	Virginia young offenders
+1	0	1	0	0	Vision Jet owner
+1	0	1	0	0	Visitors to Jinan Art Museum
+1	0	1	0	0	Visually impaired people
+1	0	0	0	1	Vivek Kumar
+1	0	0	1	0	Vladimir Dobričanin
+1	0	1	0	0	Voiceover artists
+1	0	0	1	0	Volkswagen drivers
+1	0	1	0	0	Volunteer firefighters in Manila
+1	0	1	0	0	Volvo
+1	0	1	0	0	Voters in Germany
+1	0	0	1	0	Voters in Hungary
+1	0	0	1	0	Voters in New York City Council District 29
+1	0	0	1	0	Voters in Northern Ireland
+1	0	0	1	0	Voters in Pakistan
+1	0	1	0	0	Voters in Tennessee
+1	0	1	0	0	Voters in Thailand
+1	0	0	1	0	Voters of Argentina
+1	0	0	1	0	Voters of Buenos Aires
+1	0	0	1	0	Vulnerable communities
+1	0	0	1	0	Vulnerable people in Latin American countries
+1	0	0	1	0	Vytautas Kasiulevičius
+1	0	1	0	0	Walmart customers
+1	0	1	0	0	Walmart employees
+1	0	0	0	1	Walter Huang
+1	0	0	0	1	Walter Huang's family
+1	0	1	0	0	Warehouse workers
+1	0	1	0	0	Wartime information ecosystem
+1	0	0	1	0	Washington State Patrol employees
+1	0	1	0	0	Watercraft
+1	0	1	0	0	Waverley College (Sydney, Australia) students
+1	0	1	0	0	Waverley College (Sydney, Australia) teachers
+1	0	0	1	0	Wayne Luxon
+1	0	1	0	0	WCPO Cincinnati
+1	0	1	0	0	web accessibility vendors' customers
+1	0	0	1	0	Web3 professionals
+1	0	1	0	0	Website owners
+1	0	0	1	0	WeChat Pay users
+1	0	1	0	0	WeChat users
+1	0	1	0	0	Weibo
+1	0	1	0	0	Weldborough businesses
+1	0	1	0	0	Weldborough Hotel
+1	0	1	0	0	Wesley Skelton
+1	0	1	0	0	Westbrook Police Department
+1	0	0	1	0	Westchester New York families
+1	0	1	0	0	Western Australia Department of Justice
+1	0	1	0	0	Western Australia Department of Justice senior staff members
+1	0	0	1	0	Western companies
+1	0	1	0	0	Western democracies
+1	0	0	1	0	Western social media communities
+1	0	0	1	0	Western Standard
+1	0	1	0	0	Western support for Ukraine
+1	0	1	0	0	Wheatland Union High School (California)
+1	0	1	0	0	Whoopi Goldberg
+1	0	0	1	0	WHYY
+1	0	0	1	0	Widows
+1	0	1	0	0	Wife of Nick Davidov
+1	0	0	1	0	Wikidata Query Service users
+1	0	1	0	0	Wikipedia editors
+1	0	1	0	0	Wikipedia users
+1	0	0	1	0	Wildfire evacuees
+1	0	1	0	0	Wildlife authorities in Bangladesh
+1	0	0	1	0	Will Stancil
+1	0	1	0	0	William Cranford
+1	0	1	0	0	William Lunsford
+1	0	1	0	0	William Ruto
+1	0	0	0	1	William Varner
+1	0	0	1	0	Windows 11 users
+1	0	0	1	0	Windows Recall users
+1	0	1	0	0	WiseTech Global
+1	0	1	0	0	Wisława Szymborska
+1	0	1	0	0	Wix sites
+1	0	1	0	0	wlkp24.info
+1	0	1	0	0	WNY Gardeners
+1	0	0	1	0	Wolf Blitzer
+1	0	0	1	0	Woman and romantic partners tracked by Robert Jay Josett
+1	0	1	0	0	Women applying to Amazon
+1	0	0	1	0	Women employees of CDU-Fraktion im Niedersächsischen Landtag
+1	0	0	1	0	Women employees of the CDU Parliamentary Group in the Lower Saxony State Parliament
+1	0	1	0	0	women having unexpected or crisis pregnancies
+1	0	0	1	0	Women in Ohio
+1	0	1	0	0	Women of Sex Tech
+1	0	1	0	0	Women of Sex Tech conference attendants
+1	0	1	0	0	Women of Sex Tech conference organizers
+1	0	1	0	0	Women of Ukraine
+1	0	1	0	0	Women seeking abortion services
+1	0	1	0	0	Women seeking menopause advice
+1	0	0	1	0	Woods Cross residents
+1	0	1	0	0	Woody Allen
+1	0	0	1	0	Woody Harrelson
+1	0	1	0	0	Woolworths customers
+1	0	1	0	0	Workers displaced by automation
+1	0	0	1	0	Workers subjected to workplace surveillance
+1	0	1	0	0	WPP
+1	0	1	0	0	WPP employees
+1	0	0	1	0	WTVF
+1	0	1	0	0	Wu (Chuzhou farmer)
+1	0	1	0	0	Wyoming Game and Fish Department
+1	0	1	0	0	Wyoming officials
+1	0	0	1	0	xAI users
+1	0	1	0	0	Xi Jinping
+1	0	0	0	1	Xiaomi Corporation
+1	0	1	0	0	Xide County in Sichuan residents
+1	0	0	1	0	Xiomara Castro
+1	0	1	0	0	XPeng driver
+1	0	1	0	0	XPeng Motors customers
+1	0	1	0	0	Xsolla employees
+1	0	1	0	0	Yahoo! Mail users
+1	0	1	0	0	Yahoo! News
+1	0	1	0	0	Yakima County Sheriff’s Office
+1	0	0	1	0	Yale Law School
+1	0	0	1	0	Yale University
+1	0	1	0	0	Yamandú Orsi
+1	0	1	0	0	Yandex Users
+1	0	1	0	0	Yanis Varoufakis
+1	0	1	0	0	Yi Xia
+1	0	1	0	0	Yonsei University
+1	0	0	1	0	Yoon Suk-yeol
+1	0	0	0	1	Yoshihiro Umeda
+1	0	1	0	0	You You Xue
+1	0	1	0	0	young men having credit scores
+1	0	1	0	0	young TikTok users
+1	0	0	1	0	Your CBD Store
+1	0	0	1	0	YouTube
+1	0	0	1	0	YouTube account holders
+1	0	1	0	0	YouTube chess content creators
+1	0	1	0	0	YouTube climate-skeptic users
+1	0	1	0	0	YouTube male users
+1	0	1	0	0	YouTube users skeptical of US election results
+1	0	1	0	0	YouTube young male users
+1	0	1	0	0	YouTube young users
+1	0	1	0	0	YouTube's platform
+1	0	1	0	0	YouTubers
+1	0	1	0	0	Yunnan general public
+1	0	1	0	0	Zach Latta
+1	0	1	0	0	Zachariah Crabill
+1	0	1	0	0	Zachariah Crabill's client
+1	0	1	0	0	Zack Giacomelli
+1	0	0	1	0	Zadie Smith
+1	0	1	0	0	Zakir Hasanov
+1	0	0	1	0	Zamil Limon
+1	0	0	0	1	Zane Shamblin
+1	0	1	0	0	ZCode users
+1	0	1	0	0	Zelda Williams
+1	0	1	0	0	Zhihu employees
+1	0	0	1	0	Zillow
+1	0	0	1	0	Zillow Offers staff
+1	0	1	0	0	Zohran Mamdani
+1	0	0	1	0	Zoom
+1	0	1	0	0	Zoran Šprajc
+1	0	0	1	0	Zyon Lewis
