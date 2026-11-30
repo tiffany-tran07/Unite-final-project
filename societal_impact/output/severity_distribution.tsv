@@ -531,7 +531,9 @@ Total	Low	Medium	High	Critical	Affected Party
 1	0	0	1	0	'@Pokimane
 1	0	0	1	0	'@QTCinderella
 1	0	0	1	0	'@Sweet Anita
-1	0	1	0	0	"Leon" (pseudonymous Australian fraud analyst)
+1	0	1	0	0	"""Leon"" (pseudonymous Australian fraud analyst)"
+1	0	0	1	0	"Giuseppe ""Beppe"" Caccia"
+1	0	0	1	0	"Northeast Ohio man ""Ray"""
 1	0	1	0	0	15.ai
 1	0	1	0	0	15.ai users
 1	0	0	1	0	163 victims of Poipet-based scam gang
@@ -1687,7 +1689,6 @@ Total	Low	Medium	High	Critical	Affected Party
 1	0	0	1	0	Gisele Bündchen
 1	0	1	0	0	GitHub
 1	0	1	0	0	GitHub repositories
-1	0	0	1	0	Giuseppe "Beppe" Caccia
 1	0	1	0	0	Gizmodo journalists
 1	0	0	1	0	Gladstone Park Secondary College
 1	0	0	1	0	Gladstone Park Secondary College students
@@ -2570,7 +2571,6 @@ Total	Low	Medium	High	Critical	Affected Party
 1	0	0	1	0	Nonprofit organizations
 1	0	0	1	0	Norman Swan
 1	0	0	1	0	Northbound Processing
-1	0	0	1	0	Northeast Ohio man "Ray"
 1	0	1	0	0	Northeastern University
 1	0	1	0	0	Northeastern University students
 1	0	1	0	0	Northgate House
