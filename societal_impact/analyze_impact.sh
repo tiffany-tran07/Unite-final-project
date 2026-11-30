@@ -129,7 +129,11 @@ awk -v total="$TOTAL" '
     count = $1
     $1 = ""
     sub(/^ +/, "")
-
+    
+    if ($0 ~ /"/) {
+       gsub(/"/, "\"\"", $0)
+       $0 = "\"" $0 "\""
+    }
     printf "%d\t%.2f%%\t%s\n", count, count/total*100, $0
 }' >> "$RESULTS"
 
@@ -148,13 +152,18 @@ awk -F'\t' '
 }
 END {
     for (party in total) {
+	name = party
+   	 if (name ~ /"/) {
+        	gsub(/"/, "\"\"", name)
+       		name = "\"" name "\""
+          }
         printf "%d\t%d\t%d\t%d\t%d\t%s\n",
             total[party],
             severity[party, "LOW"],
             severity[party, "MEDIUM"],
             severity[party, "HIGH"],
             severity[party, "CRITICAL"],
-            party
+            name
     }
 }' "$FILTERED" | sort -t "$(printf '\t')" -k1,1nr -k6 >> "$SEVERITY"
 
