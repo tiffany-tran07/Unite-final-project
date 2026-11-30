@@ -1,0 +1,19 @@
+AI incident category analysis
+Started: 2026-11-30T07:29:13Z
+
+Input file: /mnt/d/CS131/final prj/Unite-final-project/cleaned.csv
+Output folder: /mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables
+
+Total incident records: 1901
+Rows missing category or severity: 0
+
+Generated output files:
+/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/incidents_category_severity.csv
+/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/incidents_by_category.csv
+/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/severity_by_category.csv
+/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/high_critical_by_category.csv
+/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/summary.txt
+/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/category_summary.csv
+
+Run completed successfully.
+Log file: /mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/logs/ai_category_analysis.log
