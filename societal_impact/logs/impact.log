@@ -1,14 +1,14 @@
-Analysis started: Sun Nov 29 16:55:49 PST 2026
-Input file: ../cleaned.csv
+Analysis started: Tue Dec  1 21:15:37 PST 2026
+Input file: cleaned.csv
 Input validation passed.
 CSV extraction successful.
-Total incident records:     1901
+Total incident records:     1900
 Affected parties extracted.
-Abstract concept entries excluded: 895
+Abstract concept entries excluded: 894
 Affected-party frequency analysis completed.
 Severity distribution analysis completed.
 Severity validation passed.
 Incidents with missing affected parties: 116
 Analysis completed successfully.
-Analysis finished: Sun Nov 29 16:55:50 PST 2026
+Analysis finished: Tue Dec  1 21:15:37 PST 2026
 Intermediate files removed.

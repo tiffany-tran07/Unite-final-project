@@ -48,7 +48,7 @@ investigation
     recordType: 0 variant groups
   Suspicious values (review flags, not automatic exclusions):
     Text thresholds: title <10 or >300 characters; summary <30 or >5000.
-    Future dates compared with UTC: 2026-12-02T04:44:54.000Z
+    Future dates compared with UTC: 2026-12-02T05:13:31.000Z
     published after ingested: 3
       record 1324, datePublished: 2026-09-21T13:00:00.000Z > 2026-09-15T06:00:08.222Z
     occurred after published: 45

@@ -109,8 +109,8 @@ if [[ "$incident_count" -eq 0 ]]; then
 fi
 
 # Check the expected number of incidents
-if [[ "$incident_count" -ne 1901 ]]; then
-    printf 'WARNING: Expected 1901 incidents, but found %s.\n' "$incident_count"
+if [[ "$incident_count" -ne 1900 ]]; then
+    printf 'WARNING: Expected 1900 incidents, but found %s.\n' "$incident_count"
 fi
 
 # Check for missing category or severity values

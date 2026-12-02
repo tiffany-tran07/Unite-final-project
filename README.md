@@ -1,7 +1,9 @@
 # Unite-final-project
 Final project for CS 131
 
-Run with Bash and standard AWK (no Python or dependencies):
+See **README.txt** for complete setup, dependencies, execution order, and directory contents. Run the complete workflow with `./run.sh` after setup; its transcript is saved to `logs/run.log`.
+
+Run cleaning only with Bash and standard AWK (no Python or dependencies):
 
 ```bash
 bash analyze.sh incidents.csv

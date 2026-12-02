@@ -1,6 +1,6 @@
 category,total_incidents,critical,high,medium,low,high_or_critical,share_pct
 DEEPFAKE,632,10,351,267,4,361,57.1
-LLM,509,17,144,333,15,161,31.6
+LLM,508,17,144,332,15,161,31.7
 BIAS,243,3,66,174,0,69,28.4
 PRIVACY,136,0,77,59,0,77,56.6
 AUTONOMOUS,132,25,25,81,1,50,37.9

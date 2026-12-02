@@ -1,12 +1,12 @@
 AI incident category analysis
-Completed: 2026-11-30T07:29:14Z
+Completed: 2026-12-02T05:15:37Z
 
-Total incident records: 1901
+Total incident records: 1900
 Rows missing category or severity: 0
 
 Generated files:
-/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/incidents_category_severity.csv
-/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/incidents_by_category.csv
-/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/severity_by_category.csv
-/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/high_critical_by_category.csv
-/mnt/d/CS131/final prj/Unite-final-project/ai_category_analysis/tables/category_summary.csv
+/Users/tiffany/Unite-final-project/ai_category_analysis/tables/incidents_category_severity.csv
+/Users/tiffany/Unite-final-project/ai_category_analysis/tables/incidents_by_category.csv
+/Users/tiffany/Unite-final-project/ai_category_analysis/tables/severity_by_category.csv
+/Users/tiffany/Unite-final-project/ai_category_analysis/tables/high_critical_by_category.csv
+/Users/tiffany/Unite-final-project/ai_category_analysis/tables/category_summary.csv

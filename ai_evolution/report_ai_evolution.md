@@ -1,6 +1,6 @@
 # Subquestion 1: How have AI incidents evolved over time?
 
-**Data:** `cleaned.csv` (5,694 records). We analysed only the 1,901 records with `recordType = INCIDENT`. The research, commentary and vulnerability records are not real-world incidents, and most of them were collected in 2026, which would create a false spike in that year. Each incident's year comes from `dateOccurred`. The data ends on 31 Oct 2026, so 2026 is a partial year. All tables are produced by [ai_evolution_analysis.sh](ai_evolution_analysis.sh) (`sh` + `awk`), the significance tests by [ai_evolution_stats.py](ai_evolution_stats.py) (`statsmodels`), and the charts by [ai_evolution_charts.py](ai_evolution_charts.py) (Plotly Express).
+**Data:** `cleaned.csv` (5,691 records). We analysed only the 1,900 records with `recordType = INCIDENT`. The research, commentary and vulnerability records are not real-world incidents, and most of them were collected in 2026, which would create a false spike in that year. Each incident's year comes from `dateOccurred`. The data ends on 31 Oct 2026, so 2026 is a partial year. All tables are produced by [ai_evolution_analysis.sh](ai_evolution_analysis.sh) (`sh` + `awk`), the significance tests by [ai_evolution_stats.py](ai_evolution_stats.py) (`statsmodels`), and the charts by [ai_evolution_charts.py](ai_evolution_charts.py) (Plotly Express).
 
 ---
 
@@ -12,7 +12,7 @@
 
 **Finding**
 
-Reported incidents stayed under 60 per year until 2019. They roughly doubled in 2020, then grew sharply, more than quadrupling from **111 in 2022 to 471 in 2025**. The three largest increases came in consecutive years, **2025 (+154)**, **2024 (+137)** and **2023 (+69)**, which points to sustained acceleration rather than a one-off jump. The largest *percentage* increase was 2020 (+111%), but from a small base (45 → 95).
+Reported incidents stayed under 60 per year until 2019. They roughly doubled in 2020, then grew sharply, more than quadrupling from **111 in 2022 to 470 in 2025**. The three largest increases came in consecutive years, **2025 (+153)**, **2024 (+137)** and **2023 (+69)**, which points to sustained acceleration rather than a one-off jump. The largest *percentage* increase was 2020 (+111%), but from a small base (45 → 95).
 
 The 2026 total (391) looks like a drop, but it covers only ten months. Over the same January–October window, 2026 (391) and 2025 (395) are nearly equal, so growth appears to have **levelled off at about 40 incidents per month**.
 

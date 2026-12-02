@@ -49,10 +49,10 @@ Total	Low	Medium	High	Critical	Affected Party
 14	0	0	11	3	Victims of deepfake child abuse
 14	0	3	11	0	Victims of impersonation scams
 13	0	5	6	2	Adolescents
-13	0	6	7	0	Companies
 13	0	9	2	2	Drivers
 13	0	6	6	1	Educators
 12	0	1	11	0	Celebrities
+12	0	5	7	0	Companies
 12	0	0	12	0	Elderly investors
 11	0	8	3	0	Google users
 11	1	9	1	0	OpenAI
@@ -2365,7 +2365,6 @@ Total	Low	Medium	High	Critical	Affected Party
 1	0	1	0	0	Medicare Statistics Reporting Service
 1	0	0	1	0	Mediterranea Saving Humans
 1	0	1	0	0	Medium-sized business owners
-1	0	1	0	0	MeetingTV
 1	0	0	1	0	Megan Thee Stallion
 1	0	1	0	0	Meghan Markle
 1	0	0	1	0	Mehdi Hijaouy
