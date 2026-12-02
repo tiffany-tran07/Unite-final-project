@@ -1,6 +1,6 @@
 How AI incidents changed over time
-  Incidents: 1901
-  From AI Incident Database: 1874
+  Incidents: 1900
+  From AI Incident Database: 1873
   Data ends: 2026-10 (so 2026 is a partial year)
 
 Incidents per year (year, count, change, % change, partial?):
@@ -14,11 +14,11 @@ Incidents per year (year, count, change, % change, partial?):
 2022,111,31,38.8,no
 2023,180,69,62.2,no
 2024,317,137,76.1,no
-2025,471,154,48.6,no
-2026,391,-80,-17.0,yes
+2025,470,153,48.3,no
+2026,391,-79,-16.8,yes
 
 Biggest increases (full years only):
-2025,471,154,48.6,no
+2025,470,153,48.3,no
 2024,317,137,76.1,no
 2023,180,69,62.2,no
 
@@ -41,7 +41,7 @@ pre-2015,47,20,42.6
 2022,111,30,27.0
 2023,180,74,41.1
 2024,317,160,50.5
-2025,471,256,54.4
+2025,470,256,54.5
 2026,391,153,39.1
 
 Next: .venv/bin/python ai_evolution/ai_evolution_stats.py

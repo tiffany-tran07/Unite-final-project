@@ -1,9 +1,16 @@
 investigation
-  Pre-cleaning count (wc -l, including header): 15936
+  Columns: 23
+  Pre-cleaning physical line count (wc -l, including header): 15936
+  Pre-cleaning empty/whitespace-only physical lines: 2472
+  Pre-cleaning physical data lines with fewer than 23 fields: 10790
+  Pre-cleaning physical data lines with more than 23 fields: 0
+    Header excluded; multiline continuation lines counted separately, not necessarily broken records.
   Parsed CSV data records: 5694; fields: 23
   Record numbers exclude the header and are not physical line numbers.
   Blank physical lines outside records: 0
-  Structurally broken records: 0
+  Records reconstructed from multiple physical lines: 548
+  Original records with unclosed quotes: 0
+  Structurally broken records rejected: 0
   Missing values in structurally readable records (blank / literal null):
     id: 0 / 0
     title: 0 / 0
@@ -34,7 +41,6 @@ investigation
     same content excluding ID: 0
     repeated title candidate: 9
       records 764 and 869: Science notes: “Perhaps this is the moral test of humanity.”
-      records 763 and 872: Multidisciplinary teams seek ways to mitigate existential threats
   Enum inconsistency checks (category, severity, recordType only):
     Case/spacing/punctuation variants are grouped; unknown spellings or abbreviations are flagged, not guessed.
     category: 0 variant groups
@@ -42,51 +48,106 @@ investigation
     recordType: 0 variant groups
   Suspicious values (review flags, not automatic exclusions):
     Text thresholds: title <10 or >300 characters; summary <30 or >5000.
-    Future dates compared with UTC: 2026-11-23T01:07:21.000Z
+    Future dates compared with UTC: 2026-12-02T04:44:54.000Z
     published after ingested: 3
       record 1324, datePublished: 2026-09-21T13:00:00.000Z > 2026-09-15T06:00:08.222Z
-      record 3129, datePublished: 2026-05-19T13:00:00.000Z > 2026-05-06T12:00:11.277Z
     occurred after published: 45
       record 1694, dateOccurred: 2025-09-29T00:00:00.000Z > 2025-07-30T00:00:00.000Z
-      record 4320, dateOccurred: 2016-07-12T00:00:00.000Z > 2016-07-07T00:00:00.000Z
     unusual text length: 127
       record 48, summary: The “two kids in a trenchcoat” trope, in case you haven’t heard of it. Image sources: 1, 2\n\ntl;dr\nI go through 
-      record 49, summary: Context: I created this to share before the start of courses I facilitate to provide a bunch of additional context and f
   Invalid or missing-required values: 7
 cleaning
-  Example: summary: Authors: Oscar Balcells Obeso, Richard Qi, Monte MacDiarmid, Evan Hubinger\nAbstract\n\nRed-teaming  -> Authors: Oscar Balcells Obeso, Richard Qi, Monte MacDiarmid, Evan Hubinger Abstract  Red-teaming by 
-  Example: summary: At the People's AI Assembly, the crowd, spilling onto the balconies, laughed at Mayor Zohran Mamdani -> At the People's AI Assembly, the crowd, spilling onto the balconies, laughed at Mayor Zohran Mamdani
-  Example: summary: The “two kids in a trenchcoat” trope, in case you haven’t heard of it. Image sources: 1, 2\n\n -> The “two kids in a trenchcoat” trope, in case you haven’t heard of it. Image sources: 1, 2  tl
-  Records before / after: 15936 / 5694
-    Before = wc -l including header and continuation lines; after = CSV data records excluding header.
-  Structurally broken records before / after: 0 / 0
+  CSV data records before / after: 5694 / 5691
+    Comparable logical-record counts; the raw wc -l physical-line count is reported above.
+  Records excluded for broken CSV structure: 0
+  Duplicate records excluded (each counted once): 0
+  Reviewed validation-error records excluded: 3
   Fields needing normalization before / after: 640 / 0
-  Invalid or missing-required values before / after: 7 / 7
-  Field corrections logged: 640
-  Per-column checks before / after (blank, null, invalid/missing-required):
-    id: 0,0,0 / 0,0,0
-    title: 0,0,0 / 0,0,0
-    summary: 0,0,0 / 0,0,0
-    dateOccurred: 0,0,0 / 0,0,0
-    datePublished: 79,0,1 / 79,0,1
-    dateIngested: 0,0,0 / 0,0,0
-    sourceUrl: 0,0,0 / 0,0,0
-    sourceName: 0,0,0 / 0,0,0
-    category: 0,0,0 / 0,0,0
-    severity: 0,0,1 / 0,0,1
-    developers: 3908,0,0 / 3908,0,0
-    deployers: 3831,0,0 / 3831,0,0
-    harmedParties: 3909,0,0 / 3909,0,0
-    location: 5693,0,0 / 5693,0,0
-    sector: 5694,0,0 / 5694,0,0
-    tags: 3770,0,0 / 3770,0,0
-    imageUrl: 4870,0,1 / 4870,0,1
-    categoryConfidence: 0,0,1 / 0,0,1
-    severityConfidence: 0,0,1 / 0,0,1
-    classifierModel: 0,0,0 / 0,0,0
-    classifierReason: 125,0,0 / 125,0,0
-    sourceLicense: 1,0,1 / 1,0,1
-    recordType: 1,0,1 / 1,0,1
-  Broken records quarantined in rejected.csv; questionable values retained in cleaned.csv.
+  Invalid or missing-required values before / after: 7 / 0
+  Per-column checks with errors or changed counts (blank, null, invalid/missing-required before / after):
+    datePublished: 79,0,1 / 79,0,0
+    severity: 0,0,1 / 0,0,0
+    developers: 3908,0,0 / 3906,0,0
+    deployers: 3831,0,0 / 3829,0,0
+    harmedParties: 3909,0,0 / 3907,0,0
+    location: 5693,0,0 / 5691,0,0
+    sector: 5694,0,0 / 5691,0,0
+    tags: 3770,0,0 / 3769,0,0
+    imageUrl: 4870,0,1 / 4868,0,0
+    categoryConfidence: 0,0,1 / 0,0,0
+    severityConfidence: 0,0,1 / 0,0,0
+    sourceLicense: 1,0,1 / 0,0,0
+    recordType: 1,0,1 / 0,0,0
+  Distinct records with remaining invalid/missing-required values: 0
+  Distinct records with any review flag (including duplicate/text/date warnings): 184
+  Analysis readiness (retained records; valid format does not establish factual correctness):
+    recordType distribution; do not treat every record as an incident:
+      HAZARD: 50
+      VULNERABILITY: 857
+      INCIDENT: 1900
+      COMMENTARY: 601
+      RESEARCH: 2283
+    Date coverage and observed ranges (all record types):
+      dateOccurred: 5691/5691; 1983-09-26T00:00:00.000Z to 2026-11-03T18:27:53.000Z
+      datePublished: 5612/5691; 2004-05-20T00:00:00.000Z to 2026-11-03T18:27:53.000Z
+      dateIngested: 5691/5691; 2026-03-24T00:28:35.306Z to 2026-11-04T02:42:40.403Z
+    Valid category + severity pairs: 5691/5691
+    INCIDENT-only: valid occurrence date 1900; valid category + severity 1900; all three 1900
+    INCIDENT occurrence-year coverage (not a population-level trend estimate):
+      1983: 1
+      1992: 1
+      1996: 1
+      1998: 1
+      1999: 1
+      2003: 4
+      2006: 1
+      2007: 1
+      2008: 3
+      2009: 2
+      2010: 1
+      2011: 3
+      2012: 8
+      2013: 6
+      2014: 13
+      2015: 24
+      2016: 42
+      2017: 52
+      2018: 46
+      2019: 45
+      2020: 95
+      2021: 80
+      2022: 111
+      2023: 180
+      2024: 317
+      2025: 470
+      2026: 391
+    Available supporting fields (nonempty/non-null and passing existing checks; all records / INCIDENT-only):
+      summary: 5691/5691 (100.00%) / 1900/1900 (100.00%)
+      developers: 1785/5691 (31.37%) / 1785/1900 (93.95%)
+      deployers: 1862/5691 (32.72%) / 1812/1900 (95.37%)
+      harmedParties: 1784/5691 (31.35%) / 1784/1900 (93.89%)
+      location: 0/5691 (0.00%) / 0/1900 (0.00%)
+      sector: 0/5691 (0.00%) / 0/1900 (0.00%)
+      tags: 1922/5691 (33.77%) / 542/1900 (28.53%)
+      categoryConfidence: 5691/5691 (100.00%) / 1900/1900 (100.00%)
+      severityConfidence: 5691/5691 (100.00%) / 1900/1900 (100.00%)
+      classifierModel: 5691/5691 (100.00%) / 1900/1900 (100.00%)
+      classifierReason: 5566/5691 (97.80%) / 1885/1900 (99.21%)
+    No dedicated harm-type column: harmedParties identifies affected parties, not harm categories.
+    category mixes system types with themes such as BIAS/PRIVACY; do not assume a pure system-type taxonomy.
+    sector/location completeness limits industry/geographic comparisons; no labels are inferred here.
+    Recorded counts reflect this collection and reporting coverage, not the true incidence of AI harm.
+    Latest-year counts may cover only part of a year; dateIngested is collection time, not incident time.
+  Broken records, confirmed duplicates, and three reviewed validation-error IDs quarantined in rejected.csv; other questionable values retained.
+  Issue counts (issues.csv; duplicate reference details grouped by flag type):
+    reviewed validation rejection: malformed datePublished year (202): 1
+    reviewed validation rejection: invalid severity MEDUM: 1
+    published after ingested: 3
+    reviewed validation rejection: misaligned fields, invalid confidence values, missing sourceLicense and recordType: 1
+    repeated title candidate: 9
+    occurred after published: 45
+    unusual text length: 127
+    routine normalization: 640
+    Total issue entries: 827 (not distinct records; includes corrections)
   Corrections and review flags: issues.csv (control characters escaped as \n, \r, \t).
   CSV quoting is reserialized; factual accuracy and encoding corruption are not verified.

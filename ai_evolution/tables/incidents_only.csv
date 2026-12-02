@@ -271,7 +271,6 @@ year,month,severity,category,source
 2026,05,MEDIUM,LLM,AI Incident Database
 2026,06,CRITICAL,DEEPFAKE,AI Incident Database
 2026,07,MEDIUM,DEEPFAKE,AI Incident Database
-2025,12,MEDIUM,LLM,AI Incident Database
 2026,06,HIGH,LLM,AI Incident Database
 2026,07,MEDIUM,AUTONOMOUS,AI Incident Database
 2026,05,HIGH,BIAS,AI Incident Database
