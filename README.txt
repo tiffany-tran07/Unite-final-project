@@ -109,7 +109,6 @@ DIRECTORY CONTENTS AND OUTPUTS
     output/affected_parties.tsv: party counts and percentages of all incidents.
     output/severity_distribution.tsv: severity counts for each party.
     logs/impact.log: validation, missing-information and exclusion counts.
-    README.txt: additional instructions for this analysis.
 
   tests/
     test_cleaning.sh: synthetic cases for parsing, validation, normalization,
