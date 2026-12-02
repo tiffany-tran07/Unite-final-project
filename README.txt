@@ -44,11 +44,14 @@ parsing reconstructs 5,694 logical data records with 23 columns.
 
 Cleaning joins embedded newlines, trims selected fields, standardizes enum
 capitalization and list separators, and validates logical field types.
-Three reviewed source records are explicitly quarantined by ID: one has an
-invalid severity, one has misaligned/invalid and missing fields, and one has
-a malformed publication year. The final cleaned dataset has 5,691 records,
-including 1,900 labeled INCIDENT. These are targeted ID-based exclusions,
-not a general rule that deletes every record with a warning.
+After normalization, any record that still fails field validation is
+automatically quarantined, regardless of its ID. Each failed field is logged
+with its reason and rejection action; the original record and all validation
+reasons are preserved in rejected.csv. This excludes three source records:
+one has an invalid severity, one has invalid/missing fields, and one has a
+malformed publication year. The final cleaned dataset has 5,691 records,
+including 1,900 labeled INCIDENT. Chronology and text-length warnings alone
+are not validation failures and do not cause rejection.
 
 Structurally broken records and later exact/content duplicates would also be
 quarantined, but none were found in this source. Chronology, unusual text
@@ -111,12 +114,17 @@ DIRECTORY CONTENTS AND OUTPUTS
   tests/
     test_cleaning.sh: synthetic cases for parsing, validation, normalization,
     duplicate quarantine and idempotence.
-    test_validation_rejections.sh: checks the three reviewed source exclusions,
-    final record/incident totals, rejection reasons and idempotence.
+    test_validation_rejections.sh: checks automatic source-data exclusions,
+    seven failed-field diagnostics, final totals and idempotence.
+    test_workflow.sh: uses a temporary project and synthetic data to check
+    missing input, malformed headers, missing Python dependencies, complete
+    execution from another directory, chart exports, and repeat runs.
 
 CHECKS
   bash tests/test_cleaning.sh
   bash tests/test_validation_rejections.sh
+  PATH="$PWD/.venv/bin:$PATH" bash tests/test_workflow.sh
+The full-workflow test requires the Python packages and Chrome described above.
 Tests use temporary directories and do not replace submitted outputs. The
 source-data integration test can take several minutes.
 

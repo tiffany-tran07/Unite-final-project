@@ -1,7 +1,8 @@
-Workflow started: 2026-12-02T05:13:31Z
+Workflow started: 2026-12-02T05:31:44Z
   CSV data records before / after: 5694 / 5691
   Records excluded for broken CSV structure: 0
   Duplicate records excluded (each counted once): 0
+  Records excluded for validation errors: 3
   Distinct records with remaining invalid/missing-required values: 0
 Saved: cleaned.csv, report.txt, issues.csv, rejected.csv
 How AI incidents changed over time
@@ -57,7 +58,7 @@ Two-proportion z-tests on HIGH+CRITICAL share
       2025     2026            54.5          39.1     470   391 -4.49 7.2e-06                 True
 Saved 4 charts to ai_evolution/
 AI incident category analysis
-Started: 2026-12-02T05:15:36Z
+Started: 2026-12-02T05:33:50Z
 
 Input file: cleaned.csv
 Output folder: /Users/tiffany/Unite-final-project/ai_category_analysis/tables
@@ -86,4 +87,4 @@ Severity validation passed.
 Incidents with missing affected parties: 116
 Analysis completed successfully.
 Intermediate files removed.
-Workflow completed: 2026-12-02T05:15:37Z
+Workflow completed: 2026-12-02T05:33:51Z

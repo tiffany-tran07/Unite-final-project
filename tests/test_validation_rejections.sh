@@ -24,9 +24,13 @@ assert len(cleaned) == 5691
 assert sum(r['recordType'] == 'INCIDENT' for r in cleaned) == 1900
 assert not excluded.intersection(r['id'] for r in cleaned)
 assert {r['id'] for r in rejected} == excluded
-assert all('reviewed validation rejection:' in r['reason'] for r in rejected)
+assert all('validation failure:' in r['reason'] for r in rejected)
+issues = load('issues.csv')
+errors = [r for r in issues if r['action'] == 'rejected validation error']
+assert len(errors) == 7
+assert {r['id'] for r in errors} == excluded
 PY
 cp cleaned.csv once.csv
 bash "$root/analyze.sh" once.csv > /dev/null
 cmp once.csv cleaned.csv
-printf 'Passed: three reviewed validation exclusions, incident count, quarantine reasons, and idempotence.\n'
+printf 'Passed: automatic validation exclusions, seven field diagnostics, incident count, and idempotence.\n'

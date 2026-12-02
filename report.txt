@@ -48,7 +48,7 @@ investigation
     recordType: 0 variant groups
   Suspicious values (review flags, not automatic exclusions):
     Text thresholds: title <10 or >300 characters; summary <30 or >5000.
-    Future dates compared with UTC: 2026-12-02T05:13:31.000Z
+    Future dates compared with UTC: 2026-12-02T05:31:45.000Z
     published after ingested: 3
       record 1324, datePublished: 2026-09-21T13:00:00.000Z > 2026-09-15T06:00:08.222Z
     occurred after published: 45
@@ -61,7 +61,7 @@ cleaning
     Comparable logical-record counts; the raw wc -l physical-line count is reported above.
   Records excluded for broken CSV structure: 0
   Duplicate records excluded (each counted once): 0
-  Reviewed validation-error records excluded: 3
+  Records excluded for validation errors: 3
   Fields needing normalization before / after: 640 / 0
   Invalid or missing-required values before / after: 7 / 0
   Per-column checks with errors or changed counts (blank, null, invalid/missing-required before / after):
@@ -138,16 +138,18 @@ cleaning
     sector/location completeness limits industry/geographic comparisons; no labels are inferred here.
     Recorded counts reflect this collection and reporting coverage, not the true incidence of AI harm.
     Latest-year counts may cover only part of a year; dateIngested is collection time, not incident time.
-  Broken records, confirmed duplicates, and three reviewed validation-error IDs quarantined in rejected.csv; other questionable values retained.
+  Broken records, confirmed duplicates, and records failing validation after normalization quarantined in rejected.csv; chronology/text warnings retained.
   Issue counts (issues.csv; duplicate reference details grouped by flag type):
-    reviewed validation rejection: malformed datePublished year (202): 1
-    reviewed validation rejection: invalid severity MEDUM: 1
+    invalid timestamp or impossible calendar date: 1
+    confidence must be numeric and between 0 and 1: 2
+    invalid HTTP or HTTPS URL: 1
     published after ingested: 3
-    reviewed validation rejection: misaligned fields, invalid confidence values, missing sourceLicense and recordType: 1
+    unrecognized categorical value: 1
     repeated title candidate: 9
+    missing required value: 2
     occurred after published: 45
     unusual text length: 127
     routine normalization: 640
-    Total issue entries: 827 (not distinct records; includes corrections)
+    Total issue entries: 831 (not distinct records; includes corrections)
   Corrections and review flags: issues.csv (control characters escaped as \n, \r, \t).
   CSV quoting is reserialized; factual accuracy and encoding corruption are not verified.

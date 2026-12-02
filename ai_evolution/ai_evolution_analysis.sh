@@ -7,7 +7,9 @@
 # Run it from the main project folder (where cleaned.csv is):
 #   sh ai_evolution/ai_evolution_analysis.sh
 
+set -eu
 input_file=cleaned.csv
+[ -r "$input_file" ] && [ -s "$input_file" ] || { echo "ERROR: cleaned.csv is missing, unreadable or empty." >&2; exit 1; }
 output_folder=ai_evolution/tables
 mkdir -p $output_folder
 
@@ -36,6 +38,7 @@ NR > 1 && NF == 23 && $23 == "INCIDENT\"" {
 # find the newest year and month in the data (2026 and 10 = October)
 # 2026 isnt over yet in the data so we need to know where it stops
 latest_year=$(tail -n +2 $output_folder/incidents_only.csv | cut -d, -f1 | sort | tail -1)
+[ -n "$latest_year" ] || { echo "ERROR: No INCIDENT records found." >&2; exit 1; }
 latest_month=$(grep "^$latest_year," $output_folder/incidents_only.csv | cut -d, -f2 | sort | tail -1)
 
 # ===========================================================================
@@ -86,7 +89,7 @@ END {
             percent = ""
         } else {
             change = incidents - previous
-            percent = sprintf("%.1f", 100 * change / previous)
+            percent = previous > 0 ? sprintf("%.1f", 100 * change / previous) : ""
         }
         print year "," incidents "," change "," percent
         previous = incidents
@@ -116,6 +119,7 @@ END {
 
     for (i = 1; i <= number_of_years; i++) {
         year = year_list[i]
+        if (!total[year]) continue
         for (s = 1; s <= 4; s++) {
             severity = severity_list[s]
             n = count[year "," severity] + 0
@@ -134,8 +138,8 @@ NR > 1 {
 }
 END {
     print "year,incidents,high_or_critical,share_pct"
-    printf "pre-2015,%d,%d,%.1f\n", total["pre-2015"], serious["pre-2015"], 100 * serious["pre-2015"] / total["pre-2015"]
-    for (year = 2015; year <= latest_year; year++)
+    if (total["pre-2015"]) printf "pre-2015,%d,%d,%.1f\n", total["pre-2015"], serious["pre-2015"], 100 * serious["pre-2015"] / total["pre-2015"]
+    for (year = 2015; year <= latest_year; year++) if (total[year])
         printf "%d,%d,%d,%.1f\n", year, total[year], serious[year], 100 * serious[year] / total[year]
 }' $output_folder/incidents_only.csv > $output_folder/high_critical_share.csv
 
@@ -161,7 +165,7 @@ END {
 {
     echo "How AI incidents changed over time"
     echo "  Incidents: $(tail -n +2 $output_folder/incidents_only.csv | wc -l | tr -d ' ')"
-    echo "  From AI Incident Database: $(grep -c ',AI Incident Database$' $output_folder/incidents_only.csv)"
+    echo "  From AI Incident Database: $(grep -c ',AI Incident Database$' $output_folder/incidents_only.csv || true)"
     echo "  Data ends: $latest_year-$latest_month (so $latest_year is a partial year)"
     echo
     echo "Incidents per year (year, count, change, % change, partial?):"

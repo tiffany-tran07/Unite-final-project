@@ -1,0 +1,5 @@
+Passed: missing input (nonzero exit and logged error).
+Passed: malformed CSV header (nonzero exit and logged error).
+Passed: missing Python dependencies (nonzero exit and logged error).
+Passed: complete workflow from another directory; all four charts and analysis outputs exist.
+Passed: repeated full workflow preserves cleaned content.

@@ -103,10 +103,14 @@ function log_issue(col, before, after, reason, action,    flag) {
     if (action == "review; retained") review_records[current] = 1
     print current "," escape(id) "," escape(col ? names[col] : "record") "," escape(visible(before)) "," escape(visible(after)) "," escape(reason) "," escape(action) > "issues.csv"
 }
-# All validated fields: count before/after failures; log unresolved failures after cleaning.
+# Candidate validation decides quarantine; after-validation describes retained output only.
 function invalid(stage, col, reason) {
     invalid_counts[stage, col]++
     invalid_totals[stage]++
+    if (stage == "candidate") {
+        validation_reason = validation_reason (validation_reason == "" ? "" : "; ") names[col] ": " reason
+        log_issue(col, original[col], values[col], reason, "rejected validation error")
+    }
     if (stage == "after") {
         invalid_field[col] = 1
         invalid_records[current] = 1
@@ -149,7 +153,7 @@ function validate(stage,    col, value, absent, count, items, i, item, seen) {
         else if ((col == 18 || col == 19) && (value !~ /^[0-9]+(\.[0-9]+)?$/ || value + 0 < 0 || value + 0 > 1))
             invalid(stage, col, "confidence must be numeric and between 0 and 1")
         # developers (11), deployers (12), harmedParties (13), tags (16):
-        # Flag empty/null/duplicate items as field errors, not entire-record rejections.
+        # Empty/null/duplicate list items are validation errors.
         if (col == 11 || col == 12 || col == 13 || col == 16) {
             split("", seen)
             count = split(value, items, /[|]/)
@@ -230,10 +234,6 @@ function save_record() {
     buffer = ""
 }
 BEGIN {
-    # Reviewed source records: quarantine known validation errors, not chronology warnings.
-    validation_rejections["cmvqe2pag003vmz01y0d6sii0"] = "invalid severity MEDUM"
-    validation_rejections["cmrulq0fv008up301pat5u90d"] = "misaligned fields, invalid confidence values, missing sourceLicense and recordType"
-    validation_rejections["cmrlo7yka002kp30123m29bo6"] = "malformed datePublished year (202)"
     expected = "id,title,summary,dateOccurred,datePublished,dateIngested,sourceUrl,sourceName,category,severity,developers,deployers,harmedParties,location,sector,tags,imageUrl,categoryConfidence,severityConfidence,classifierModel,classifierReason,sourceLicense,recordType"
     # Required: id, title, summary, sourceUrl, sourceName, category, severity,
     # sourceLicense, recordType. Other missing fields are counted but allowed.
@@ -313,13 +313,6 @@ END {
             usable[current] = 1
         }
         investigate()
-        if (usable[current] && id in validation_rejections) {
-            delete usable[current]
-            validation_rejected++
-            reason = "reviewed validation rejection: " validation_rejections[id]
-            print current "," escape(id) "," escape(reason) "," escape(visible(raw[current])) > "rejected.csv"
-            log_issue(0, raw[current], "", reason, "rejected validation error")
-        }
     }
     print "  Records reconstructed from multiple physical lines: " multiline_records + 0
     print "  Original records with unclosed quotes: " unclosed_records + 0
@@ -372,6 +365,13 @@ END {
             if (values[col] != normalize(values[col], col)) formatting_after++
             line = line (col == 1 ? "" : ",") escape(values[col])
         }
+        validation_reason = ""
+        validate("candidate")
+        if (validation_reason != "") {
+            validation_rejected++
+            print current "," escape(id) "," escape("validation failure: " validation_reason) "," escape(visible(raw[current])) > "rejected.csv"
+            continue
+        }
         validate("after")
         # Analysis readiness: valid field combinations, not proof of factual accuracy.
         for (col = 1; col <= width; col++)
@@ -403,7 +403,7 @@ END {
     print "    Comparable logical-record counts; the raw wc -l physical-line count is reported above."
     print "  Records excluded for broken CSV structure: " rejected + 0
     print "  Duplicate records excluded (each counted once): " duplicate_rejected + 0
-    print "  Reviewed validation-error records excluded: " validation_rejected + 0
+    print "  Records excluded for validation errors: " validation_rejected + 0
     print "  Fields needing normalization before / after: " formatting_before + 0 " / " formatting_after + 0
     print "  Invalid or missing-required values before / after: " invalid_totals["before"] + 0 " / " invalid_totals["after"] + 0
     print "  Per-column checks with errors or changed counts (blank, null, invalid/missing-required before / after):"
@@ -436,7 +436,7 @@ END {
     print "    sector/location completeness limits industry/geographic comparisons; no labels are inferred here."
     print "    Recorded counts reflect this collection and reporting coverage, not the true incidence of AI harm."
     print "    Latest-year counts may cover only part of a year; dateIngested is collection time, not incident time."
-    print "  Broken records, confirmed duplicates, and three reviewed validation-error IDs quarantined in rejected.csv; other questionable values retained."
+    print "  Broken records, confirmed duplicates, and records failing validation after normalization quarantined in rejected.csv; chronology/text warnings retained."
     print "  Issue counts (issues.csv; duplicate reference details grouped by flag type):"
     for (flag in issue_counts) print "    " flag ": " issue_counts[flag]
     print "    Total issue entries: " issues_total + 0 " (not distinct records; includes corrections)"
@@ -446,5 +446,5 @@ END {
 ' "$1" > report.txt
 
 # Keep terminal output brief; complete diagnostics remain in report.txt.
-grep -E '^  (CSV data records before / after:|Records excluded for broken CSV structure:|Duplicate records excluded \(each counted once\):|Distinct records with remaining invalid/missing-required values:)' report.txt
+grep -E '^  (CSV data records before / after:|Records excluded for broken CSV structure:|Duplicate records excluded \(each counted once\):|Records excluded for validation errors:|Distinct records with remaining invalid/missing-required values:)' report.txt
 printf 'Saved: cleaned.csv, report.txt, issues.csv, rejected.csv\n'
